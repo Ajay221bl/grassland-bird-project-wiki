@@ -6,20 +6,20 @@ tags:
   - wrangling
 aliases:
   - "Unit of a table"
-description: "The thing one row of a table describes."
+description: "What one row of a table stands for."
 ---
 
-**In one line:** The unit is what one row stands for.
+**In plain words:** The unit of analysis is what one row of your table describes.
 
-## From first principles
-Changing the unit changes the question. Rows of visits ask about mornings. Rows of points ask about places. The unit of the final table should match the [[Sampling Unit]].
+## What it means
+Changing the unit changes the question. If each row is a visit, you are asking about mornings. If each row is a point, you are asking about places. The final table's unit should match the real unit of study, the [[Sampling Unit]].
 
 ## In this project
-Raw rows are detection records (7,742). The final table, [[ptClean]], has one row per point (376).
+The raw rows are bird records (7,742). The final table, [[ptClean]], has one row per point (376).
 
-## Connections
-- **Builds on:** [[Tidy Data]]
-- **Leads to:** [[Sampling Unit]], [[Data Pipeline]]
+## Related
+- **Read first:** [[Tidy Data]]
+- **Read next:** [[Sampling Unit]], [[Data Pipeline]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

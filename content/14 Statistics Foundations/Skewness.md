@@ -7,19 +7,19 @@ tags:
 aliases:
   - "Skewed"
   - "Skew"
-description: "Asymmetry in a distribution: a long tail on one side."
+description: "A lopsided distribution with a long tail on one side."
 ---
 
-**In one line:** Skewed data have a long tail.
+**In plain words:** Skewed data are lopsided: most values are bunched together, with a few far out on one side.
+
+## What it means
+With a long tail, the average gets pulled toward the tail, and the few extreme points can have a big influence on the model.
 
 ## In this project
-SpCov3: half the points between −76 and +0.7, a few far below, down to −934 (6.7 SDs below the mean). A few extreme points can pull a slope, one more reason to treat the focal SpCov3 effect cautiously.
+Spatial covariance in the smallest window: half the points are between −76 and about 0, but a few are far below, down to −934. Those few extreme points can pull on the estimate, one more reason to treat the focal small-window result with caution.
 
-## From first principles
-With a long tail, the mean is pulled toward it and the few extreme points carry a lot of leverage in a regression.
-
-## Connections
-- **Leads to:** [[Spatial Covariance]], [[Limitations]], [[Spearman's Rank Correlation]]
+## Related
+- **Read next:** [[Spatial Covariance]], [[Limitations]], [[Spearman's Rank Correlation]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

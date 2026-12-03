@@ -6,20 +6,20 @@ tags:
   - model-selection
 aliases:
   - "H2"
-description: "Richness depends on the habitat around each point; property differences mostly reflect habitat."
+description: "The number of species depends on the habitat around each point; property differences mostly reflect habitat."
 ---
 
-**In one line:** It's the habitat, and habitat explains the property differences.
+**In plain words:** H2 says the habitat around each point matters most, and properties only look different because their habitat is different.
 
 ## What it predicts
-Habitat models much better than M0, and habitat removes most of the property variation. Directions: all species up at edges and with tree cover; focal down with tree cover, up in cores.
+Habitat models much better than the property-only model, and adding habitat shrinks the property differences. Expected directions: all species up at edges and with more trees; focal species down with more trees and up in open grassland.
 
 ## Verdict
-Supported: +29.5 and +42.7 AICc over M0; 52% and 58% of property variance removed. Focal core effect suggested but not clear.
+Supported. The best habitat models beat the property-only model by 29.5 (all species) and 42.7 (focal) AICc points, and explained 52% and 58% of the property differences. The focal "more in open cores" effect pointed the right way but was not clear.
 
-## Connections
-- **Builds on:** [[Hypothesis]], [[Habitat]]
-- **Leads to:** [[Candidate Model Set]], [[Property Variance]]
+## Related
+- **Read first:** [[Hypothesis]], [[Habitat]]
+- **Read next:** [[Candidate Model Set]], [[Property Variance]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

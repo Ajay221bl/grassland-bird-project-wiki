@@ -6,20 +6,20 @@ tags:
   - ecology
 aliases:
   - "LOSH"
-description: "A predatory songbird of open country that impales prey on thorns."
+description: "A songbird of open country that hunts like a small hawk and stores prey on thorns."
 ---
 
-**In one line:** A songbird that hunts like a hawk in open land.
+**In plain words:** A songbird that hunts insects, lizards and small birds in open land.
 
-## From first principles
-The shrike perches low, drops on insects, lizards and small birds, and stores them on thorns or barbed wire. It needs open ground to hunt and scattered shrubs for perches. It has declined sharply across North America.
+## What it means
+The shrike sits on a low perch, drops onto prey, and stores it on thorns or barbed wire. It needs open ground to hunt and a few shrubs to perch on. It has declined sharply across North America.
 
 ## In this project
-Detected at only 8 points. Rare species add little information to focal richness, which is mostly Dickcissel, Bobwhite and Meadowlark.
+Found at only 8 points. Rare species like this add little to the focal count, which is mostly Dickcissel, Bobwhite and Meadowlark.
 
-## Connections
-- **Builds on:** [[Focal Species]]
-- **Leads to:** [[Eastern Kingbird]]
+## Related
+- **Read first:** [[Focal Species]]
+- **Read next:** [[Eastern Kingbird]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

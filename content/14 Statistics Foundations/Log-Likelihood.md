@@ -7,15 +7,18 @@ tags:
 aliases:
   - "log L"
   - "logLik"
-description: "The logarithm of the likelihood; higher (less negative) is better."
+description: "The log of the likelihood; higher (closer to zero) means a better fit."
 ---
 
-**In one line:** Log-likelihood turns a tiny product into a manageable sum.
+**In plain words:** The log-likelihood is a fit score. Higher (less negative) means the model fits the data better.
 
-| λ | log L for counts 9, 12, 13 |
+## What it means
+Likelihoods are tiny numbers (products of many probabilities), so we take the log, which turns them into manageable sums.
+
+| λ tried | log-likelihood for counts 9, 12, 13 |
 |:--:|:--:|
 | 10 | −7.053 |
-| 11.33 | −6.798 |
+| 11.33 | −6.798 (best) |
 | 13 | −7.133 |
 
 ```r
@@ -23,11 +26,11 @@ sum(dpois(c(9, 12, 13), 11.33, log = TRUE))   # -6.798
 ```
 
 ## In this project
-M3c: −938.38. M0: −956.21. Only comparable between models fit to the same data. Always improves when parameters are added, hence penalties.
+Best all-species model (M3c): −938.38. Property-only model (M0): −956.21. Log-likelihoods can only be compared between models fit to the same data. Adding any predictor always improves it a little, which is why [[AIC]] adds a penalty.
 
-## Connections
-- **Builds on:** [[Likelihood]], [[Logarithm]]
-- **Leads to:** [[AIC]], [[Maximum Likelihood]]
+## Related
+- **Read first:** [[Likelihood]], [[Logarithm]]
+- **Read next:** [[AIC]], [[Maximum Likelihood]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

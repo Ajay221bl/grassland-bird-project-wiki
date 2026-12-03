@@ -7,18 +7,18 @@ tags:
 aliases:
   - "c()"
   - "Vectors"
-description: "An ordered set of values of one type, made with c()."
+description: "A list of values of the same type, made with c()."
 ---
 
-**In one line:** `c()` combines values into a vector.
+**In plain words:** A vector is a simple list of values. `c()` ("combine") makes one.
 
 ```r
-focalSpecies <- c("DICK", "NOBO", "EAME", "STFL", "LOSH", "EAKI")
+focalSpecies <- c("DICK", "NOBO", "EAME", "STFL", "LOSH", "EAKI")   # the six focal species codes
 ```
 
-## Connections
-- **Builds on:** [[Object]]
-- **Leads to:** [[Membership Operator]], [[Data Frame and Tibble]]
+## Related
+- **Read first:** [[Object]]
+- **Read next:** [[Membership Operator]], [[Data Frame and Tibble]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

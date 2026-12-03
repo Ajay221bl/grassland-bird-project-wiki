@@ -4,16 +4,16 @@ type: atomic
 tags:
   - atomic
   - statistics-foundations
-description: "A number from 0 to 1 describing how likely something is."
+description: "A number from 0 to 1 that says how likely something is."
 ---
 
-**In one line:** Probability is the long-run share of times something happens.
+**In plain words:** Probability is how likely something is, from 0 (never) to 1 (always).
 
-## From first principles
-0 means never, 1 always. Probabilities of all possible outcomes add to 1. Independent events multiply: two independent 50% events both happen 25% of the time. That multiplication is why the [[Likelihood]] is a product.
+## What it means
+The probabilities of all possible outcomes add up to 1. For two independent events, you multiply: two independent 50% events both happen 25% of the time. That multiplying is why the [[Likelihood]] of a whole data set is a product of probabilities.
 
-## Connections
-- **Leads to:** [[Random Variable]], [[Probability Distribution]], [[Likelihood]]
+## Related
+- **Read next:** [[Random Variable]], [[Probability Distribution]], [[Likelihood]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -10,17 +10,17 @@ aliases:
 description: "The person or people who did the count, recorded by initials."
 ---
 
-**In one line:** Who counted changes what was counted.
+**In plain words:** The observer is the person counting. Different people notice different birds.
 
-## From first principles
-Hearing, experience and attention differ among people. The same morning, two observers can record different species. That is an observer effect, a detection difference.
+## What it means
+People differ in hearing, experience and attention. On the same morning, two observers can record different species. That is an observer effect.
 
 ## In this project
-LLB surveyed all five properties; EAL only the 2023 properties; KAS and ARB only the 2022 properties; CPR only at Camp Robinson. Observers are partly [[Confounding|confounded]] with property, so they are not modeled. Code "EAL " had a stray space.
+Observer LLB surveyed all five properties; EAL only the 2023 properties; KAS and ARB only the 2022 properties; CPR only Camp Robinson. Because observers overlap with property ([[Confounding]]), they are not in the models. The code "EAL " had a stray space that the script removes.
 
-## Connections
-- **Builds on:** [[Imperfect Detection]]
-- **Leads to:** [[Confounding]], [[Q35 What about observers]]
+## Related
+- **Read first:** [[Imperfect Detection]]
+- **Read next:** [[Confounding]], [[Q35 What about observers]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

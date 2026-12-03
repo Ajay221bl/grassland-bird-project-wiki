@@ -8,17 +8,21 @@ aliases:
   - "Prediction curve"
   - "Confidence band"
   - "Predicted richness"
-description: "Model predictions across a covariate's range with a 95% band, other covariates held at their means."
+description: "The model's predictions across the range of one habitat measure, with a 95% band."
 ---
 
-**In one line:** The model's answer drawn as a line, with its uncertainty as a ribbon.
+**In plain words:** A prediction curve shows how many species the model predicts as one habitat measure changes, with a shaded band for uncertainty.
+
+## What it means
+Everything else is held at average while one measure changes from its lowest to its highest value. The band shows the 95% uncertainty range of the line.
 
 ## In this project
-100 values from min to max of each covariate in the best model, other habitat z = 0, wind and sky at their means, average property. Band = fixed-effect uncertainty only. All species: 13.75 → 10.20 across SpCov27. Focal: 1.21 → 0.35 across tree cover.
+- All species: from about 13.75 species at the sharpest edges to about 10.20 where trees and grass are not separated.
+- Focal species: from about 1.21 species with no trees within 50 m to about 0.35 with full tree cover.
 
-## Connections
-- **Builds on:** [[Model Matrix]], [[Variance-Covariance Matrix]]
-- **Leads to:** [[Figure - Predicted Richness Curves]]
+## Related
+- **Read first:** [[Model Matrix]], [[Variance-Covariance Matrix]]
+- **Read next:** [[Figure - Predicted Richness Curves]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "scale"
-description: "Subtract the mean and divide by the SD."
+description: "Subtract the average and divide by the standard deviation."
 ---
 
-**In one line:** scale() makes z-scores.
+**In plain words:** `scale()` turns numbers into z-scores (standardizes them).
 
-## Connections
-- **Builds on:** [[Standardization (z-score)]]
-- **Leads to:** [[across()]], [[Per-SD Effect]]
+## Related
+- **Read first:** [[Standardization (z-score)]]
+- **Read next:** [[across()]], [[Per-SD Effect]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -9,17 +9,17 @@ aliases:
 description: "z"
 ---
 
-**In one line:** The p-value measures surprise under "no effect".
+**In plain words:** A p-value says how surprising your result would be if there were really no effect. Small p = very surprising.
 
-## From first principles
-Small p: the data would be surprising if nothing were going on. It does not give the size of an effect or the probability the effect is real. With large samples, tiny effects get tiny p-values.
+## What it means
+A small p-value means the data would be unusual if nothing were going on. It does **not** tell you how big the effect is, or the probability that the effect is real. With lots of data, even tiny effects get tiny p-values.
 
 ## In this project
-Reported in the coefficient file; the paper reports [[Confidence Interval|confidence intervals]] instead, which show size and uncertainty together. Moran's I p = 1.2 × 10⁻⁸ for an I of only 0.05: significant, small.
+p-values are in the coefficient file, but your paper reports [[Confidence Interval|confidence intervals]] instead, because they show both the size and the uncertainty. Example of "significant but small": Moran's I has p = 0.00000001 but a size of only 0.05.
 
-## Connections
-- **Builds on:** [[z-value]]
-- **Leads to:** [[Confidence Interval]], [[Information-Theoretic Approach]]
+## Related
+- **Read first:** [[z-value]]
+- **Read next:** [[Confidence Interval]], [[Information-Theoretic Approach]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

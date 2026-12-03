@@ -6,18 +6,18 @@ tags:
   - r-basics
 aliases:
   - "Arguments"
-description: "A named input to a function."
+description: "An input or setting you give to a function."
 ---
 
-**In one line:** Arguments are the settings of a function call.
+**In plain words:** Arguments are the inputs and settings inside a function's brackets, separated by commas.
 
 ```r
-shelf(tidyverse, here, lib = tempdir(), quiet = TRUE)
+shelf(tidyverse, here, lib = tempdir(), quiet = TRUE)   # quiet = TRUE is a setting: don't print messages
 ```
 
-## Connections
-- **Builds on:** [[Function]]
-- **Leads to:** [[Comparison Operators]], [[Writing Functions]]
+## Related
+- **Read first:** [[Function]]
+- **Read next:** [[Comparison Operators]], [[Writing Functions]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

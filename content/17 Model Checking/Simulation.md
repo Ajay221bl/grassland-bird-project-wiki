@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Simulate"
   - "Simulations"
-description: "Generating artificial data from a model to see what it predicts."
+description: "Making artificial data from a model to see what it predicts."
 ---
 
-**In one line:** Let the model make fake data, then compare with the real data.
+**In plain words:** Simulation means letting the model make fake data, then comparing the fake data with the real data.
 
-## From first principles
-If you can't calculate what "normal" looks like, simulate it. A model that is right should produce data that look like yours.
+## What it means
+If you can't calculate what "normal" should look like, simulate it. A correct model should produce fake data that look like your real data.
 
 ```r
-rpois(10, 11.3)   # ten simulated richness values
+rpois(10, 11.3)   # ten fake species counts from a Poisson with average 11.3
 ```
 
-## Connections
-- **Leads to:** [[Scaled Residual]], [[DHARMa]], [[Random Seed]]
+## Related
+- **Read next:** [[Scaled Residual]], [[DHARMa]], [[Random Seed]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

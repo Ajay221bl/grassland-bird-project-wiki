@@ -6,20 +6,20 @@ tags:
   - habitat-measurement
 aliases:
   - "RAP"
-description: "Satellite-based maps of plant cover at 30 m resolution across U.S. rangelands."
+description: "Satellite-based maps of plant cover, in 30 m squares, across U.S. rangelands."
 ---
 
-**In one line:** RAP turns satellite images into maps of percent cover by plant group.
+**In plain words:** The Rangeland Analysis Platform (RAP) is a free online set of maps that shows, for every 30 m square, how much of it is trees, shrubs, grass and so on.
 
-## From first principles
-RAP estimates, for every 30 m × 30 m square, the percent cover of plant functional groups: trees, shrubs, annual and perennial forbs and grasses, bare ground. It does this every year, so you can track change over time.
+## What it means
+RAP uses satellite images to estimate percent cover of plant groups (trees, shrubs, grasses and wildflowers, bare ground) for every 30 m × 30 m square, every year.
 
 ## In this project
-Two RAP layers feed [[Spatial Covariance]]: tree cover and [[Perennial Forb and Grass Cover]], both from 2022. Using 2022 maps for 2023 surveys assumes little changed in one year, a stated limitation.
+Two RAP maps were used to calculate [[Spatial Covariance]]: tree cover and [[Perennial Forb and Grass Cover]], both from 2022. The 2023 surveys also used the 2022 maps, which assumes little changed in one year. That is a stated limitation.
 
-## Connections
-- **Builds on:** [[Remote Sensing]]
-- **Leads to:** [[Pixel]], [[Percent Cover]], [[Spatial Covariance]]
+## Related
+- **Read first:** [[Remote Sensing]]
+- **Read next:** [[Pixel]], [[Percent Cover]], [[Spatial Covariance]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

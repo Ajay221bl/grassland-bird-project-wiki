@@ -8,18 +8,18 @@ aliases:
   - "MuMIn"
   - "model.sel"
   - "MuMIn::model.sel"
-description: "MuMIn function that builds a model-selection table ranked by AICc."
+description: "A MuMIn function that makes a ranking table of models by AICc."
 ---
 
-**In one line:** One call gives AICc, delta and weights for all models.
+**In plain words:** `model.sel()` (from the MuMIn package) ranks all the models in one table, with AICc, ΔAICc and weights.
 
 ```r
 selRich <- model.sel(fitsRich, rank = "AICc")
 ```
 
-## Connections
-- **Builds on:** [[AICc]], [[Akaike Weight]]
-- **Leads to:** [[Results Tables]], [[Model Averaging]]
+## Related
+- **Read first:** [[AICc]], [[Akaike Weight]]
+- **Read next:** [[Results Tables]], [[Model Averaging]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

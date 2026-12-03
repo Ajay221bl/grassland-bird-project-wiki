@@ -4,20 +4,20 @@ type: atomic
 tags:
   - atomic
   - statistics-foundations
-description: "k! = 1 \u00d7 2 \u00d7 ... \u00d7 k; the number of ways to order k things."
+description: "k! means 1 \u00d7 2 \u00d7 ... \u00d7 k."
 ---
 
-**In one line:** Factorial multiplies all whole numbers up to k.
+**In plain words:** A factorial multiplies all whole numbers from 1 up to k. 3! = 1 × 2 × 3 = 6.
 
-## From first principles
-3! = 6, 5! = 120, and 0! = 1 by convention. It appears in the Poisson formula to account for the order of events not mattering.
+## What it means
+5! = 120, and by convention 0! = 1. It appears in the Poisson formula. You will not need to calculate it for your talk.
 
 ```r
 factorial(5)   # 120
 ```
 
-## Connections
-- **Leads to:** [[Poisson Distribution]], [[Exponential and e]], [[Probability]]
+## Related
+- **Read next:** [[Poisson Distribution]], [[Exponential and e]], [[Probability]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

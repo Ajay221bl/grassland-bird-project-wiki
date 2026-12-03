@@ -8,19 +8,19 @@ aliases:
   - "latitude"
   - "longitude"
   - "Coordinates"
-description: "Position on Earth in decimal degrees north and east."
+description: "A point's position on Earth in degrees north and east."
 ---
 
-**In one line:** Two numbers that say where a point is.
+**In plain words:** Latitude and longitude are the two numbers that say where on Earth a point is.
 
-## From first principles
-Latitude is degrees north of the equator; longitude, degrees east or west. A degree of latitude is about 111 km everywhere. A degree of longitude shrinks toward the poles: at 35° N it is about 82% as long. So degrees are not equal-sized squares.
+## What it means
+Latitude is how far north of the equator; longitude is how far east or west. One degree of latitude is about 111 km everywhere, but a degree of longitude gets shorter toward the poles (in Arkansas it is about 82% as long). So degrees are not perfect squares.
 
 ## In this project
-Used for the [[Figure - Survey Point Map|point map]] and for [[Moran's I]], where distances were computed from degrees as if flat. A check in kilometers gave the same I to two decimals. See [[Map Projection]].
+Used for the [[Figure - Survey Point Map|point map]] and for [[Moran's I]], where distances were calculated from degrees as if the ground were flat. A check using kilometers gave the same answer to two decimals. See [[Map Projection]].
 
-## Connections
-- **Leads to:** [[Moran's I]], [[Inverse-Distance Weights]], [[Map Projection]]
+## Related
+- **Read next:** [[Moran's I]], [[Inverse-Distance Weights]], [[Map Projection]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

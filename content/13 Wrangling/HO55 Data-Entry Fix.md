@@ -6,23 +6,20 @@ tags:
   - wrangling
 aliases:
   - "HO55"
-description: "A mislabeled one-record \"round 3\" at HO55 was dropped so the real July 6 visit is kept."
+description: "A wrongly labeled \"round 3\" record at HO55 was removed so the real July 6 visit is kept."
 ---
 
-**In one line:** One bad record would have thrown away a real visit; the audit caught it.
+**In plain words:** One bad record at point HO55 would have made the script throw away a real visit. The final audit caught it and fixed it.
 
 ## What happened
-HO55 had one record labeled round 3 on June 20, 2022: a single Chimney Swift fly-over, same day and observer as its round 2. Its real round 3 was July 6. Sorted by date, the [[First-Visit Rule]] would keep the June 20 record and discard July 6.
+HO55 had one record labeled as round 3 on June 20, 2022: a single Chimney Swift flying over, on the same day and by the same observer as its round 2 visit. Its real round 3 visit was on July 6. Because the [[First-Visit Rule]] keeps the earliest visit per round, it would have kept the bogus June 20 record and thrown away July 6.
 
 ## The fix
-The wrangling script drops that one record before the first-visit rule. HO55's all-species richness went from 10 to 12 (July 6 added Indigo Bunting and Common Yellowthroat). Focal richness stayed 2, wind and sky means unchanged, so focal results did not change.
+The cleaning script drops that one record before applying the first-visit rule. HO55's all-species count went from 10 to 12 (the July 6 visit added Indigo Bunting and Common Yellowthroat). Its focal count stayed at 2 and its average wind and sky did not change, so the focal results did not change at all. The all-species numbers shifted slightly; all numbers in this wiki are the fixed ones.
 
-## The insight
-> Order matters. A correct rule applied to a wrong record gives a wrong answer confidently.
-
-## Connections
-- **Builds on:** [[First-Visit Rule]], [[Howell Tract]]
-- **Leads to:** [[Sanity Check]], [[Project History]]
+## Related
+- **Read first:** [[First-Visit Rule]], [[Howell Tract]]
+- **Read next:** [[Sanity Check]], [[Project History]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

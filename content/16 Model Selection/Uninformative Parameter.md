@@ -6,20 +6,20 @@ tags:
   - model-selection
 aliases:
   - "Pretending variable"
-description: "A parameter that explains little but lands its model within about 2 AICc of the best."
+description: "An extra ingredient that adds little but still leaves its model close to the best."
 ---
 
-**In one line:** Add a useless term to a good model and it still looks good.
+**In plain words:** If you add a useless ingredient to a good model, the bigger model still scores nearly as well. That useless ingredient is called an uninformative parameter.
 
-## From first principles
-A useless term barely changes log L but costs 2 units. So the bigger model lands about 2 units behind, or even ahead by a hair. Check the extra term's interval: if it comfortably includes "no effect", it's uninformative (Anderson and Burnham 2002; Arnold 2010).
+## What it means
+A useless ingredient barely improves the fit but costs 2 points, so the bigger model ends up about 2 points behind (or a hair ahead). To spot it, look at that ingredient's uncertainty range: if it comfortably includes "no effect", it is probably uninformative (Anderson and Burnham 2002; Arnold 2010).
 
 ## In this project
-Focal M3a = M1 + SpCov3. RR 1.15, CI 0.99 to 1.34, slightly overlapping 1. Close to the pattern; tree cover is the clear focal result.
+The best focal model M3a is M1 plus spatial covariance at the 90 m window. That extra effect is 1.15 with a range of 0.99 to 1.34, just including 1. So it is close to this pattern. Tree cover is the clear focal result.
 
-## Connections
-- **Builds on:** [[Two-Unit Rule]], [[Confidence Interval]]
-- **Leads to:** [[Q22 Why is the focal best model unclear]]
+## Related
+- **Read first:** [[Two-Unit Rule]], [[Confidence Interval]]
+- **Read next:** [[Q22 Why is the focal best model unclear]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

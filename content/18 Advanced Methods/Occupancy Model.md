@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Occupancy"
   - "Occupancy models"
-description: "Separates the probability a species is present (\u03c8) from the probability it is detected (p)."
+description: "A model that separates the chance a species is present from the chance it is detected."
 ---
 
-**In one line:** Occupancy models split "is it there?" from "did we notice?".
+**In plain words:** An occupancy model separates two questions: "is the species really there?" and "did the observer notice it?"
 
-## From first principles
-Repeat visits make it possible. A history 1 0 1 has probability ψ·p·(1 − p)·p. A history 0 0 0 has ψ(1 − p)³ + (1 − ψ): present and missed three times, or absent. Across many points, histories pin down both ψ and p (MacKenzie et al. 2002). Detection can depend on wind or date; occupancy on habitat.
+## What it means
+It uses repeat visits. Example: a species found on visits 1 and 3 but not 2 must have been there on visit 2 and missed. Across many points, these found/missed patterns tell the model both the chance a species is present (ψ, "psi") and the chance it is detected when present (p) (MacKenzie et al. 2002). Detection can depend on things like wind; presence can depend on habitat.
 
 ## In this project
-The next step. Dr. Roberts: "occupancy modeling is the gold standard approach for assessing habitat associations for unmarked populations. It can also estimate species richness."
+This is your clear next step. Dr. Roberts wrote that occupancy modeling is the gold standard approach for studying habitat use when individual animals aren't marked, and that it can also estimate species richness.
 
-## Connections
-- **Builds on:** [[Imperfect Detection]], [[Repeat Visits]], [[Detection Probability]]
-- **Leads to:** [[Occupancy Probability (psi)]], [[Detection History]], [[Multi-Species Occupancy Model]]
+## Related
+- **Read first:** [[Imperfect Detection]], [[Repeat Visits]], [[Detection Probability]]
+- **Read next:** [[Occupancy Probability (psi)]], [[Detection History]], [[Multi-Species Occupancy Model]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

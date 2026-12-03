@@ -4,24 +4,20 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "The limit of estimating a variance from five groups."
+description: "With only five properties, the \"52%\" is a rough estimate."
 ---
 
-## The question
-How much should we trust "52%"?
+**Short answer:** You can't measure the spread between groups very precisely when you only have five groups. Treat "52%" as "about half".
 
-## Built from
-- [[Property Variance]], [[Random Effect]], [[Sample and Population]], [[Bayesian Statistics]].
+## Step by step
+1. The [[Property Variance]] measures how different the properties are from each other.
+2. With only five properties, that's only five values to judge the spread from (Harrison et al. 2018).
+3. A different set of five properties could give quite a different number. See [[Sample and Population]].
+4. So 52% and 58% are rough. The uncertainty around them is wide and wasn't reported.
+5. Still, including property as a [[Random Effect]] is much better than ignoring it. A [[Bayesian Statistics|Bayesian]] model could show the full uncertainty.
 
-## The reasoning
-1. A variance describes spread among groups. Five groups are five data points about that spread.
-2. Five points give a rough variance; a different five properties could give quite different values (Harrison et al. 2018).
-3. So "52%" is a point estimate with wide, unreported uncertainty.
-4. Still better than ignoring property, which would fake independence.
-5. A Bayesian model would show the full uncertainty.
-
-> [!tip] The insight
-> Report rough numbers roughly. "About half" is more honest than "52.17%".
+## If someone asks
+"With only five properties, the 52% is rough, so I'd say habitat explains about half of the property differences, not exactly 52%."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

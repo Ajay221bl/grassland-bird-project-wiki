@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Grassland bird"
   - "Grassland-dependent birds"
-description: "Bird species that need open grassland to breed: ground nesters that feed on insects and seeds."
+description: "Bird species that need open grassland to breed, often nesting on the ground."
 ---
 
-**In one line:** Grassland birds are species that breed only in open grass.
+**In plain words:** Grassland birds are bird species that need open grass to nest and raise their young.
 
-## From first principles
-A bird's body and habits fit a place. Grassland birds nest on or near the ground, hidden in grass. They sing from low perches or in flight, because there are no trees. They feed on insects and seeds in the open. Put a tree nearby and you add a perch for hawks and cowbirds and shade out the grass they hide in.
+## What it means
+These birds usually nest on or near the ground, hidden in grass. They sing from low perches or while flying, because there are no trees to sing from. They eat insects and seeds in the open. A tree nearby is bad for them: it gives hawks and cowbirds a perch and shades out the grass they hide in.
 
 ## In this project
-The six [[Focal Species]] are grassland birds: Dickcissel, Northern Bobwhite, Eastern Meadowlark, Scissor-tailed Flycatcher, Loggerhead Shrike and Eastern Kingbird. Most other birds at the points are not.
+Your six [[Focal Species]] are grassland birds: Dickcissel, Northern Bobwhite, Eastern Meadowlark, Scissor-tailed Flycatcher, Loggerhead Shrike and Eastern Kingbird. Most of the other birds at your points are not grassland birds.
 
-## Connections
-- **Builds on:** [[Grassland]], [[Habitat]]
-- **Leads to:** [[Specialist Species]], [[Tree Avoidance]], [[Grassland Bird Decline]]
+## Related
+- **Read first:** [[Grassland]], [[Habitat]]
+- **Read next:** [[Specialist Species]], [[Tree Avoidance]], [[Grassland Bird Decline]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

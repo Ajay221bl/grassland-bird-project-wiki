@@ -7,18 +7,18 @@ tags:
 aliases:
   - "replace_na"
   - "coalesce"
-description: "Replace missing values."
+description: "Replace missing values with a chosen value."
 ---
 
-**In one line:** Turn NA into a value you choose.
+**In plain words:** These functions turn NA (missing) into a value you choose, such as 0.
 
 ```r
-coalesce(Dist_50, 0) + coalesce(Dist_100, 0) + coalesce(Dist_400, 0)
+coalesce(Dist_50, 0) + coalesce(Dist_100, 0) + coalesce(Dist_400, 0)   # missing band = 0
 ```
 
-## Connections
-- **Builds on:** [[Missing Value (NA)]]
-- **Leads to:** [[Ground Count]], [[left_join()]]
+## Related
+- **Read first:** [[Missing Value (NA)]]
+- **Read next:** [[Ground Count]], [[left_join()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

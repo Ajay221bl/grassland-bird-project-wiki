@@ -9,45 +9,45 @@ description: "Hypotheses as models, AIC and AICc, weights and the traps."
 Competing explanations become competing models. AICc scores each on fit minus the cost of complexity. This map shows how the eight models were built and read.
 
 ## Why compare models
-- [[Model Selection]]: Choosing among models by weighing fit against complexity.
-- [[Overfitting]]: Fitting the noise of one data set, so new data are predicted badly.
+- [[Model Selection]]: Choosing among models by balancing how well they fit against how complicated they are.
+- [[Overfitting]]: A model so complex that it fits the random noise in this data set and predicts new data badly.
 - [[Parsimony]]: Prefer the simplest model that explains the data well.
-- [[Exploration, Inference and Prediction]]: Three goals of modeling, each with its own best practice (Tredennick et al. 2021).
-- [[Information-Theoretic Approach]]: Comparing a set of models with a criterion such as AICc instead of significance tests.
-- [[Kullback-Leibler Information]]: A measure of information lost when one distribution approximates another.
+- [[Exploration, Inference and Prediction]]: Three reasons to build a model, each with its own best methods (Tredennick et al. 2021).
+- [[Information-Theoretic Approach]]: Comparing a set of models with a score like AICc instead of testing each effect against zero.
+- [[Kullback-Leibler Information]]: A measure of how much information is lost when a model stands in for the truth.
 
 ## The hypotheses and the models
-- [[Hypothesis]]: A proposed explanation that makes testable predictions.
-- [[H1 Property Identity]]: Richness differs among properties for reasons beyond the measured habitat.
-- [[H2 Local Habitat]]: Richness depends on the habitat around each point; property differences mostly reflect habitat.
+- [[Hypothesis]]: A proposed explanation that makes predictions you can check.
+- [[H1 Property Identity]]: The number of species differs between properties for reasons beyond the habitat you measured.
+- [[H2 Local Habitat]]: The number of species depends on the habitat around each point; property differences mostly reflect habitat.
 - [[Candidate Model Set]]: The models chosen in advance to represent the hypotheses.
-- [[Null Model (M0)]]: The model with no habitat terms: wind, sky and the property random intercept.
+- [[Null Model (M0)]]: The model with no habitat: just wind, sky and the property baselines.
 - [[Model M1 Cover]]: Tree cover and scrub cover within 50 m, plus wind, sky and property.
-- [[Models M2a to M2c]]: Spatial covariance at one scale alone, plus wind, sky and property.
-- [[Models M3a to M3c]]: Spatial covariance at one scale plus tree and scrub cover, plus wind, sky and property.
+- [[Models M2a to M2c]]: Spatial covariance at one window size alone, plus wind, sky and property.
+- [[Models M3a to M3c]]: Spatial covariance at one window plus tree and scrub cover, plus wind, sky and property.
 
 ## The scoring
-- [[AIC]]: −2 log L + 2K: lack of fit plus a penalty of 2 per parameter. Lower is better.
-- [[AICc]]: AIC + 2K(K + 1)/(n − K − 1): AIC with a small-sample correction.
-- [[K Number of Parameters]]: The count of estimated parameters, including the intercept and the random-effect variance.
-- [[Sample Size n]]: The number of observations: 376 points.
-- [[Delta AICc]]: A model's AICc minus the lowest AICc in the set.
-- [[Akaike Weight]]: Relative support for a model within the set, from 0 to 1, summing to 1.
-- [[Evidence Ratio]]: The ratio of two models' Akaike weights, exp(ΔΔ/2).
+- [[AIC]]: A model score: lack of fit plus 2 points for each parameter. Lower is better.
+- [[AICc]]: AIC with an extra penalty for small samples.
+- [[K Number of Parameters]]: The number of numbers a model estimates, including the starting value and the property variance.
+- [[Sample Size n]]: The number of observations: here, 376 points.
+- [[Delta AICc]]: How far a model's AICc is behind the best model's.
+- [[Akaike Weight]]: Each model's share of the support among the models compared; all weights add up to 1.
+- [[Evidence Ratio]]: How many times better supported one model is than another.
 
 ## Traps
-- [[Two-Unit Rule]]: Models within about 2 AICc units of the best are treated as similarly supported.
-- [[Uninformative Parameter]]: A parameter that explains little but lands its model within about 2 AICc of the best.
-- [[Stepwise Selection]]: Building models step by step from the winners of earlier comparisons.
-- [[Collinearity]]: Two predictors carrying nearly the same information.
-- [[Model Averaging]]: Combining estimates from several models weighted by Akaike weight.
+- [[Two-Unit Rule]]: Models within about 2 AICc points of the best are treated as about equally good.
+- [[Uninformative Parameter]]: An extra ingredient that adds little but still leaves its model close to the best.
+- [[Stepwise Selection]]: Choosing models in rounds, building each round on the winners of the last.
+- [[Collinearity]]: Two predictors that carry nearly the same information.
+- [[Model Averaging]]: Combining the estimates from several models, weighted by their Akaike weights.
 
 ## Insights
-- [[Why competing hypotheses become competing models]]: Turning H1 and H2 into a fair contest.
-- [[Why fit must pay rent for complexity]]: The logic of AIC and parsimony.
-- [[Why the models were written down before fitting]]: A priori candidate sets versus stepwise selection.
-- [[Why a clear effect can live inside an unclear model ranking]]: Focal species: unclear best model, crystal-clear tree effect.
-- [[Why every model must use the same rows]]: AICc comparisons need identical data.
+- [[Why competing hypotheses become competing models]]: How the two ideas (property versus habitat) were turned into a fair contest between models.
+- [[Why fit must pay rent for complexity]]: Why a model with more terms can still lose: AIC charges a penalty for each term.
+- [[Why the models were written down before fitting]]: All eight models were planned in advance instead of adding terms one at a time.
+- [[Why a clear effect can live inside an unclear model ranking]]: For focal species the best model is a near tie, but every top model agrees about tree cover.
+- [[Why every model must use the same rows]]: AICc can only compare models fitted to exactly the same points.
 
 ## Related maps
 [[MOC - GLMs and Mixed Models]] · [[MOC - Model Checking]] · [[MOC - Figures and Results]] · [[Start Here]] · [[Learning Path]]

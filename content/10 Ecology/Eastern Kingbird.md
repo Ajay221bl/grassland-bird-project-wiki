@@ -6,20 +6,20 @@ tags:
   - ecology
 aliases:
   - "EAKI"
-description: "A black-and-white flycatcher of open areas with scattered trees."
+description: "A black-and-white flycatcher of fields with a few trees."
 ---
 
-**In one line:** A bold flycatcher of fields and fencerows.
+**In plain words:** A bold black-and-white bird that catches insects over fields and fencerows.
 
-## From first principles
-Kingbirds hunt flying insects from exposed perches and aggressively chase away hawks and crows. They use open country with some perches.
+## What it means
+Kingbirds catch flying insects from open perches and chase away hawks and crows. They use open country with a few perches.
 
 ## In this project
-Detected at only 7 points, the rarest [[Focal Species]].
+Found at only 7 points, the rarest of the [[Focal Species]].
 
-## Connections
-- **Builds on:** [[Focal Species]]
-- **Leads to:** [[Scissor-tailed Flycatcher]], [[Loggerhead Shrike]]
+## Related
+- **Read first:** [[Focal Species]]
+- **Read next:** [[Scissor-tailed Flycatcher]], [[Loggerhead Shrike]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

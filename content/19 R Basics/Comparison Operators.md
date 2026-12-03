@@ -6,14 +6,14 @@ tags:
   - r-basics
 aliases:
   - "Equals"
-description: "`==` asks \"is equal to?\"; one `=` sets an argument."
+description: "== asks \"is it equal?\"; a single = sets an argument."
 ---
 
-**In one line:** Two equals signs compare; one assigns an argument.
+**In plain words:** Two equals signs (`==`) ask "is this equal to that?". One equals sign (`=`) sets a function's argument.
 
-## Connections
-- **Builds on:** [[Assignment Operator]], [[Argument]]
-- **Leads to:** [[Logical Operators]]
+## Related
+- **Read first:** [[Assignment Operator]], [[Argument]]
+- **Read next:** [[Logical Operators]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

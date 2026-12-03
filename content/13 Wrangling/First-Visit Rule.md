@@ -4,20 +4,20 @@ type: atomic
 tags:
   - atomic
   - wrangling
-description: "Keep the earliest visit of each survey round so every point has exactly three visits."
+description: "Keep the earliest visit of each survey round, so every point has exactly three visits."
 ---
 
-**In one line:** One visit per round: the first one.
+**In plain words:** If a point has two visits in the same round, keep the first one.
 
-## From first principles
-A rule that works for every case beats a patch for each case. Sort by date and keep the first row per point and round. Any accidental duplicate round disappears.
+## What it means
+One general rule that handles every case is better than fixing each problem by hand. Sort the visits by date and keep the first visit for each point and round. Any accidental extra visit disappears.
 
 ## In this project
-`arrange(PtNum, Date) %>% distinct(PtNum, Survey, .keep_all = TRUE)`. For DC67 it keeps June 7 over June 8. Result: "3: 376", every point exactly three visits.
+In R: `arrange(PtNum, Date) %>% distinct(PtNum, Survey, .keep_all = TRUE)`. For DC67 it keeps June 7 and drops June 8. Afterwards every point has exactly three visits (the check prints "3: 376").
 
-## Connections
-- **Builds on:** [[Survey Round]]
-- **Leads to:** [[DC67 Extra Visit]], [[HO55 Data-Entry Fix]], [[distinct()]]
+## Related
+- **Read first:** [[Survey Round]]
+- **Read next:** [[DC67 Extra Visit]], [[HO55 Data-Entry Fix]], [[distinct()]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

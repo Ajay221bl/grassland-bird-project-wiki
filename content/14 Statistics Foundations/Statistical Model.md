@@ -6,22 +6,23 @@ tags:
   - statistics-foundations
 aliases:
   - "Model"
-description: "A description of how data are produced: an expected part plus random scatter."
+description: "A description of how data come about: an expected pattern plus random scatter."
 ---
 
-**In one line:** A model is a story about how the data came to be, written in math.
+**In plain words:** A statistical model is a recipe that says what you expect to see, plus how much real data scatter around that expectation.
 
-## From first principles
-Two parts (Hobbs and Hooten 2015). A [[Deterministic Part]] says what you expect given the conditions. A [[Stochastic Part]] says how real observations scatter around that expectation. Fitting finds the [[Parameter|parameters]] that make the data most plausible. Comparing models asks which story is best supported.
+## What it means
+A model has two parts (Hobbs and Hooten 2015):
+1. The **pattern** ([[Deterministic Part]]): what you expect given the conditions. "More trees, fewer grassland birds."
+2. The **scatter** ([[Stochastic Part]]): how real observations bounce around that expectation, because of chance.
+
+The computer finds the numbers ([[Parameter|parameters]]) that make the model match the data best. Comparing models asks which recipe the data support most.
 
 ## In this project
-Expected richness depends on habitat, wind, sky and property (deterministic); actual richness scatters as a Poisson count (stochastic).
+Expected species at a point depend on habitat, wind, sky and property (the pattern); the actual count scatters around that like a Poisson count (the scatter).
 
-## The insight
-> All models are simplifications. A good one simplifies in the right places.
-
-## Connections
-- **Leads to:** [[Deterministic Part]], [[Stochastic Part]], [[Parameter]], [[Generalized Linear Model]]
+## Related
+- **Read next:** [[Deterministic Part]], [[Stochastic Part]], [[Parameter]], [[Generalized Linear Model]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

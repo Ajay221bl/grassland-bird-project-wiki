@@ -11,17 +11,17 @@ aliases:
 description: "A variable used to explain the response."
 ---
 
-**In one line:** A covariate is an explanation, in numbers.
+**In plain words:** A covariate (predictor) is something you use to explain the response, like tree cover.
+
+## What it means
+Some covariates explain what is really there (habitat). Others explain what the observer could detect (weather). It helps to keep the two kinds separate.
 
 ## In this project
-Habitat covariates (spatial covariance, tree, scrub) and detection covariates (mean wind, mean sky).
+Habitat covariates (spatial covariance, tree cover, scrub cover) and detection covariates (average wind, average sky).
 
-## From first principles
-Covariates can explain the process (habitat) or the observation (weather). Keep the two kinds straight.
-
-## Connections
-- **Builds on:** [[Response Variable]]
-- **Leads to:** [[Habitat Covariate]], [[Detection Covariate]], [[Collinearity]]
+## Related
+- **Read first:** [[Response Variable]]
+- **Read next:** [[Habitat Covariate]], [[Detection Covariate]], [[Collinearity]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

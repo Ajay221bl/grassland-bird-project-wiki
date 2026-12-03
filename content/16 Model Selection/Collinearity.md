@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Collinear"
   - "Multicollinearity"
-description: "Two predictors carrying nearly the same information."
+description: "Two predictors that carry nearly the same information."
 ---
 
-**In one line:** Collinear predictors fight over the same credit.
+**In plain words:** Collinearity means two predictors are so closely related that the model can't tell their effects apart.
 
-## From first principles
-If two predictors move together, the model can't tell whose effect is whose. Estimates swing, SEs balloon.
+## What it means
+If two predictors always rise and fall together, the model cannot tell which one deserves the credit. Their estimates swing around and their uncertainty grows large.
 
 ## In this project
-Spatial covariance scales correlated up to 0.76, so one scale per model. Cover vs spatial covariance ≤ |0.39| and tree vs scrub −0.02, so they can share a model.
+The three window sizes are related (correlation up to 0.76), so each model uses only one. Cover versus spatial covariance (at most 0.39) and tree versus scrub (−0.02) are weakly related, so they can share a model.
 
-## Connections
-- **Builds on:** [[Correlation]], [[Spearman's Rank Correlation]]
-- **Leads to:** [[Q24 Why not all three scales in one model]], [[Amount versus arrangement of trees]]
+## Related
+- **Read first:** [[Correlation]], [[Spearman's Rank Correlation]]
+- **Read next:** [[Q24 Why not all three scales in one model]], [[Amount versus arrangement of trees]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -4,24 +4,23 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Limitations mapped to the advanced methods that fix them."
+description: "Each limitation of the project, and the more advanced method that would fix it."
 ---
 
-## The question
-What would a more advanced analysis add?
+**Short answer:** Each weakness of the project has a known next step. This table is useful for "what would you do next?" questions.
 
-| Weakness | Next method |
-|:--|:--|
-| [[Imperfect Detection]] | [[Occupancy Model]], [[Multi-Species Occupancy Model]] |
-| [[Nonlinearity]] (the hump) | [[Generalized Additive Model]] with smooth habitat terms |
-| [[Spatial Autocorrelation]] | Spatial smooth of coordinates in a [[Hierarchical GAM]] |
-| Rough [[Property Variance]] | [[Bayesian Statistics]] |
-| [[Underdispersion]] | [[Generalized Poisson Distribution]], [[Conway-Maxwell-Poisson Distribution]] |
-| Richness ignores [[Abundance]] | [[N-Mixture Model]] |
-| [[Confounding]] | Better design, not better math |
+| Weakness | What it means | Next method |
+|:--|:--|:--|
+| [[Imperfect Detection]] | Some species were missed | [[Occupancy Model]], [[Multi-Species Occupancy Model]] |
+| [[Nonlinearity]] | Effects may curve instead of following a straight line | [[Generalized Additive Model]] |
+| [[Spatial Autocorrelation]] | Nearby points are slightly alike | A spatial term in a [[Hierarchical GAM]] |
+| Rough [[Property Variance]] | Only five properties | [[Bayesian Statistics]] |
+| [[Underdispersion]] | Counts vary less than Poisson expects | [[Generalized Poisson Distribution]], [[Conway-Maxwell-Poisson Distribution]] |
+| Richness ignores [[Abundance]] | Counts species, not individual birds | [[N-Mixture Model]] |
+| [[Confounding]] | Property, year and dates are tangled | Better study design, not better statistics |
 
-> [!tip] The insight
-> A well-understood limitation is a map to the next project.
+## If someone asks
+"The next steps would be occupancy models for missed species, a spatial term for nearby points, and surveying each property in more than one year."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

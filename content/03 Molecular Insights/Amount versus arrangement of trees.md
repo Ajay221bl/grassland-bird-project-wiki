@@ -4,23 +4,20 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Tree cover and spatial covariance describe different things."
+description: "Tree cover is how many trees are close by; spatial covariance is how trees and grass are laid out over a wider area."
 ---
 
-## The question
-Why measure trees two ways?
+**Short answer:** Two habitat measures answer two different questions: how many trees are close to the point, and how trees and grass are arranged over a wider area.
 
-## Built from
-- [[Tree Cover]] (amount, near), [[Spatial Covariance]] (arrangement, wider), [[Collinearity]], [[Spearman's Rank Correlation]].
+## Step by step
+1. **Amount:** [[Tree Cover]] is the percent of ground covered by trees within 50 m of the point, measured in the field.
+2. **Arrangement:** [[Spatial Covariance]] describes how tree and grass cover are laid out in a wider window from satellite maps. A solid block of woods next to grass creates a sharp edge; scattered trees don't.
+3. The same amount of trees can be arranged very differently, and birds react to the difference.
+4. The two measures are only weakly related (|ρ| ≤ 0.39, using [[Spearman's Rank Correlation]]), so they carry different information and are not too similar to use together. See [[Collinearity]].
+5. All species: both mattered (M3c, which has both, beat the models with only one). Focal species: the amount of trees close by mattered most.
 
-## The reasoning
-1. Ten trees scattered evenly and ten trees in a block have the same amount, different arrangement.
-2. A block creates a boundary; scatter creates a savanna. Birds react differently.
-3. The two measures correlate only weakly (|ρ| ≤ 0.39), so they carry different information.
-4. All species: both mattered (M3c beat M1 and M2c). Focal: amount near the point dominated.
-
-> [!tip] The insight
-> How much and where are different questions. Ask both.
+## If someone asks
+"Tree cover is how many trees are right around the point. Spatial covariance is how trees and grass are laid out over a wider area. They're only weakly related, so I used both."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

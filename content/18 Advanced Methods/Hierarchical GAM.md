@@ -6,14 +6,14 @@ tags:
   - advanced-methods
 aliases:
   - "HGAM"
-description: "A GAM whose smooths can differ among groups, e.g. a shared habitat curve plus property deviations (Pedersen et al. 2019)."
+description: "A GAM where the curves can differ between groups, like a shared habitat curve plus property differences (Pedersen et al. 2019)."
 ---
 
-**In one line:** Smooth curves plus group structure.
+**In plain words:** A hierarchical GAM combines smooth curves with group baselines, like your property baselines.
 
-## Connections
-- **Builds on:** [[Generalized Additive Model]], [[Random Effect]]
-- **Leads to:** [[Q40 What would you do next]]
+## Related
+- **Read first:** [[Generalized Additive Model]], [[Random Effect]]
+- **Read next:** [[Q40 What would you do next]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

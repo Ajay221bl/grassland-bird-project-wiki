@@ -7,14 +7,14 @@ tags:
 aliases:
   - "\u03c8"
   - "psi"
-description: "The probability that a site is occupied by a species."
+description: "The chance that a species really is present at a site."
 ---
 
-**In one line:** ψ is the chance the species is really there.
+**In plain words:** ψ ("psi") is the probability that a species is truly present at a point, whether or not it was detected.
 
-## Connections
-- **Builds on:** [[Occupancy Model]], [[Probability]]
-- **Leads to:** [[Detection History]], [[Detection Probability]]
+## Related
+- **Read first:** [[Occupancy Model]], [[Probability]]
+- **Read next:** [[Detection History]], [[Detection Probability]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

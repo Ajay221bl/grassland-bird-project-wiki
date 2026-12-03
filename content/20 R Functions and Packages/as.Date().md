@@ -6,13 +6,13 @@ tags:
   - r-functions-and-packages
 aliases:
   - "as.Date"
-description: "Convert date text into a real date."
+description: "Turn date text into a real date R can sort."
 ---
 
-**In one line:** "6/20/2022" with format "%m/%d/%Y" becomes a date.
+**In plain words:** `as.Date()` turns text like "6/20/2022" into a real date, so visits can be sorted in time order.
 
-## Connections
-- **Leads to:** [[arrange()]], [[First-Visit Rule]], [[mutate()]]
+## Related
+- **Read next:** [[arrange()]], [[First-Visit Rule]], [[mutate()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

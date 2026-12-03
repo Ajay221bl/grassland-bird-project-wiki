@@ -7,18 +7,19 @@ tags:
 aliases:
   - "lapply"
   - "sapply"
-description: "Apply a function to every element of a list; sapply simplifies to a vector."
+description: "Do the same thing to every item in a list."
 ---
 
-**In one line:** Do the same thing to everything in a list.
+**In plain words:** `lapply()` repeats one action for every item in a list, like "fit this model for each of the eight formulas".
 
 ```r
 lapply(mods, function(f) glmer(f, family = "poisson", data = ptClean))
 ```
+`sapply()` does the same but simplifies the result into a plain list of values.
 
-## Connections
-- **Builds on:** [[Writing Functions]]
-- **Leads to:** [[lme4 and glmer()]], [[Candidate Model Set]]
+## Related
+- **Read first:** [[Writing Functions]]
+- **Read next:** [[lme4 and glmer()]], [[Candidate Model Set]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -28,7 +28,7 @@ description: "Every round of written feedback from Dr. Caleb P. Roberts and how 
 - Suggested topic sentence: "Tree-grass boundary strength at 65.61 ha, percent tree cover, and percent shrub cover best explained patterns in all-species richness." → [[Q04 What is the main finding]]
 - On the scale result: "This is very interesting!" → [[Q28 Why does the best scale differ]]
 
-## Connections
+## Related
 [[Project History]] · [[Q48 What would Dr Roberts ask]]
 
 ---

@@ -4,17 +4,17 @@ type: atomic
 tags:
   - atomic
   - statistics-foundations
-description: "A quantity whose value is unknown until observed."
+description: "A quantity whose value is not known until you measure it."
 ---
 
-**In one line:** A random variable is a number waiting to be measured.
+**In plain words:** A random variable is a number you can't know in advance, like how many species you will find at a point tomorrow.
 
-## From first principles
-Before you survey a point, its richness is uncertain. You can say which values are likely, not which one will occur. That uncertain quantity is a random variable, described by a [[Probability Distribution]].
+## What it means
+Before you survey a point, you don't know its species count. You can say which values are likely, but not which one will happen. That uncertain number is a random variable, and a [[Probability Distribution]] describes it.
 
-## Connections
-- **Builds on:** [[Probability]]
-- **Leads to:** [[Probability Distribution]], [[Stochastic Part]]
+## Related
+- **Read first:** [[Probability]]
+- **Read next:** [[Probability Distribution]], [[Stochastic Part]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

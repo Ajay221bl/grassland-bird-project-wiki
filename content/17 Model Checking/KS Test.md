@@ -7,17 +7,17 @@ tags:
 aliases:
   - "Kolmogorov-Smirnov test"
   - "Uniformity test"
-description: "Tests whether residuals follow the expected (uniform) distribution."
+description: "A test of whether the residuals are spread evenly (uniformly) as expected."
 ---
 
-**In one line:** Is the residual distribution flat?
+**In plain words:** The KS test checks whether the scaled residuals are spread evenly from 0 to 1, as they should be.
 
 ## In this project
-All species p = 0.11 (uniform overall). Focal p = 0.017 (not quite, mainly the bunching).
+All species: p = 0.11, so the overall spread is acceptable. Focal: p = 0.017, slightly off, mainly because of the bunching in the middle.
 
-## Connections
-- **Builds on:** [[Uniform Distribution]]
-- **Leads to:** [[QQ Plot]], [[Outlier Test]]
+## Related
+- **Read first:** [[Uniform Distribution]]
+- **Read next:** [[QQ Plot]], [[Outlier Test]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

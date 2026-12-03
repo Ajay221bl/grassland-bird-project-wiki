@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "ggsave"
-description: "Save a ggplot to a file."
+description: "Save a ggplot graph to a file."
 ---
 
-**In one line:** Plot to PNG at 300 dpi.
+**In plain words:** `ggsave()` saves a graph as an image file (here PNG at 300 dpi).
 
-## Connections
-- **Builds on:** [[ggplot2]]
-- **Leads to:** [[png() and dev.off()]], [[MOC - Figures and Results]]
+## Related
+- **Read first:** [[ggplot2]]
+- **Read next:** [[png() and dev.off()]], [[MOC - Figures and Results]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

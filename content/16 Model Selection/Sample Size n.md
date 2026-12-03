@@ -6,16 +6,16 @@ tags:
   - model-selection
 aliases:
   - "n"
-description: "The number of observations: 376 points."
+description: "The number of observations: here, 376 points."
 ---
 
-**In one line:** n is how many independent rows you have.
+**In plain words:** n is the number of independent rows in your data: 376 points.
 
 ## In this project
-n = 376 in the AICc correction, and n − K = 369 residual degrees of freedom for M3c.
+n = 376 is used in the AICc correction.
 
-## Connections
-- **Leads to:** [[AICc]], [[Residual Degrees of Freedom]], [[Sampling Unit]]
+## Related
+- **Read next:** [[AICc]], [[Residual Degrees of Freedom]], [[Sampling Unit]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

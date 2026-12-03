@@ -9,7 +9,7 @@ aliases:
 description: "Every limitation, what it could do, and how it was or could be handled."
 ---
 
-| Limitation | What it could do | Handling or fix |
+| Limitation | What it could do to the results | What was done, or the fix |
 |:--|:--|:--|
 | [[Imperfect Detection]] | Detection differences could look like habitat effects | Three visits; wind and sky in every model; next: [[Occupancy Model]] |
 | [[Underdispersion]] | Intervals too wide (conservative) | [[Generalized Poisson Distribution]] refit: same conclusions |
@@ -25,10 +25,10 @@ description: "Every limitation, what it could do, and how it was or could be han
 | 40 points dropped ([[Complete-Case Analysis]]) | Sample may lean to drier points | Unavoidable; stated |
 | Roadside and observer not modeled | Possible detection differences | Future detection covariates |
 
-> [!tip] Key idea
-> A limitation is not a confession. Say what it could do and what you did or would do about it.
+> [!tip] How to talk about a limitation
+> Say what it is, what it could do to the results, and what you did or would do about it.
 
-## Connections
+## Related
 [[Every weakness points to its next method]] · [[Q36 Other limitations]]
 
 ---

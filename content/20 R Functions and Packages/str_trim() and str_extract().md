@@ -7,14 +7,14 @@ tags:
 aliases:
   - "str_trim"
   - "str_extract"
-description: "Trim spaces from text; pull out the part of text matching a pattern."
+description: "Remove spaces from the ends of text; pull out the part of text matching a pattern."
 ---
 
-**In one line:** Clean text, then take what you need.
+**In plain words:** `str_trim()` removes stray spaces; `str_extract()` pulls out the part of the text you want (like "BK" from "BK1001").
 
-## Connections
-- **Builds on:** [[Regular Expression]]
-- **Leads to:** [[Stray Spaces in Codes]], [[Property]]
+## Related
+- **Read first:** [[Regular Expression]]
+- **Read next:** [[Stray Spaces in Codes]], [[Property]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

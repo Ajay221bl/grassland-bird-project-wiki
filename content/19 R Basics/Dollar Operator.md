@@ -4,14 +4,14 @@ type: atomic
 tags:
   - atomic
   - r-basics
-description: "Takes one column from a table."
+description: "Picks one column out of a table."
 ---
 
-**In one line:** `ptClean$Site` is the Site column.
+**In plain words:** `$` picks a column from a table. `ptClean$Site` means "the Site column of ptClean".
 
-## Connections
-- **Builds on:** [[Data Frame and Tibble]]
-- **Leads to:** [[Double Bracket Indexing]]
+## Related
+- **Read first:** [[Data Frame and Tibble]]
+- **Read next:** [[Double Bracket Indexing]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

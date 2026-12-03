@@ -8,23 +8,20 @@ aliases:
   - "Fire"
   - "Grazing"
   - "Mowing"
-description: "An event that kills or removes plants and resets succession, such as fire, grazing, mowing or flooding."
+description: "An event like fire, grazing, mowing or flooding that kills or removes plants and keeps land from turning into forest."
 ---
 
-**In one line:** Disturbance is whatever knocks plants back and keeps an ecosystem from drifting to its default.
+**In plain words:** A disturbance is anything that knocks plants back, such as fire, grazing, mowing or a flood.
 
-## From first principles
-Plant communities change over time. Grass gives way to shrubs, shrubs to trees. Ecologists call this succession. A disturbance interrupts it: a fire burns young trees, cattle eat seedlings, a mower cuts them, a flood drowns them. Grasslands evolved with frequent disturbance. Take it away, and succession marches on toward woodland.
+## What it means
+Plant communities change over time if left alone: grass gives way to shrubs, and shrubs give way to trees. Ecologists call this succession. A disturbance interrupts it. A fire burns young trees, cattle eat seedlings, a mower cuts them, a flood drowns them. Grasslands need regular disturbance to stay open.
 
 ## In this project
-The guide names fire, grazing, mowing, flooding and dry climate as the forces that keep grasslands open. Managers on the five properties use some of these tools. Differences in management are one of the unmeasured things bundled into "property".
+Fire, grazing, mowing, flooding and dry weather are the forces that keep grasslands open. Managers on the five properties use some of these tools. Differences in management between properties were not measured, so they are hidden inside "property" in your models.
 
-## The insight
-> Stability is the enemy of grassland. It needs the right kind of trouble, often.
-
-## Connections
-- **Builds on:** [[Grassland]]
-- **Leads to:** [[Woody Encroachment]], [[Grassland Management]]
+## Related
+- **Read first:** [[Grassland]]
+- **Read next:** [[Woody Encroachment]], [[Grassland Management]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

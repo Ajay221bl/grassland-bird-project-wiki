@@ -6,17 +6,17 @@ tags:
   - model-checking
 aliases:
   - "Outliers"
-description: "Tests whether too many observations fall outside all simulations."
+description: "A test of whether too many points fall outside all the simulated values."
 ---
 
-**In one line:** Are there more extreme points than the model allows?
+**In plain words:** The outlier test checks whether there are more extreme points than the model allows.
 
 ## In this project
-Not significant: p = 0.1 (all species), 0.82 (focal).
+No problem: p = 0.1 for all species and 0.82 for focal.
 
-## Connections
-- **Builds on:** [[Scaled Residual]]
-- **Leads to:** [[KS Test]], [[Model Assumptions]]
+## Related
+- **Read first:** [[Scaled Residual]]
+- **Read next:** [[KS Test]], [[Model Assumptions]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

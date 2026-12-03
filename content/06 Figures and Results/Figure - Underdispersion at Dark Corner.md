@@ -11,9 +11,9 @@ description: "Dark Corner richness versus the Poisson distribution with the same
 
 ![[fig_underdispersion.png]]
 
-Bars: observed counts. Line: Poisson prediction. Real counts are bunched tighter around the middle (variance 8.01, mean 12.54).
+**In plain words:** The bars are the real species counts at Dark Corner; the line is what a Poisson distribution with the same average would look like. The real counts are bunched more tightly around the middle (spread 8.01 versus average 12.54). That's underdispersion.
 
-## Connections
+## Related
 [[Underdispersion]] · [[Poisson Distribution]] · [[Dark Corner Tract]] · [[Why species richness is underdispersed]]
 
 ---

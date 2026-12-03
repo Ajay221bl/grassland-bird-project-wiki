@@ -9,14 +9,14 @@ aliases:
 description: "Add matching columns from a second table, keeping every row of the first."
 ---
 
-**In one line:** Keep everything on the left; bring matches from the right.
+**In plain words:** `left_join()` adds information from a second table, keeping every row of the first table even if there is no match.
 
 ## In this project
-Visits with no ground species have no match and get NA, then 0. That keeps zero-richness visits and points in the data.
+Visits with no ground species have no match in the species-count table, so they get NA, which is then set to 0. That keeps zero-species visits in the data instead of losing them.
 
-## Connections
-- **Builds on:** [[Join]]
-- **Leads to:** [[replace_na() and coalesce()]], [[semi_join()]]
+## Related
+- **Read first:** [[Join]]
+- **Read next:** [[replace_na() and coalesce()]], [[semi_join()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

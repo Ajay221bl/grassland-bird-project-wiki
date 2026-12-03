@@ -6,17 +6,17 @@ tags:
   - model-checking
 aliases:
   - "Quantile-quantile plot"
-description: "Plots residuals against where they should be under a perfect model; good fits follow the diagonal."
+description: "A plot of residuals against where they should be under a perfect model; a good fit follows the diagonal line."
 ---
 
-**In one line:** On the line is good. Bends are messages.
+**In plain words:** A QQ plot compares the residuals with what a perfect model would give. Points on the diagonal line = good.
 
 ## In this project
-Left panel of the DHARMa plots. Close to the diagonal with a slight S-shape from underdispersion.
+The left panel of each DHARMa plot. Close to the diagonal, with a slight S-shape caused by the tight spread.
 
-## Connections
-- **Builds on:** [[Scaled Residual]]
-- **Leads to:** [[KS Test]], [[Figure - DHARMa Residuals]]
+## Related
+- **Read first:** [[Scaled Residual]]
+- **Read next:** [[KS Test]], [[Figure - DHARMa Residuals]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

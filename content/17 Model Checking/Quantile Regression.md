@@ -6,16 +6,16 @@ tags:
   - model-checking
 aliases:
   - "Quantile curves"
-description: "A regression line for a chosen percentile (here 25%, 50%, 75%) of the residuals."
+description: "Lines fitted to the 25th, 50th and 75th percentiles of the residuals."
 ---
 
-**In one line:** Lines that should sit flat at 0.25, 0.5 and 0.75.
+**In plain words:** In the right panel of the DHARMa plot, three lines show the lower quarter, the middle and the upper quarter of the residuals. They should be flat, at 0.25, 0.5 and 0.75.
 
 ## In this project
-Right panel of the DHARMa plots: residuals against rank-transformed predictions, with three quantile curves.
+Residuals are plotted against the model's predictions, with these three lines on top.
 
-## Connections
-- **Leads to:** [[Quantile Test]], [[Nonlinearity]], [[Figure - DHARMa Residuals]]
+## Related
+- **Read next:** [[Quantile Test]], [[Nonlinearity]], [[Figure - DHARMa Residuals]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

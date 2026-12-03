@@ -9,18 +9,16 @@ aliases:
 description: "\"Response ~ predictors\": the model's structure written as text."
 ---
 
-**In one line:** `y ~ x` means y explained by x.
+**In plain words:** A formula tells R what to predict and from what. `y ~ x` means "predict y from x".
 
 ```r
 CumRichness ~ Tree50_z + Scrub50_z + WindMean + SkyMean + (1|Site)
 ```
+Read: species count predicted by tree cover, scrub cover, wind and sky, with a separate baseline for each property.
 
-## Watch out
-`~` has three meanings: "explained by" in a formula, "a function of .x" inside `across()`, and "is distributed as" in math. Context decides.
-
-## Connections
-- **Builds on:** [[Response Variable]], [[Covariate]]
-- **Leads to:** [[paste() and as.formula()]], [[Random Intercept]]
+## Related
+- **Read first:** [[Response Variable]], [[Covariate]]
+- **Read next:** [[paste() and as.formula()]], [[Random Intercept]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

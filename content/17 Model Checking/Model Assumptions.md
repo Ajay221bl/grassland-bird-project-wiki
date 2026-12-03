@@ -6,22 +6,22 @@ tags:
   - model-checking
 aliases:
   - "Assumptions"
-description: "The conditions under which a model's estimates and intervals are trustworthy."
+description: "The conditions that must hold for a model's results to be trustworthy."
 ---
 
-**In one line:** Every model makes promises about the data. Check them.
+**In plain words:** Every model assumes certain things about the data. If those assumptions are badly wrong, the results can mislead.
 
-## The six for this project's Poisson GLMMs
-1. Variance equals mean given predictors.
-2. Straight-line effects on the log scale.
-3. Points independent after accounting for property, including in space.
-4. Property intercepts normally distributed (can't check with five).
-5. No single point drives results.
-6. Fit converged and not singular.
+## The six assumptions of your models
+1. The spread of counts equals their average (Poisson). → Checked: data were tighter (underdispersed).
+2. Effects are straight lines on the log scale. → Checked: slight hump for all species.
+3. Points are independent once property is accounted for, including nearby points. → Checked: weak spatial similarity.
+4. Property baselines follow a bell curve. → Can't really check with only five properties.
+5. No single point drives the results. → Checked: no outlier problem.
+6. The fit converged and is not singular. → Checked: all clean.
 
-## Connections
-- **Builds on:** [[Model Diagnostics]]
-- **Leads to:** [[Underdispersion]], [[Nonlinearity]], [[Spatial Autocorrelation]], [[Outlier Test]]
+## Related
+- **Read first:** [[Model Diagnostics]]
+- **Read next:** [[Underdispersion]], [[Nonlinearity]], [[Spatial Autocorrelation]], [[Outlier Test]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

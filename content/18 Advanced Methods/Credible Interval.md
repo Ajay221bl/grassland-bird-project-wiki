@@ -4,14 +4,14 @@ type: atomic
 tags:
   - atomic
   - advanced-methods
-description: "A Bayesian interval: 95% posterior probability that the parameter lies inside."
+description: "A Bayesian range with a 95% probability of containing the true value."
 ---
 
-**In one line:** The interval people think a confidence interval is.
+**In plain words:** A credible interval is the Bayesian version of a confidence interval: a range that has a 95% chance of holding the true value.
 
-## Connections
-- **Builds on:** [[Posterior]]
-- **Leads to:** [[Confidence Interval]], [[Bayesian Statistics]]
+## Related
+- **Read first:** [[Posterior]]
+- **Read next:** [[Confidence Interval]], [[Bayesian Statistics]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

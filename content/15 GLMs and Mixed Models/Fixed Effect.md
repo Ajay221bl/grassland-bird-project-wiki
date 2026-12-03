@@ -6,19 +6,19 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Fixed effects"
-description: "A parameter estimated freely, such as the slope for tree cover."
+description: "An effect the model estimates directly, such as the effect of tree cover."
 ---
 
-**In one line:** A fixed effect is a number the model estimates directly.
+**In plain words:** A fixed effect is an effect the model estimates as its own number, like "the effect of tree cover".
 
-## From first principles
-Use fixed effects for things you want to estimate as such: the effect of tree cover, of wind. If you made property fixed, you'd get five free intercepts, learning about these five properties only.
+## What it means
+Use fixed effects for things whose effect you want to know: tree cover, wind. If you made property a fixed effect, you would get five separate property numbers and learn only about those five properties.
 
 ## In this project
-All β coefficients: intercept, habitat slopes, wind, sky.
+The starting value, the habitat effects, wind and sky are all fixed effects.
 
-## Connections
-- **Leads to:** [[Random Effect]], [[GLMM]], [[Q15 Why random not fixed]]
+## Related
+- **Read next:** [[Random Effect]], [[GLMM]], [[Q15 Why random not fixed]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

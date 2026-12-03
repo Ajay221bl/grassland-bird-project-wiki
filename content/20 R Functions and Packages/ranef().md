@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "ranef"
-description: "Extracts each group's predicted random effect."
+description: "Pulls out each group's estimated baseline shift."
 ---
 
-**In one line:** Each property's predicted deviation; exp() gives its multiplier.
+**In plain words:** `ranef()` gives each property's estimated shift from average. exp() of it gives the "times average" number.
 
-## Connections
-- **Builds on:** [[Random Intercept]], [[Shrinkage]]
-- **Leads to:** [[VarCorr()]], [[Results Tables]]
+## Related
+- **Read first:** [[Random Intercept]], [[Shrinkage]]
+- **Read next:** [[VarCorr()]], [[Results Tables]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

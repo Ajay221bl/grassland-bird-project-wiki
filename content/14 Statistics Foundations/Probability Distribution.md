@@ -6,20 +6,20 @@ tags:
   - statistics-foundations
 aliases:
   - "Distribution"
-description: "A rule saying how likely each possible value of a random variable is."
+description: "A rule that says how likely each possible value is."
 ---
 
-**In one line:** A distribution is the shape of uncertainty.
+**In plain words:** A probability distribution lists every possible value and how likely it is.
 
-## From first principles
-List every possible value and its probability, or draw a curve over a range. That is a distribution. Each family has a few parameters that set its center and spread.
+## What it means
+You can show it as a table (value → probability) or as a curve. Each family of distributions (Poisson, normal, and so on) has a few numbers that set where its center is and how wide it is.
 
 ## In this project
-Poisson for richness; generalized Poisson as a check; normal for the property intercepts.
+Poisson for species counts; generalized Poisson as a check; normal for the property baselines.
 
-## Connections
-- **Builds on:** [[Random Variable]]
-- **Leads to:** [[Continuous and Discrete]], [[Poisson Distribution]], [[Normal Distribution]]
+## Related
+- **Read first:** [[Random Variable]]
+- **Read next:** [[Continuous and Discrete]], [[Poisson Distribution]], [[Normal Distribution]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -4,17 +4,17 @@ type: atomic
 tags:
   - atomic
   - advanced-methods
-description: "How many individuals of a species are present."
+description: "How many individual birds of a species are present."
 ---
 
-**In one line:** Richness counts kinds; abundance counts individuals.
+**In plain words:** Abundance is how many individuals there are. Richness counts kinds; abundance counts birds.
 
 ## In this project
-Not modeled. Richness can't show whether habitat changes how many Dickcissels there are.
+Not modeled. Richness cannot show whether habitat changes how many Dickcissels there are, only whether there are any.
 
-## Connections
-- **Builds on:** [[Species Richness]]
-- **Leads to:** [[N-Mixture Model]], [[Limitations]]
+## Related
+- **Read first:** [[Species Richness]]
+- **Read next:** [[N-Mixture Model]], [[Limitations]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

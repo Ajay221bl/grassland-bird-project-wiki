@@ -8,20 +8,20 @@ aliases:
   - "Alpha code"
   - "Species code"
   - "SpeciesCode"
-description: "A four-letter abbreviation for a bird species, such as DICK for Dickcissel."
+description: "A four-letter short code for a bird species, such as DICK for Dickcissel."
 ---
 
-**In one line:** Field biologists write birds as four-letter codes.
+**In plain words:** Bird surveyors write each species as a four-letter code, like NOBO for Northern Bobwhite.
 
-## From first principles
-Writing "Northern Bobwhite" two hundred times a morning is slow. So ornithologists use alpha codes built from the name: first letters of each word, NOBO. Each code stands for exactly one species. To a computer, a code is just text, so the text must be exact.
+## What it means
+Writing "Northern Bobwhite" two hundred times a morning is slow, so bird biologists use codes made from the name: the first letters of each word, NOBO. Each code means exactly one species. To a computer, a code is just text, so it must be typed exactly the same every time.
 
 ## In this project
-The column `SpeciesCode` holds these codes. Two codes in the raw file had stray spaces, " FISP" and "EUST ", so the raw file showed 91 codes for 89 species. See [[Stray Spaces in Codes]].
+The column `SpeciesCode` holds these codes. Two codes in the raw file had stray spaces (" FISP" and "EUST "), so the computer saw 91 codes instead of 89 species. The cleaning script fixes this. See [[Stray Spaces in Codes]].
 
-## Connections
-- **Builds on:** [[Species and Scientific Names]]
-- **Leads to:** [[Stray Spaces in Codes]], [[str_trim() and str_extract()]]
+## Related
+- **Read first:** [[Species and Scientific Names]]
+- **Read next:** [[Stray Spaces in Codes]], [[str_trim() and str_extract()]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,33 +7,33 @@ tags:
 aliases:
   - "Overview"
   - "The project in one page"
-description: "The whole project on one page."
+description: "The whole project on one page, in plain English."
 ---
 
 **Title:** Bird Species Richness in Fragmented Arkansas Grasslands. BIOL580V Ecological Modeling, Dr. Caleb P. Roberts, Fall 2026.
 
-## The question
-At a survey point, how much of the variation in bird richness is explained by the habitat around it, and how much of the difference among five properties does that habitat account for?
+## The question in plain words
+Some survey points have more bird species than others. Is that mostly because of **which property** the point is on, or because of **the trees and grass right around the point**?
 
 ## The data
-[[USGS Data Release]]: 7,742 records, 89 species, 416 points, 5 properties, 2022 and 2023, three visits per point. Habitat: [[Tree Cover]], [[Scrub Cover]], [[Spatial Covariance]].
+Bird surveys from a [[USGS Data Release]]: 7,742 records, 89 species, 416 points on 5 properties in Arkansas, surveyed in 2022 and 2023, three visits per point. Habitat measures: [[Tree Cover]] and [[Scrub Cover]] within 50 m (from the field) and [[Spatial Covariance]] (from satellite maps, at three scales).
 
-## The design
-Visits combined: one row per point ([[Sampling Unit]]). Two responses: all species and the six [[Focal Species]]. 376 complete points.
+## What was counted
+For each point, the three visits were combined into one number: how many different species were seen on the ground ([[Sampling Unit]], [[Cumulative Richness]]). This was done twice: for all species, and for the six grassland specialists ([[Focal Species]]). 376 points had complete habitat data.
 
 ## The models
-Eight Poisson [[GLMM|GLMMs]] per response, specified in advance, each with mean wind, mean sky and `(1|Site)`, ranked once by [[AICc]].
+Eight Poisson [[GLMM|GLMMs]] for each count, all decided in advance. Every model includes average wind, average sky and a separate baseline for each property, `(1|Site)`. They were ranked once with [[AICc]].
 
 ## The answer
-Habitat explained richness far better than property alone. All species: highest near tree-grass boundaries, rising slightly with tree and scrub cover. Focal: 35% fewer per SD of tree cover. Habitat removed 52% and 58% of the property variance.
+- Habitat explained species counts far better than property alone (by 29.5 and 42.7 AICc).
+- **All species:** most species near tree-grass boundaries, and slightly more with more tree and scrub cover.
+- **Grassland specialists:** about 35% fewer for each SD more tree cover.
+- Adding habitat shrank the differences between properties by 52% (all species) and 58% (specialists), so about half of the "property effect" was really habitat.
 
 ## The caveats
-Property confounded with year and dates; richness counts detections; underdispersion (conservative intervals); weak spatial autocorrelation; a hump suggesting nonlinearity.
+Each property was surveyed in only one year and date window ([[Confounding]]); the count is species **detected**, not species present; counts vary less than Poisson expects, which makes the results cautious; nearby points are weakly alike; and some effects may curve.
 
-> [!tip] Key idea
-> "Property" is a bundle. Habitat is a specific, testable explanation. The models ask how much of the bundle the specific explanation can replace.
-
-## Connections
+## Related
 [[Presentation Q&A Cheat Sheet]] · [[Results Tables]] · [[Limitations]] · [[Project History]]
 
 ---

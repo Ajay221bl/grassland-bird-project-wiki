@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "VarCorr"
-description: "Extracts random-effect variances from a fitted model."
+description: "Pulls the random-effect variances out of a fitted model."
 ---
 
-**In one line:** Get σ² for property.
+**In plain words:** `VarCorr()` gets the property variance from a model, used to calculate the 52% and 58% drops.
 
-## Connections
-- **Builds on:** [[Property Variance]]
-- **Leads to:** [[ranef()]], [[How the shrinking property variance answers the property question]]
+## Related
+- **Read first:** [[Property Variance]]
+- **Read next:** [[ranef()]], [[How the shrinking property variance answers the property question]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

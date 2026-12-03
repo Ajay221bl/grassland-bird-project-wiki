@@ -6,23 +6,23 @@ tags:
   - ecology
 aliases:
   - "Richness"
-description: "The number of different species."
+description: "The number of different species at a place."
 ---
 
-**In one line:** Species richness is how many different species there are.
+**In plain words:** Species richness is how many different species are found at a place.
 
-## From first principles
-The simplest summary of variety is a count of kinds. Richness hides three things. Identity: eleven woodland species and eleven grassland species both give 11. Abundance: one Dickcissel or thirty, still one species. Detection: it counts species that were found, not species that were there.
+## What it means
+If you find 3 cardinals and 1 Dickcissel, the richness is 2 (two species), not 4 (four birds). Richness is simple, but it hides three things:
+- **Which species:** 11 woodland species and 11 grassland species both give 11.
+- **How many birds:** one Dickcissel or thirty, it still counts as one species.
+- **Missed birds:** it counts species that were found, not all species that were there.
 
 ## In this project
-Two richness responses per point: all species and the six focal species, both as [[Cumulative Richness]] across three visits. All-species richness ranged 3 to 22 (mean 11.3); focal 0 to 4 (mean 0.97).
+Your response is richness at each point, counted two ways: all species, and the six focal species. Both combine the three visits ([[Cumulative Richness]]). All species ranged from 3 to 22 per point (average 11.3); focal species from 0 to 4 (average 0.97).
 
-## The insight
-> Richness is easy to count and easy to misread. Ask which species, how many, and how sure.
-
-## Connections
-- **Builds on:** [[Biodiversity]], [[Species and Scientific Names]]
-- **Leads to:** [[Cumulative Richness]], [[Imperfect Detection]], [[Why observed richness is not true richness]]
+## Related
+- **Read first:** [[Biodiversity]], [[Species and Scientific Names]]
+- **Read next:** [[Cumulative Richness]], [[Imperfect Detection]], [[Why observed richness is not true richness]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

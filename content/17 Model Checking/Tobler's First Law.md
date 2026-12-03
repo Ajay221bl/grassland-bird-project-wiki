@@ -9,10 +9,13 @@ aliases:
 description: "\"Everything is related to everything else, but near things are more related than distant things\" (Tobler 1970)."
 ---
 
-**In one line:** Near things are more alike.
+**In plain words:** Things that are close together tend to be more alike than things far apart.
 
-## Connections
-- **Leads to:** [[Spatial Autocorrelation]], [[Moran's I]], [[Inverse-Distance Weights]]
+## In this project
+This is why you checked whether nearby points had similar leftovers.
+
+## Related
+- **Read next:** [[Spatial Autocorrelation]], [[Moran's I]], [[Inverse-Distance Weights]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

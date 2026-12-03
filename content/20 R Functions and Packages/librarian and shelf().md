@@ -7,18 +7,18 @@ tags:
 aliases:
   - "librarian"
   - "shelf"
-description: "Installs (if needed) and loads packages in one call."
+description: "Installs packages if needed and loads them, in one line."
 ---
 
-**In one line:** One line loads everything, installing what's missing.
+**In plain words:** `shelf()` (from the librarian package) loads all the packages in one line and installs any that are missing.
 
 ```r
 shelf(tidyverse, lme4, MuMIn, performance, DHARMa, glmmTMB, here, lib = tempdir(), quiet = TRUE)
 ```
 
-## Connections
-- **Builds on:** [[Package]]
-- **Leads to:** [[Reproducibility]], [[Session Info]]
+## Related
+- **Read first:** [[Package]]
+- **Read next:** [[Reproducibility]], [[Session Info]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

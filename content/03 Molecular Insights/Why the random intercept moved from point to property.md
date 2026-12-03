@@ -4,30 +4,23 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "The design change from the Project Report to the Final Draft."
+description: "The design change between the Project Report and the Final Draft."
 ---
 
-## The question
-Why did the random intercept move from `(1|PtNum)` to `(1|Site)`?
+**Short answer:** In the Report the baseline was per point and it didn't work. In the Final Draft it is per property, which is where the real grouping is.
 
-## Built from
-- [[Point-Visit]] rows in the Report.
-- [[Singular Fit]]: the point variance was estimated at zero for all species.
-- [[Property Variance]]: the quantity that answers the research question.
-- [[Why two layers of dependence need two fixes]].
+## Step by step
+1. **Report:** each visit was a row ([[Point-Visit]]), with a baseline for each point to handle the repeat visits.
+2. The point-level spread came out as exactly zero for all species. That is a [[Singular Fit]]: the model couldn't use that part.
+3. Dr. Roberts pointed out that the bigger grouping, points within properties, was ignored.
+4. **Final Draft:** visits are combined (one row per point), and the baseline is per property.
+5. Bonus: now you can measure how much the property differences shrink when habitat is added ([[Property Variance]]). That directly answers the research question.
 
-## The reasoning
-1. Report: visits as rows, point intercept to handle repeats.
-2. The point variance hit zero for all species: singular fits.
-3. Dr. Roberts: the bigger dependence is points within properties, which was ignored.
-4. Final Draft: combine visits (layer one gone), intercept for property (layer two modeled).
-5. Bonus: the property variance and its drop with habitat now answer "how much of property is habitat?".
+## In this project
+No singular fits, and a clearer answer to "is it the property or the habitat?". See also [[Why two layers of dependence need two fixes]].
 
-## So in this project
-No singular fits, a cleaner question, and a more modest, more trustworthy answer.
-
-> [!tip] The insight
-> Put the random effect where the dependence that matters lives, not where it is easiest to see.
+## If someone asks
+"In the Report the point-level effect came out as zero, so following my advisor's feedback I combined visits per point and used a baseline for each property instead."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

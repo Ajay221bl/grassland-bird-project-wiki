@@ -7,14 +7,14 @@ tags:
 aliases:
   - "Smooth"
   - "Spline"
-description: "A flexible curve f(x) estimated from the data with a penalty against wiggles."
+description: "A flexible curve estimated from the data, kept from wiggling too much."
 ---
 
-**In one line:** A curve that is as straight as possible and as bent as necessary.
+**In plain words:** A smooth term is a flexible curve: as straight as possible, and as curved as the data require.
 
-## Connections
-- **Builds on:** [[Generalized Additive Model]]
-- **Leads to:** [[Hierarchical GAM]], [[Spatial Autocorrelation]]
+## Related
+- **Read first:** [[Generalized Additive Model]]
+- **Read next:** [[Hierarchical GAM]], [[Spatial Autocorrelation]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

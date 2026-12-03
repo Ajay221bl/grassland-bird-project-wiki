@@ -9,13 +9,13 @@ aliases:
 description: "Stack tables on top of each other."
 ---
 
-**In one line:** Glue tables vertically.
+**In plain words:** `bind_rows()` stacks tables vertically.
 
 ## In this project
-Combines the all-species and focal results into one file.
+It combines the all-species and focal results into one file.
 
-## Connections
-- **Leads to:** [[Results Tables]], [[Data Frame and Tibble]], [[tibble()]]
+## Related
+- **Read next:** [[Results Tables]], [[Data Frame and Tibble]], [[tibble()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

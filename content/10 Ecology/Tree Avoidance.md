@@ -4,20 +4,20 @@ type: atomic
 tags:
   - atomic
   - ecology
-description: "The tendency of grassland specialists to stay away from trees and the edges they create."
+description: "The habit of grassland specialist birds of staying away from trees and edges."
 ---
 
-**In one line:** Many grassland birds keep their distance from trees.
+**In plain words:** Many grassland birds keep away from trees.
 
-## From first principles
-A tree in a prairie is a lookout post for hawks, a perch for cowbirds that lay eggs in other birds' nests, and a shade-maker that thins the grass. For a ground-nesting bird, each tree raises the risk of losing a nest. Over generations, birds that avoided trees left more offspring. Avoidance is evolved caution.
+## What it means
+To a ground-nesting bird, a tree in a field is a danger sign. Hawks watch from it, cowbirds (which lay eggs in other birds' nests) use it, and it shades the grass. Each nearby tree raises the chance of losing a nest. Over many generations, birds that avoided trees raised more young, so avoiding trees became normal behavior.
 
 ## In this project
-Thompson et al. (2014) documented tree avoidance by prairie birds; Berry et al. (2026) showed the six [[Focal Species]] avoid tree-grass boundaries. In this project, focal richness fell by 35% per SD of [[Tree Cover]] within 50 m, rate ratio 0.65.
+Thompson et al. (2014) showed that prairie birds avoid trees, and Berry et al. (2026) showed that your six [[Focal Species]] avoid tree-grass edges. Your own result: focal species fell by 35% for each step (35 percentage points) of [[Tree Cover]] within 50 m (rate ratio 0.65).
 
-## Connections
-- **Builds on:** [[Grassland Birds]], [[Woody Encroachment]]
-- **Leads to:** [[Grassland Core]], [[Specialist Species]]
+## Related
+- **Read first:** [[Grassland Birds]], [[Woody Encroachment]]
+- **Read next:** [[Grassland Core]], [[Specialist Species]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,20 +7,20 @@ tags:
 aliases:
   - "JUNMASK"
   - "Masked pixels"
-description: "Removing flooded pixels from satellite imagery, leaving missing values."
+description: "Blanking out flooded areas in satellite images, which leaves missing values."
 ---
 
-**In one line:** Flooded ground was blanked out of the maps.
+**In plain words:** Flooded ground was blanked out of the satellite maps, so some points have no value.
 
-## From first principles
-Water confuses vegetation estimates. A flooded field looks nothing like a dry one from space. So analysts mask, or blank out, flooded pixels. Masked pixels give no cover value, so any window that depends on them gives no covariance.
+## What it means
+Water confuses the satellite plant estimates; a flooded field looks nothing like a dry one from space. So mapmakers "mask" (blank out) flooded pixels. A blanked pixel has no cover value, so a window that includes it has no covariance value.
 
 ## In this project
-Spatial covariance is missing at 39 points for this reason (the habitat file name includes "JUNMASK"). Those points were dropped. See [[Complete-Case Analysis]].
+Spatial covariance is missing at 39 points for this reason (the habitat file name includes "JUNMASK", June mask). Those points were dropped. See [[Complete-Case Analysis]].
 
-## Connections
-- **Builds on:** [[Remote Sensing]], [[Pixel]]
-- **Leads to:** [[Missing Value (NA)]], [[Complete-Case Analysis]]
+## Related
+- **Read first:** [[Remote Sensing]], [[Pixel]]
+- **Read next:** [[Missing Value (NA)]], [[Complete-Case Analysis]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

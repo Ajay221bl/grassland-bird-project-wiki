@@ -6,20 +6,20 @@ tags:
   - habitat-measurement
 aliases:
   - "Habitat covariates"
-description: "A measured habitat variable used as a predictor."
+description: "A measured habitat number used as a predictor in a model."
 ---
 
-**In one line:** A number describing the habitat at a point, fed to the model.
+**In plain words:** A habitat covariate is a number describing the habitat at a point that the model uses to predict species.
 
-## From first principles
-A hypothesis about habitat needs habitat in numbers. A covariate is any predictor. A habitat covariate is one that describes the place, as opposed to one that describes survey conditions.
+## What it means
+"Covariate" means any predictor in a model. A habitat covariate describes the place (like tree cover), as opposed to one that describes the survey conditions (like wind).
 
 ## In this project
-Five: [[Spatial Covariance]] at three scales, [[Tree Cover]] and [[Scrub Cover]]. Dr. Roberts suggested adding them after the proposal: if property predicts better than habitat, the property hypothesis wins.
+Five habitat covariates: [[Spatial Covariance]] at three window sizes, [[Tree Cover]] and [[Scrub Cover]]. Dr. Roberts suggested adding them after your proposal: if property predicts better than habitat, the property idea wins; if habitat predicts better, the habitat idea wins.
 
-## Connections
-- **Builds on:** [[Covariate]], [[Habitat]]
-- **Leads to:** [[Standardization (z-score)]], [[Detection Covariate]]
+## Related
+- **Read first:** [[Covariate]], [[Habitat]]
+- **Read next:** [[Standardization (z-score)]], [[Detection Covariate]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

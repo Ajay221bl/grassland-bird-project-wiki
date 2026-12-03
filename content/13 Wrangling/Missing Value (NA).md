@@ -8,19 +8,23 @@ aliases:
   - "NA"
   - "Missing values"
   - "Missing data"
-description: "A blank where a value should be; R writes it NA."
+description: "A blank where a value should be; R writes it as NA."
 ---
 
-**In one line:** NA means "I don't know".
+**In plain words:** NA means "not available": the value is unknown.
 
-## From first principles
-A missing value is not zero. Zero is a known amount; NA is an unknown one. R propagates the unknown: 3 + NA is NA. You must decide, case by case, whether NA means "zero" (no birds in a band) or "truly unknown" (habitat not measured).
+## What it means
+A missing value is not zero. Zero is a known amount; NA is unknown. R spreads the unknown: 3 + NA gives NA. So for each case you must decide whether NA really means zero (no birds in that band) or truly unknown (habitat not measured).
 
 ## In this project
-Band counts: NA treated as 0. Visit richness with no ground species: NA turned to 0. Habitat NA: the point is dropped. Despite "NAOMIT" in the file name, `Dist_50` had 1 NA and `FlyOver` 5.
+- Missing distance-band counts: treated as 0.
+- A visit with no ground species: its species count is set to 0.
+- Missing habitat: the point is dropped.
 
-## Connections
-- **Leads to:** [[Complete-Case Analysis]], [[replace_na() and coalesce()]], [[Flood Masking]]
+Even though the file name says "NAOMIT" (NAs removed), `Dist_50` was missing once and `FlyOver` five times.
+
+## Related
+- **Read next:** [[Complete-Case Analysis]], [[replace_na() and coalesce()]], [[Flood Masking]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

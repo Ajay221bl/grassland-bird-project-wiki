@@ -6,17 +6,17 @@ tags:
   - model-selection
 aliases:
   - "Overfit"
-description: "Fitting the noise of one data set, so new data are predicted badly."
+description: "A model so complex that it fits the random noise in this data set and predicts new data badly."
 ---
 
-**In one line:** An overfit model memorizes instead of learning.
+**In plain words:** Overfitting means the model memorized this data set's random quirks instead of learning the real pattern.
 
-## From first principles
-Give a model enough knobs and it bends to every quirk of this sample. Those quirks won't repeat. It describes noise as if it were pattern.
+## What it means
+Give a model enough ingredients and it can bend to fit every bump in your sample. Those bumps won't repeat in new data, so the model looks great now and predicts badly later.
 
-## Connections
-- **Builds on:** [[Model Selection]]
-- **Leads to:** [[Parsimony]], [[AIC]]
+## Related
+- **Read first:** [[Model Selection]]
+- **Read next:** [[Parsimony]], [[AIC]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

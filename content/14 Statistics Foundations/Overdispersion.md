@@ -6,20 +6,20 @@ tags:
   - statistics-foundations
 aliases:
   - "Overdispersed"
-description: "More spread than a Poisson expects."
+description: "Counts that are more spread out than a Poisson model expects."
 ---
 
-**In one line:** Overdispersion: the counts are wilder than Poisson allows.
+**In plain words:** Overdispersion means the counts vary more than a Poisson model allows.
 
-## From first principles
-Usually caused by clumping or unmeasured differences among units. It makes Poisson intervals too narrow, which is dangerous. The usual fix is a [[Negative Binomial Distribution]].
+## What it means
+It usually happens when animals clump together or when there are big unmeasured differences between places. It makes a Poisson model overconfident (uncertainty ranges too narrow), which is risky. The usual fix is a [[Negative Binomial Distribution]].
 
 ## In this project
-Not present after fitting. Raw Dickcissel counts in earlier exploration were strongly overdispersed, but richness was not.
+Not a problem: your species counts were the opposite, tighter than Poisson.
 
-## Connections
-- **Builds on:** [[Dispersion Ratio]]
-- **Leads to:** [[Negative Binomial Distribution]], [[Underdispersion]]
+## Related
+- **Read first:** [[Dispersion Ratio]]
+- **Read next:** [[Negative Binomial Distribution]], [[Underdispersion]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

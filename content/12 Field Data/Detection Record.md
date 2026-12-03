@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Detection records"
   - "Record"
-description: "One row of the raw bird file: one species at one point-visit."
+description: "One row of the raw bird file: one species at one point on one visit."
 ---
 
-**In one line:** A detection record is "this species, here, this morning".
+**In plain words:** A detection record is one line saying "this species was found here on this visit", with counts by distance.
+
+## What it means
+Raw data come in the shape that was easiest to write in the field. Analysis needs a different shape. Data cleaning ("wrangling") reshapes the records into the units the question needs.
 
 ## In this project
-7,742 records, 416 points, 89 species. A visit with nine species takes nine rows. After the ground rule, 7,623 records remain.
+7,742 records at 416 points, 89 species. A visit with nine species takes nine rows. After removing fly-over-only records, 7,623 remain.
 
-## From first principles
-Raw data come in the shape that was easiest to write in the field. Analysis usually needs a different shape. The job of wrangling is to reshape records into units that match the question.
-
-## Connections
-- **Builds on:** [[Point Count]]
-- **Leads to:** [[Unit of Analysis]], [[Data Pipeline]], [[Tidy Data]]
+## Related
+- **Read first:** [[Point Count]]
+- **Read next:** [[Unit of Analysis]], [[Data Pipeline]], [[Tidy Data]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

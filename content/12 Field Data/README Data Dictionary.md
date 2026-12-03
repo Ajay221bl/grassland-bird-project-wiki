@@ -7,19 +7,19 @@ tags:
 aliases:
   - "README"
   - "Data dictionary"
-description: "A text file explaining every column and file in a project."
+description: "A text file explaining every file and column in a project."
 ---
 
-**In one line:** The README tells a stranger what everything means.
+**In plain words:** A README is a text file that tells a stranger what every file and column means.
 
-## From first principles
-Data without definitions are puzzles. A data dictionary lists each column, its units and its codes. It is the first thing a reviewer opens.
+## What it means
+Data without explanations are a puzzle. A data dictionary lists each column, its units and its codes. It is the first thing a reviewer opens.
 
 ## In this project
-`README_for_GrasslandBirdSpeciesRichness.txt` copies the style of Dr. Roberts' example project: file list, column definitions, wind and sky codes, site names.
+`README_for_GrasslandBirdSpeciesRichness.txt` follows the style of Dr. Roberts' example project: a list of files, what each column means, the wind and sky codes, and the site names.
 
-## Connections
-- **Leads to:** [[Reproducibility]], [[RProject]], [[USGS Data Release]]
+## Related
+- **Read next:** [[Reproducibility]], [[RProject]], [[USGS Data Release]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

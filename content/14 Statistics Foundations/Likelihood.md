@@ -6,17 +6,17 @@ tags:
   - statistics-foundations
 aliases:
   - "L"
-description: "The probability of the observed data under particular parameter values."
+description: "How probable the observed data are, if certain parameter values were true."
 ---
 
-**In one line:** Likelihood asks: how probable is what we saw, if these values were true?
+**In plain words:** Likelihood asks: if the model's numbers were these, how likely is the data we actually saw?
 
-## From first principles
-Three points with counts 9, 12 and 13, all with expected count λ. If independent Poisson counts, L(λ) = P(9|λ) × P(12|λ) × P(13|λ). Try different λ values; the one giving the highest L is the best explanation.
+## What it means
+Example: three points have 9, 12 and 13 species, and you assume each has expected count λ. The likelihood of a particular λ is P(9) × P(12) × P(13) under a Poisson with that λ. Try different λ values; the one that gives the highest likelihood explains the data best.
 
-## Connections
-- **Builds on:** [[Probability]], [[Poisson Distribution]]
-- **Leads to:** [[Log-Likelihood]], [[Maximum Likelihood]]
+## Related
+- **Read first:** [[Probability]], [[Poisson Distribution]]
+- **Read next:** [[Log-Likelihood]], [[Maximum Likelihood]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

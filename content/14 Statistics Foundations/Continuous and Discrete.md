@@ -10,14 +10,14 @@ aliases:
 description: "Continuous values can be any number; discrete values come in steps, like counts."
 ---
 
-**In one line:** Measurements flow; counts jump.
+**In plain words:** Continuous numbers can take any value (like 21.37 grams). Discrete numbers come in whole steps (like 11 species).
 
-## From first principles
-Body mass can be 21.37 g. Species can't be 11.37. Continuous variables need continuous distributions like the normal; counts need discrete ones like the Poisson.
+## What it means
+A bird can weigh 21.37 g, but you cannot find 11.37 species. Continuous measurements need continuous distributions like the normal; counts need discrete ones like the Poisson.
 
-## Connections
-- **Builds on:** [[Probability Distribution]]
-- **Leads to:** [[Count Data]], [[Normal Distribution]]
+## Related
+- **Read first:** [[Probability Distribution]]
+- **Read next:** [[Count Data]], [[Normal Distribution]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

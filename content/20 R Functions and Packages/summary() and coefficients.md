@@ -8,13 +8,13 @@ aliases:
   - "summary"
   - "coef"
   - "vcov"
-description: "summary() prints estimates, SEs, z and p; vcov() gives the coefficient covariance matrix."
+description: "summary() prints a model's estimates, standard errors, z and p; vcov() gives the uncertainty table."
 ---
 
-**In one line:** Read the fitted model.
+**In plain words:** `summary()` prints the results of a fitted model. `vcov()` gives the table of uncertainties used for confidence bands.
 
-## Connections
-- **Leads to:** [[Standard Error]], [[Variance-Covariance Matrix]], [[Wald Interval]]
+## Related
+- **Read next:** [[Standard Error]], [[Variance-Covariance Matrix]], [[Wald Interval]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

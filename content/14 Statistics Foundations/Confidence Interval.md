@@ -6,20 +6,21 @@ tags:
   - statistics-foundations
 aliases:
   - "CI"
-description: "A range of values reasonably consistent with the data."
+description: "A range of values that are reasonably consistent with the data."
 ---
 
-**In one line:** The CI is the honest range around an estimate.
+**In plain words:** A 95% confidence interval is the range of plausible values for an effect, given your data.
 
-## From first principles
-A 95% CI method captures the true value in 95% of repeated samples. It does not mean 95% probability for this one interval. Overlapping "no effect" does not prove no effect.
+## What it means
+Technically: if you repeated the study many times, this method would capture the true value 95% of the time. For a rate ratio, if the whole range is below 1 (or above 1), the effect is clear. If the range includes 1, the data cannot rule out "no effect". That does not prove there is no effect.
 
 ## In this project
-SpCov27 rate ratio 0.94 (0.91 to 0.97): excludes 1. Focal SpCov3 1.15 (0.99 to 1.34): just includes 1.
+- Spatial covariance, all species: 0.94 (0.91 to 0.97). The whole range is below 1, so the effect is clear.
+- Spatial covariance (small window), focal: 1.15 (0.99 to 1.34). The range just includes 1, so it is not clear.
 
-## Connections
-- **Builds on:** [[Standard Error]]
-- **Leads to:** [[Wald Interval]], [[Credible Interval]], [[Q39 What does a confidence interval mean]]
+## Related
+- **Read first:** [[Standard Error]]
+- **Read next:** [[Wald Interval]], [[Credible Interval]], [[Q39 What does a confidence interval mean]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

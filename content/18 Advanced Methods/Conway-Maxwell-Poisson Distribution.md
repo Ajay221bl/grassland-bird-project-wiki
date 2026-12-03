@@ -7,14 +7,14 @@ tags:
 aliases:
   - "COM-Poisson"
   - "Conway-Maxwell-Poisson"
-description: "Another count distribution allowing under- or overdispersion; available in glmmTMB."
+description: "Another count distribution whose spread can be tighter or looser than Poisson."
 ---
 
-**In one line:** A second dial-spread Poisson.
+**In plain words:** Conway-Maxwell-Poisson is another count model with a spread dial, an alternative to the generalized Poisson. It is available in glmmTMB.
 
-## Connections
-- **Builds on:** [[Underdispersion]]
-- **Leads to:** [[Generalized Poisson Distribution]], [[glmmTMB]]
+## Related
+- **Read first:** [[Underdispersion]]
+- **Read next:** [[Generalized Poisson Distribution]], [[glmmTMB]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

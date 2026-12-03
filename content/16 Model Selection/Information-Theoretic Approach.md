@@ -7,17 +7,17 @@ tags:
 aliases:
   - "I-T approach"
   - "Multimodel inference"
-description: "Comparing a set of models with a criterion such as AICc instead of significance tests."
+description: "Comparing a set of models with a score like AICc instead of testing each effect against zero."
 ---
 
-**In one line:** Weigh explanations against each other instead of testing each against nothing.
+**In plain words:** The information-theoretic approach means comparing several explanations against each other with a score like AICc, instead of testing each effect with a p-value.
 
-## From first principles
-Null-hypothesis testing asks "is this effect zero?". The information-theoretic approach asks "which of these explanations is best supported, and by how much?" (Burnham and Anderson 2002).
+## What it means
+A p-value test asks "is this effect zero?". This approach asks "which of these explanations is best supported, and by how much?" (Burnham and Anderson 2002).
 
-## Connections
-- **Builds on:** [[Kullback-Leibler Information]]
-- **Leads to:** [[Candidate Model Set]], [[AICc]], [[Q21 Why not p-values or stepwise]]
+## Related
+- **Read first:** [[Kullback-Leibler Information]]
+- **Read next:** [[Candidate Model Set]], [[AICc]], [[Q21 Why not p-values or stepwise]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

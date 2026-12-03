@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Estimates"
   - "Parameter vs estimate"
-description: "The value of a parameter calculated from one data set."
+description: "The value of a parameter calculated from your data."
 ---
 
-**In one line:** The estimate is our best guess at the parameter from this sample.
+**In plain words:** An estimate is your best guess of a parameter, based on the data you have.
 
-## From first principles
-The parameter is the truth we can't see. The estimate is what our sample says. Another sample would say something slightly different. That wobble is measured by the [[Standard Error]].
+## What it means
+The true value is something you can never see directly. The estimate is what your sample says. A different sample would give a slightly different estimate. How much it would wobble is the [[Standard Error]].
 
 ## In this project
-β for tree cover in the focal model: −0.4335 (SE 0.074).
+For example, the raw tree-cover effect in the focal model is −0.4335 on the log scale (standard error 0.074), which becomes a rate ratio of 0.65.
 
-## Connections
-- **Builds on:** [[Parameter]], [[Sample and Population]]
-- **Leads to:** [[Standard Error]], [[Confidence Interval]]
+## Related
+- **Read first:** [[Parameter]], [[Sample and Population]]
+- **Read next:** [[Standard Error]], [[Confidence Interval]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

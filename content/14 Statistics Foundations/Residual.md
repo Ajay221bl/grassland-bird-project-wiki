@@ -6,17 +6,17 @@ tags:
   - statistics-foundations
 aliases:
   - "Residuals"
-description: "The difference between an observation and the model's expectation."
+description: "The difference between what was observed and what the model expected."
 ---
 
-**In one line:** What the model didn't explain.
+**In plain words:** A residual is the leftover: the real value minus the model's prediction.
 
-## From first principles
-Residual = observed − expected. Patterns in residuals reveal what the model missed: a curve, a group, a spatial cluster. For counts, raw residuals are hard to judge, so we use [[Pearson Residual|Pearson]] or [[Scaled Residual|scaled]] residuals.
+## What it means
+Residual = observed − expected. Patterns in residuals show what the model missed: a curve, a group, a cluster of nearby points. For counts, raw residuals are hard to judge, so special versions are used ([[Pearson Residual|Pearson]] or [[Scaled Residual|scaled]] residuals).
 
-## Connections
-- **Builds on:** [[Linear Model]]
-- **Leads to:** [[Pearson Residual]], [[Scaled Residual]], [[Model Diagnostics]]
+## Related
+- **Read first:** [[Linear Model]]
+- **Read next:** [[Pearson Residual]], [[Scaled Residual]], [[Model Diagnostics]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

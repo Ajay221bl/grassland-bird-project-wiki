@@ -7,22 +7,24 @@ tags:
 aliases:
   - "Generalized linear mixed model"
   - "Mixed model"
-description: "A GLM with random effects."
+description: "A GLM with random effects: the right distribution for the data plus a baseline for each group."
 ---
 
-**In one line:** Right distribution for the data, plus structure for the groups.
+**In plain words:** A GLMM (generalized linear mixed model) is a count model (GLM) that also gives each group its own baseline (random effect).
 
-## From first principles
-"Generalized": non-normal response and a link. "Mixed": fixed effects plus random effects.
+## What it means
+- **Generalized:** the response is not bell-shaped (here, a Poisson count with a log link).
+- **Mixed:** it mixes fixed effects (habitat, wind, sky) and random effects (property baselines).
 
-CumRichness ~ Poisson(λ); log(λ) = β0 + β1 SpCov27_z + β2 Tree50_z + β3 Scrub50_z + β4 WindMean + β5 SkyMean + uⱼ; uⱼ ~ Normal(0, σ²).
+Your best all-species model:
+species ~ Poisson(expected); log(expected) = starting value + spatial covariance + tree cover + scrub cover + wind + sky + property baseline.
 
 ## In this project
-All 16 models (8 per response) have this form, fit with `glmer()`.
+All 16 models (8 for each response) have this form and were fitted with the R function `glmer()`.
 
-## Connections
-- **Builds on:** [[Generalized Linear Model]], [[Random Intercept]]
-- **Leads to:** [[Laplace Approximation]], [[lme4 and glmer()]], [[Q37 What is a GLMM]]
+## Related
+- **Read first:** [[Generalized Linear Model]], [[Random Intercept]]
+- **Read next:** [[Laplace Approximation]], [[lme4 and glmer()]], [[Q37 What is a GLMM]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

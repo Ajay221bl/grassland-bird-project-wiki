@@ -6,17 +6,17 @@ tags:
   - r-basics
 aliases:
   - "tryCatch"
-description: "Try some code; do something else if it fails."
+description: "Try some code, and do something else if it fails."
 ---
 
-**In one line:** A safety net for code that might break.
+**In plain words:** `tryCatch()` is a safety net: if a step fails, do something sensible instead of crashing.
 
 ## In this project
-`getNum()` returns NA instead of stopping when a test result lacks a value.
+`getNum()` returns NA instead of stopping when a test result is missing a value.
 
-## Connections
-- **Builds on:** [[Writing Functions]]
-- **Leads to:** [[Missing Value (NA)]], [[Analysis Script Walkthrough]]
+## Related
+- **Read first:** [[Writing Functions]]
+- **Read next:** [[Missing Value (NA)]], [[Analysis Script Walkthrough]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,14 +7,14 @@ tags:
 aliases:
   - "Data frame"
   - "Tibble"
-description: "A table: columns are variables, rows are observations. A tibble is the tidyverse version."
+description: "A table in R: columns are variables, rows are observations. A tibble is the tidyverse version."
 ---
 
-**In one line:** R's spreadsheet.
+**In plain words:** A data frame (or tibble) is R's version of a spreadsheet table.
 
-## Connections
-- **Builds on:** [[Vector]], [[Tidy Data]]
-- **Leads to:** [[Dollar Operator]], [[tibble()]], [[mutate()]]
+## Related
+- **Read first:** [[Vector]], [[Tidy Data]]
+- **Read next:** [[Dollar Operator]], [[tibble()]], [[mutate()]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

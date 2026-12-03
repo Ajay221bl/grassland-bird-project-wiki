@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "glmerControl"
-description: "Settings for glmer, such as the optimizer."
+description: "Settings for glmer(), such as which search method to use."
 ---
 
-**In one line:** Tell glmer how to search.
+**In plain words:** `glmerControl()` sets options for `glmer()`, here the search method ([[bobyqa]]).
 
-## Connections
-- **Builds on:** [[lme4 and glmer()]]
-- **Leads to:** [[bobyqa]], [[Optimizer]]
+## Related
+- **Read first:** [[lme4 and glmer()]]
+- **Read next:** [[bobyqa]], [[Optimizer]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

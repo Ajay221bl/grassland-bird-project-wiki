@@ -7,24 +7,29 @@ tags:
 aliases:
   - "Per SD"
   - "Per unit"
-description: "An effect expressed per standard deviation of a standardized predictor."
+description: "An effect given per one standard deviation of a predictor."
 ---
 
-**In one line:** "Per SD" means per one typical spread of that variable in this data set.
+**In plain words:** "Per SD" means "per one standard deviation", which is one typical step of that predictor in your data.
 
-## From first principles
-To get the effect per original unit, divide β by the SD before exponentiating. Focal tree cover: β = −0.4335 per SD (34.8 points). Per 10 points: exp(−0.4335 × 10 / 34.8) = 0.88, about 12% fewer.
+## What it means
+Because the habitat measures were standardized, each effect is for a 1 SD increase. To turn it into real units you need the SD:
+- tree cover: 1 SD = 35 percentage points,
+- scrub cover: 1 SD = 20 percentage points,
+- spatial covariance (810 m window): 1 SD = 243 units.
+
+You can also convert to a smaller step. For focal species and tree cover, per 10 percentage points: exp(−0.4335 × 10 / 34.8) = 0.88, about 12% fewer.
 
 ## Watch out
-Per-SD effects depend on the data's spread. Always give both: "35% fewer per SD, that is per 35 percentage points".
+A per-SD effect depends on how spread out your data are. Always give the real units too: "35% fewer per SD, that is, per 35 percentage points of tree cover."
 
 ```r
 exp(-0.4335 * 10 / 34.8)   # 0.883
 ```
 
-## Connections
-- **Builds on:** [[Standardization (z-score)]], [[Rate Ratio]]
-- **Leads to:** [[Q18 Why standardize]]
+## Related
+- **Read first:** [[Standardization (z-score)]], [[Rate Ratio]]
+- **Read next:** [[Q18 Why standardize]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

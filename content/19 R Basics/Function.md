@@ -7,14 +7,14 @@ tags:
 aliases:
   - "Functions"
   - "Function call"
-description: "A named action that takes inputs and returns an output."
+description: "A named command that takes inputs and gives back a result."
 ---
 
-**In one line:** A function is a verb: `read_csv(...)`.
+**In plain words:** A function is a command that does something, like `read_csv()` (read a file) or `mean()` (take an average). The inputs go inside the brackets.
 
-## Connections
-- **Builds on:** [[Object]]
-- **Leads to:** [[Argument]], [[Writing Functions]], [[Package]]
+## Related
+- **Read first:** [[Object]]
+- **Read next:** [[Argument]], [[Writing Functions]], [[Package]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,17 +6,17 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Link"
-description: "The function connecting the expected response to the linear predictor."
+description: "The function that connects the expected count to the sum of effects."
 ---
 
-**In one line:** The link translates between the line and the data's world.
+**In plain words:** The link function translates between the "add up the effects" scale and the real scale of the data.
 
-## From first principles
-Counts must be positive; lines run to minus infinity. A link maps one onto the other: g(λ) = η. Choose the link so the line can't make impossible predictions.
+## What it means
+Counts must be positive, but a sum of effects can be any number, even negative. A link function fixes this by connecting the two, so the model can never predict something impossible. For counts the usual choice is the [[Log Link]].
 
-## Connections
-- **Builds on:** [[Linear Predictor]]
-- **Leads to:** [[Log Link]], [[Generalized Linear Model]]
+## Related
+- **Read first:** [[Linear Predictor]]
+- **Read next:** [[Log Link]], [[Generalized Linear Model]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

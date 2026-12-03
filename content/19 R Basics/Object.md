@@ -6,17 +6,17 @@ tags:
   - r-basics
 aliases:
   - "Objects"
-description: "A named thing stored in R: a number, a table, a model."
+description: "Anything stored in R under a name: a number, a table, a fitted model."
 ---
 
-**In one line:** An object is a value with a name.
+**In plain words:** An object is something R remembers under a name, like a table or a model.
 
 ## In this project
-`rawDat`, `ptClean`, `fitsRich`, `selRich` are objects.
+`rawDat` (the raw bird data), `ptClean` (the final table), `fitsRich` (the eight fitted all-species models) and `selRich` (their ranking table) are all objects.
 
-## Connections
-- **Builds on:** [[R and RStudio]]
-- **Leads to:** [[Assignment Operator]], [[Data Frame and Tibble]]
+## Related
+- **Read first:** [[R and RStudio]]
+- **Read next:** [[Assignment Operator]], [[Data Frame and Tibble]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

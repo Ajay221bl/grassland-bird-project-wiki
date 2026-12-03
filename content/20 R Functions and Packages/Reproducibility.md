@@ -6,20 +6,17 @@ tags:
   - r-functions-and-packages
 aliases:
   - "Reproducible"
-description: "Anyone can rerun the analysis and get the same numbers."
+description: "Anyone can re-run the analysis and get the same numbers."
 ---
 
-**In one line:** If it can't be rerun, it can't be checked.
+**In plain words:** Reproducible means someone else can run your code and get exactly the same results.
 
 ## In this project
-.Rproj + here() paths + one script that sources the other + set.seed + session info + sanity checks. A re-run matched to six decimals.
+The pieces that make it reproducible: the .Rproj file, `here()` file paths, one script that runs the other, a fixed random seed, saved software versions, and printed checks. An independent re-run matched to six decimal places.
 
-## The insight
-> Reproducibility is respect for your future self and your reviewer.
-
-## Connections
-- **Builds on:** [[RProject]], [[here()]], [[Random Seed]]
-- **Leads to:** [[How to Run the Project]], [[Q45 Is the code reproducible]]
+## Related
+- **Read first:** [[RProject]], [[here()]], [[Random Seed]]
+- **Read next:** [[How to Run the Project]], [[Q45 Is the code reproducible]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

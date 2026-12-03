@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Stochastic"
   - "Random part"
-description: "The part of a model that says how observations scatter around the expectation."
+description: "The part of a model that says how real observations scatter around the expected value."
 ---
 
-**In one line:** The stochastic part is the noise, described honestly.
+**In plain words:** The stochastic part describes the randomness: how real counts bounce around the expected value.
 
-## From first principles
-Two points with identical habitat won't have identical counts. Birds move, sing or don't, get noticed or don't. A [[Probability Distribution]] describes that scatter. Choosing the right one is half of modeling.
+## What it means
+Two points with identical habitat will not have identical counts. Birds move, sing or stay silent, get noticed or missed. A [[Probability Distribution]] describes that scatter. Picking the right one is half of modeling.
 
 ## In this project
-Poisson: given λ, richness varies like a Poisson count.
+The Poisson distribution: given the expected count, the actual count varies like a Poisson count.
 
-## Connections
-- **Builds on:** [[Statistical Model]]
-- **Leads to:** [[Probability Distribution]], [[Poisson Distribution]]
+## Related
+- **Read first:** [[Statistical Model]]
+- **Read next:** [[Probability Distribution]], [[Poisson Distribution]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

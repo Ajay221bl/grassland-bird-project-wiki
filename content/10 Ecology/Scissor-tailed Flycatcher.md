@@ -6,20 +6,20 @@ tags:
   - ecology
 aliases:
   - "STFL"
-description: "A flycatcher with a very long forked tail, of open country with scattered perches."
+description: "A flycatcher with a very long forked tail, found in open country with a few perches."
 ---
 
-**In one line:** A long-tailed aerial hunter of open country.
+**In plain words:** A bird with a very long tail that catches insects in the air over open land.
 
-## From first principles
-It sallies from a perch to catch insects in the air. It likes open land with a few scattered perches, like fences or lone trees, but not woodland.
+## What it means
+It flies out from a perch to catch flying insects. It likes open land with a few scattered perches like fences or single trees, but not woodland.
 
 ## In this project
-Detected at 16 points, a rare [[Focal Species]] in this data set. Arkansas is near the eastern edge of its range.
+Found at only 16 points, so it adds little to the focal count. Arkansas is near the eastern edge of where it lives.
 
-## Connections
-- **Builds on:** [[Focal Species]]
-- **Leads to:** [[Loggerhead Shrike]], [[Eastern Kingbird]]
+## Related
+- **Read first:** [[Focal Species]]
+- **Read next:** [[Loggerhead Shrike]], [[Eastern Kingbird]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

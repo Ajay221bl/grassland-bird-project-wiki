@@ -6,18 +6,19 @@ tags:
   - r-basics
 aliases:
   - "Pipe"
-description: "Passes the result on the left into the function on the right. Read it as \"then\"."
+description: "Sends the result on the left into the function on the right. Read it as \"then\"."
 ---
 
-**In one line:** `a %>% f()` means "take a, then do f".
+**In plain words:** The pipe `%>%` means "and then". It passes the result of one step into the next.
 
 ```r
 rawDat %>% filter(GroundCount > 0) %>% group_by(PtNum) %>% summarize(n = n())
 ```
+Read: take the raw data, **then** keep ground records, **then** group by point, **then** count rows per point.
 
-## Connections
-- **Builds on:** [[Function]]
-- **Leads to:** [[tidyverse]], [[mutate()]], [[group_by() and summarize()]]
+## Related
+- **Read first:** [[Function]]
+- **Read next:** [[tidyverse]], [[mutate()]], [[group_by() and summarize()]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

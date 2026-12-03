@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Negative binomial"
   - "NB"
-description: "A count distribution with an extra parameter allowing more spread than Poisson."
+description: "A count distribution with extra spread, used when counts are more variable than Poisson."
 ---
 
-**In one line:** The negative binomial is a Poisson with room for extra spread.
+**In plain words:** The negative binomial is like a Poisson with room for extra spread. It fixes overdispersion.
 
-## From first principles
-Its variance is μ + μ²/θ: always at least the mean. So it fixes overdispersion and can't fix underdispersion.
+## What it means
+Its variance is always at least as big as its mean. So it can fix data that are too spread out, but it cannot fix data that are too tight.
 
 ## In this project
-Not needed: no overdispersion. Planned in the proposal "if needed"; the data said no.
+Not needed, because there was no overdispersion. Your proposal planned to use it "if needed"; the data said no.
 
-## Connections
-- **Builds on:** [[Overdispersion]]
-- **Leads to:** [[Q30 Why not negative binomial]], [[Generalized Poisson Distribution]]
+## Related
+- **Read first:** [[Overdispersion]]
+- **Read next:** [[Q30 Why not negative binomial]], [[Generalized Poisson Distribution]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

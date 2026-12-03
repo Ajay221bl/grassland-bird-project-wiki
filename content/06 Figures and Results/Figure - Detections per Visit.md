@@ -11,9 +11,9 @@ description: "On how many of the three visits each species at a point was detect
 
 ![[fig_detection_visits.png]]
 
-Most species-at-point combinations (of 4,235) were detected on only one visit. For focal species, 194 of 365 (53%). A single visit misses many species; even three probably miss some.
+**In plain words:** Of 4,235 cases of a species found at a point, most were found on only one of the three visits. For focal species, 194 of 365 (53%) were found only once. So a single visit misses many species, and even three visits probably miss some.
 
-## Connections
+## Related
 [[Imperfect Detection]] · [[Repeat Visits]] · [[Detection History]] · [[Why observed richness is not true richness]]
 
 ---

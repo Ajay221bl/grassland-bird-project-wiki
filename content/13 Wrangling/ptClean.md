@@ -4,20 +4,20 @@ type: atomic
 tags:
   - atomic
   - wrangling
-description: "The final table: one row per survey point, the only table the models use."
+description: "The final table: one row per survey point. It is the only table the models use."
 ---
 
-**In one line:** ptClean is the project distilled into 376 rows.
+**In plain words:** `ptClean` is the finished table: 376 rows, one per point, with everything the models need.
 
-## What a row holds
-Point, property, year, roadside, coordinates, number of visits (3), mean wind and sky, raw habitat (`SpCov3`, `SpCov9`, `SpCov27`, `Tree50`, `Scrub50`), their z-scores (`_z`), `CumRichness` and `CumFocalRichness`.
+## What one row holds
+The point name, property, year, whether it is roadside, its location, number of visits (always 3), average wind and sky, the habitat values (`SpCov3`, `SpCov9`, `SpCov27`, `Tree50`, `Scrub50`) and their standardized versions (ending in `_z`), and the two responses: `CumRichness` (all species) and `CumFocalRichness` (focal species).
 
-## From first principles
-Everything before this table is preparation. Everything after is inference. A clean, checked final table is the hinge of a reproducible analysis.
+## Why it matters
+Everything before this table is preparation; everything after is analysis. A clean, checked final table is what makes the whole project trustworthy and repeatable.
 
-## Connections
-- **Builds on:** [[Data Pipeline]], [[Cumulative Richness]], [[Standardization (z-score)]]
-- **Leads to:** [[GLMM]], [[Analysis Script Walkthrough]]
+## Related
+- **Read first:** [[Data Pipeline]], [[Cumulative Richness]], [[Standardization (z-score)]]
+- **Read next:** [[GLMM]], [[Analysis Script Walkthrough]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

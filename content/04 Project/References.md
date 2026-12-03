@@ -40,7 +40,7 @@ description: "Every source cited in the Final Draft, plus background sources use
 ## Background used in the guide (not cited in the paper)
 Akaike (1974); Consul & Jain (1973); Dorazio & Royle (2005); Hurvich & Tsai (1989); Moran (1950); Royle (2004); Tobler (1970); Wood (2017).
 
-## Connections
+## Related
 [[Project Overview]] · [[USGS Data Release]] · [[Dr. Roberts' Feedback]]
 
 ---

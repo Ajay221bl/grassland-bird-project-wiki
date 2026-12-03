@@ -4,14 +4,14 @@ type: atomic
 tags:
   - atomic
   - advanced-methods
-description: "posterior \u221d likelihood \u00d7 prior."
+description: "Updated belief is proportional to (how well it predicted the data) \u00d7 (prior belief)."
 ---
 
-**In one line:** Update beliefs in proportion to how well they predicted the data.
+**In plain words:** Bayes' theorem is the rule for updating what you believe when you see new data.
 
-## Connections
-- **Builds on:** [[Likelihood]], [[Probability]]
-- **Leads to:** [[Prior]], [[Posterior]], [[Bayesian Statistics]]
+## Related
+- **Read first:** [[Likelihood]], [[Probability]]
+- **Read next:** [[Prior]], [[Posterior]], [[Bayesian Statistics]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,17 +6,17 @@ tags:
   - statistics-foundations
 aliases:
   - "OLS"
-description: "Choosing the line that minimizes the sum of squared residuals."
+description: "Picking the line that makes the squared leftovers as small as possible."
 ---
 
-**In one line:** The line closest to all points, in squared distance.
+**In plain words:** Least squares picks the straight line that is closest to all the points.
 
-## From first principles
-For normal data, least squares equals [[Maximum Likelihood]]. For counts, GLMs use maximum likelihood directly.
+## What it means
+"Closest" is measured by adding up the squared residuals. For bell-curve data this gives the same answer as [[Maximum Likelihood]]. Count models use maximum likelihood directly.
 
-## Connections
-- **Builds on:** [[Linear Model]], [[Residual]]
-- **Leads to:** [[Maximum Likelihood]]
+## Related
+- **Read first:** [[Linear Model]], [[Residual]]
+- **Read next:** [[Maximum Likelihood]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

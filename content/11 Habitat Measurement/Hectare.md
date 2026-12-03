@@ -6,19 +6,19 @@ tags:
   - habitat-measurement
 aliases:
   - "ha"
-description: "A unit of area: 100 m \u00d7 100 m, or 10,000 square meters."
+description: "A unit of area: a square 100 m on each side."
 ---
 
-**In one line:** A hectare is a square 100 m on each side.
+**In plain words:** A hectare (ha) is a square 100 m by 100 m, about two and a half acres.
 
-## From first principles
-One hectare is about two and a half acres, or roughly one and a half soccer fields. A 90 m square is 8,100 m², so 0.81 ha. Square the side and divide by 10,000.
+## What it means
+To get hectares from a square's side length: multiply the side by itself and divide by 10,000. A 90 m square is 90 × 90 = 8,100 m², which is 0.81 ha.
 
 ## In this project
-Windows of 0.81, 7.29 and 65.61 ha. Each is nine times the area of the last, because each side triples.
+The three windows are 0.81, 7.29 and 65.61 ha. Each is nine times the area of the one before, because each side is three times longer.
 
-## Connections
-- **Leads to:** [[Window Size]], [[Pixel]], [[Spatial Scale]]
+## Related
+- **Read next:** [[Window Size]], [[Pixel]], [[Spatial Scale]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

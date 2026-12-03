@@ -6,14 +6,14 @@ tags:
   - r-functions-and-packages
 aliases:
   - "isSingular"
-description: "TRUE if a fitted model's variance sits at a boundary."
+description: "TRUE if a model's variance came out at an edge value such as zero."
 ---
 
-**In one line:** Checks for singular fits.
+**In plain words:** `isSingular()` checks whether a model had a singular fit.
 
-## Connections
-- **Builds on:** [[Singular Fit]]
-- **Leads to:** [[Convergence]], [[Q38 Did all models converge]]
+## Related
+- **Read first:** [[Singular Fit]]
+- **Read next:** [[Convergence]], [[Q38 Did all models converge]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

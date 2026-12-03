@@ -7,19 +7,19 @@ tags:
 aliases:
   - "Stepwise"
   - "Semi-stepwise"
-description: "Building models step by step from the winners of earlier comparisons."
+description: "Choosing models in rounds, building each round on the winners of the last."
 ---
 
-**In one line:** Stepwise selection lets yesterday's luck pick today's winner.
+**In plain words:** Stepwise selection means picking a winner, then building the next models on that winner, using the same data each time.
 
-## From first principles
-Choose the best habitat model, then combine it with property and compare again on the same data. The combined model inherits the luck of the first contest, so it is favored. Rankings become biased.
+## What it means
+If you pick the best habitat model first, then add property to it and compare again on the same data, the combined model inherits the luck of the first round. It looks better than it really is, so the ranking is biased.
 
 ## In this project
-Used in the Report (−1 point). The Final Draft writes all eight models in advance and compares once.
+You used it in the Project Report and lost a point. In the Final Draft you wrote all eight models down in advance and compared them once.
 
-## Connections
-- **Leads to:** [[Candidate Model Set]], [[Why the models were written down before fitting]], [[Project History]]
+## Related
+- **Read next:** [[Candidate Model Set]], [[Why the models were written down before fitting]], [[Project History]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

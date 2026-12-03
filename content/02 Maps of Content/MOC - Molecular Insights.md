@@ -3,41 +3,41 @@ title: "MOC - Molecular Insights"
 type: moc
 tags:
   - moc
-description: "The insights you get by connecting atomic notes."
+description: "The big \"why\" questions, each answered in plain steps."
 ---
 
-Each molecular note answers one "why" by chaining atomic notes. These are the notes to reread the night before the presentation.
+Each of these notes answers one "why" question about the project in plain steps, and ends with a sentence you can say if someone asks. Reread these before the presentation, after the [[Crash Course]].
 
 ## Design
-- [[Why two layers of dependence need two fixes]]: Visits within points, points within properties: two problems, two tools.
-- [[Why the random intercept moved from point to property]]: The design change from the Project Report to the Final Draft.
-- [[Why every model must use the same rows]]: AICc comparisons need identical data.
-- [[Why no statistics can separate property from year]]: Confounding is a design problem.
+- [[Why two layers of dependence need two fixes]]: Visits repeat within points, and points cluster within properties; each repetition needs its own fix.
+- [[Why the random intercept moved from point to property]]: The design change between the Project Report and the Final Draft.
+- [[Why every model must use the same rows]]: AICc can only compare models fitted to exactly the same points.
+- [[Why no statistics can separate property from year]]: Each property was surveyed in only one year and one date window, so their effects are tangled together.
 
 ## Modeling
-- [[Why Poisson instead of a straight line]]: Counts have rules a straight line breaks; a Poisson GLM obeys them.
-- [[How LM, GLM and GLMM are one family]]: Three models, one idea, each adding one fix.
-- [[Why competing hypotheses become competing models]]: Turning H1 and H2 into a fair contest.
-- [[Why fit must pay rent for complexity]]: The logic of AIC and parsimony.
-- [[Why the models were written down before fitting]]: A priori candidate sets versus stepwise selection.
-- [[Why a clear effect can live inside an unclear model ranking]]: Focal species: unclear best model, crystal-clear tree effect.
+- [[Why Poisson instead of a straight line]]: Species counts are whole numbers that can't go below zero; a Poisson model respects that and a straight line doesn't.
+- [[How LM, GLM and GLMM are one family]]: A straight line, a straight line for counts, and a straight line for counts with group baselines: one idea built up in steps.
+- [[Why competing hypotheses become competing models]]: How the two ideas (property versus habitat) were turned into a fair contest between models.
+- [[Why fit must pay rent for complexity]]: Why a model with more terms can still lose: AIC charges a penalty for each term.
+- [[Why the models were written down before fitting]]: All eight models were planned in advance instead of adding terms one at a time.
+- [[Why a clear effect can live inside an unclear model ranking]]: For focal species the best model is a near tie, but every top model agrees about tree cover.
 
 ## Property and habitat
-- [[How the shrinking property variance answers the property question]]: Reading habitat's contribution from σ².
-- [[Why five properties make the variance rough]]: The limit of estimating a variance from five groups.
-- [[How spatial covariance reads a landscape]]: From pixels to a single number describing tree-grass layout.
-- [[Amount versus arrangement of trees]]: Tree cover and spatial covariance describe different things.
-- [[Why the best scale differs between the two bird groups]]: Landscape for the community, small cores for specialists.
+- [[How the shrinking property variance answers the property question]]: If adding habitat shrinks the differences between properties, those differences were partly habitat.
+- [[Why five properties make the variance rough]]: With only five properties, the "52%" is a rough estimate.
+- [[How spatial covariance reads a landscape]]: How satellite tree and grass maps become one number describing the layout around a point.
+- [[Amount versus arrangement of trees]]: Tree cover is how many trees are close by; spatial covariance is how trees and grass are laid out over a wider area.
+- [[Why the best scale differs between the two bird groups]]: All species respond to the wider landscape; specialists respond to what's right next to them.
 
 ## Diagnostics and detection
-- [[Why species richness is underdispersed]]: A sum of yes/no outcomes has a ceiling.
-- [[Why two diagnostic problems partly cancel]]: Underdispersion widens intervals; autocorrelation narrows them.
-- [[Why wind is a detection effect not a habitat effect]]: Separating what is there from what is noticed.
-- [[Why observed richness is not true richness]]: Detected species are a subset of present species.
+- [[Why species richness is underdispersed]]: A species can only be counted once, so the count can't spread out as much as Poisson expects.
+- [[Why two diagnostic problems partly cancel]]: One problem makes the error bars too wide, the other makes them slightly too narrow.
+- [[Why wind is a detection effect not a habitat effect]]: Wind doesn't remove birds; it makes them harder to hear and see.
+- [[Why observed richness is not true richness]]: The count is the species you noticed, which is fewer than the species actually there.
 
 ## Meaning
-- [[Why total richness misleads conservation]]: Edges add common species; specialists decline.
-- [[Every weakness points to its next method]]: Limitations mapped to the advanced methods that fix them.
+- [[Why total richness misleads conservation]]: More trees add common edge birds but push out the grassland specialists that are in trouble.
+- [[Every weakness points to its next method]]: Each limitation of the project, and the more advanced method that would fix it.
 
 ## Related maps
 [[MOC - Presentation Q&A]] · [[MOC - The Project]] · [[Start Here]] · [[Learning Path]]

@@ -4,37 +4,28 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Three models, one idea, each adding one fix."
+description: "A straight line, a straight line for counts, and a straight line for counts with group baselines: one idea built up in steps."
 ---
 
-## The question
-Are linear models, GLMs and GLMMs different tools or one tool growing up?
+**Short answer:** These are not three different tools. Each one is the same straight-line idea with one fix added.
 
-## Built from
-- [[Linear Model]]: a line plus normal noise.
-- [[Generalized Linear Model]]: a line plus any suitable distribution, through a link.
-- [[Random Intercept]]: a line whose starting point varies by group.
-- [[GLMM]]: both fixes at once.
-
-## The reasoning
-1. Start with y = β0 + β1x + normal noise.
-2. Counts aren't normal: swap the noise for Poisson and connect with a log link. That's a GLM.
-3. Points cluster in properties: let the intercept vary by property, drawn from a normal distribution. That's a mixed model.
-4. Do both: a GLMM. The linear predictor is still the same sum of β × x.
+## Step by step
+1. **[[Linear Model]] (LM):** a straight line plus random scatter. Good for measurements like height.
+2. **[[Generalized Linear Model]] (GLM):** same line, but it uses a count distribution (Poisson) and a log scale. Good for counts.
+3. **Mixed model:** let each group (here, each property) have its own starting level. This is a [[Random Intercept]].
+4. **[[GLMM]]:** do both fixes at once. That is what you used.
 
 ```mermaid
 flowchart LR
-  LM[Linear model<br/>line + normal noise] -->|count data| GLM[GLM<br/>line + Poisson + log link]
-  GLM -->|grouped data| GLMM[GLMM<br/>+ random intercept for property]
-  GLMM -->|curved effects| GAM[GAM / HGAM<br/>smooths]
-  GLMM -->|detection| OCC[Occupancy model]
+  LM[Linear model<br/>straight line] -->|counts| GLM[GLM<br/>Poisson + log scale]
+  GLM -->|points grouped in properties| GLMM[GLMM<br/>+ own baseline for each property]
 ```
 
-## So in this project
-Every one of the 16 models is the same family member: Poisson GLMM with `(1|Site)`.
+## In this project
+All 16 models (8 for all species, 8 for focal species) are Poisson GLMMs with `(1|Site)`, meaning "each property gets its own baseline".
 
-> [!tip] The insight
-> Learn the line deeply. Every model in this project is a line wearing different clothes.
+## If someone asks
+"It's a Poisson GLMM: a regression for counts, with a separate baseline for each of the five properties, because points on the same property are more alike."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,18 +7,18 @@ tags:
 aliases:
   - "set.seed"
   - "set.seed(580)"
-description: "Fixes R's random number generator so simulations repeat exactly."
+description: "Fixes R's random numbers so simulations come out the same every time."
 ---
 
-**In one line:** Same seed, same "random" numbers, same results.
+**In plain words:** `set.seed(580)` makes the "random" simulations repeat exactly, so anyone re-running the script gets the same results.
 
 ```r
 set.seed(580)
 ```
 
-## Connections
-- **Builds on:** [[Simulation]]
-- **Leads to:** [[Reproducibility]], [[DHARMa Functions]]
+## Related
+- **Read first:** [[Simulation]]
+- **Read next:** [[Reproducibility]], [[DHARMa Functions]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

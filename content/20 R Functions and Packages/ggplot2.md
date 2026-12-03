@@ -9,17 +9,17 @@ aliases:
   - "aes"
   - "geom"
   - "facet_wrap"
-description: "Builds plots layer by layer: data, aesthetics, geometric layers, panels."
+description: "The tidyverse package for making plots, built up in layers."
 ---
 
-**In one line:** A grammar of graphics: say what, not how.
+**In plain words:** ggplot2 is the R package that made your graphs. You describe the data, what goes on each axis, and what shapes to draw.
 
 ## In this project
-Three figures: boxplot, rate-ratio dot plot, prediction curves. `facet_wrap(scales = "free")` gives each panel its own scale.
+Three figures: the box plot of species by property, the rate-ratio dot plot, and the prediction curves. `facet_wrap(scales = "free")` gives each panel its own axis scale, which is why the two dot-plot panels have different scales.
 
-## Connections
-- **Builds on:** [[tidyverse]]
-- **Leads to:** [[ggsave()]], [[Figure - Rate Ratio Dot Plot]]
+## Related
+- **Read first:** [[tidyverse]]
+- **Read next:** [[ggsave()]], [[Figure - Rate Ratio Dot Plot]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,14 +6,14 @@ tags:
   - advanced-methods
 aliases:
   - "Posterior distribution"
-description: "What is plausible about a parameter after combining prior and data."
+description: "What seems plausible about a number after combining the prior and the data."
 ---
 
-**In one line:** The posterior is what you believe now.
+**In plain words:** The posterior is what you believe after seeing the data.
 
-## Connections
-- **Builds on:** [[Prior]], [[Likelihood]]
-- **Leads to:** [[MCMC]], [[Credible Interval]]
+## Related
+- **Read first:** [[Prior]], [[Likelihood]]
+- **Read next:** [[MCMC]], [[Credible Interval]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

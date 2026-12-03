@@ -4,16 +4,16 @@ type: atomic
 tags:
   - atomic
   - glms-and-mixed-models
-description: "Estimating each group separately, using only its own data."
+description: "Estimating each group completely separately."
 ---
 
-**In one line:** Each property on its own island.
+**In plain words:** No pooling means estimating each property on its own, as if the others didn't exist.
 
 ## In this project
-Equivalent to property as a [[Fixed Effect]]: five free intercepts, nothing learned about properties in general, no variance to shrink.
+This is the same as making property a [[Fixed Effect]]: five separate numbers, nothing learned about properties in general, and no single variance to watch shrink.
 
-## Connections
-- **Leads to:** [[Complete Pooling]], [[Partial Pooling]], [[Fixed Effect]]
+## Related
+- **Read next:** [[Complete Pooling]], [[Partial Pooling]], [[Fixed Effect]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

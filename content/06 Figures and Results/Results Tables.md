@@ -10,6 +10,8 @@ aliases:
 description: "Every number in the results files, in readable tables."
 ---
 
+**In plain words:** All the key numbers from the results files in one place. K = number of estimated parameters, Δ = AICc difference from the best model (smaller is better, 0 is best), w = Akaike weight (share of support).
+
 ## Model selection (AICc)
 | Model | K | All AICc | Δ | w | Focal AICc | Δ | w |
 |:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -31,15 +33,15 @@ description: "Every number in the results files, in readable tables."
 | Wind (mean) | 0.83 (0.77–0.90) | 1.02 (0.82–1.28) | 1.03 (0.82–1.29) |
 | Sky (mean) | 1.05 (0.98–1.13) | 1.02 (0.78–1.35) | 0.96 (0.73–1.26) |
 
-Intercepts: M3c 2.470 (11.8 species); M3a −0.282 (0.75 focal species).
+Baselines (intercepts): M3c 2.470 on the log scale, which is about 11.8 species at an average point; M3a −0.282, about 0.75 focal species.
 
 ## Property variance
-| Response | M0 | Best | Explained |
+| Response | No habitat (M0) | Best model | How much it shrank |
 |:--|:-:|:-:|:-:|
 | All species | 0.0169 | 0.0081 | 52% |
 | Focal | 0.216 | 0.090 | 58% |
 
-## Property effects (rate ratio vs average property)
+## Property effects (times the average property)
 | Property | All, M0 | All, M3c | Focal, M0 | Focal, M3a |
 |:-:|:-:|:-:|:-:|:-:|
 | BK | 0.82 | 0.89 | 1.94 | 1.44 |
@@ -79,7 +81,7 @@ Intercepts: M3c 2.470 (11.8 species); M3a −0.282 (0.75 focal species).
 
 Source: the 11 files in GrasslandBirdRichness_Results from the November 19, 2026 run. See [[Output Files]].
 
-## Connections
+## Related
 [[AICc]] · [[Rate Ratio]] · [[Property Variance]] · [[Model Diagnostics]] · [[Collinearity]]
 
 ---

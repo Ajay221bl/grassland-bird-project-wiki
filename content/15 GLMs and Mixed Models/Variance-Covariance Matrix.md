@@ -7,17 +7,17 @@ tags:
 aliases:
   - "vcov"
   - "V"
-description: "The matrix of variances and covariances of the estimated coefficients."
+description: "A table of how uncertain each estimated effect is and how their uncertainties are related."
 ---
 
-**In one line:** How uncertain each coefficient is, and how their errors move together.
+**In plain words:** This table holds the uncertainty of each effect and how those uncertainties move together. It is used to draw the confidence bands.
 
 ## In this project
-SE of a prediction on the log scale = √diag(X V Xᵀ), computed as `sqrt(rowSums((X %*% V) * X))`.
+The width of the confidence band at each point on the prediction curve is calculated from it (in R: `sqrt(rowSums((X %*% V) * X))`).
 
-## Connections
-- **Builds on:** [[Covariance]], [[Standard Error]]
-- **Leads to:** [[Prediction Curve and Confidence Band]]
+## Related
+- **Read first:** [[Covariance]], [[Standard Error]]
+- **Read next:** [[Prediction Curve and Confidence Band]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

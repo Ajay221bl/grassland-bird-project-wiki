@@ -7,16 +7,16 @@ tags:
 aliases:
   - "Bayesian"
   - "Bayes"
-description: "Parameters get probability distributions: prior \u00d7 likelihood gives the posterior."
+description: "An approach where every unknown gets a probability distribution: prior belief updated by the data."
 ---
 
-**In one line:** Start with belief, update with data.
+**In plain words:** Bayesian statistics starts with what you believed before, updates it with the data, and gives a full picture of the uncertainty.
 
 ## In this project
-Main gain: honest uncertainty for the property variance from five properties, so "52%" becomes a distribution, not a point. R package brms fits the same formula.
+The main benefit would be an honest picture of how uncertain the property variance is with only five properties, so "52%" would become a range instead of a single number. The R package brms can fit the same model this way.
 
-## Connections
-- **Leads to:** [[Bayes' Theorem]], [[Prior]], [[Posterior]], [[MCMC]], [[Credible Interval]]
+## Related
+- **Read next:** [[Bayes' Theorem]], [[Prior]], [[Posterior]], [[MCMC]], [[Credible Interval]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

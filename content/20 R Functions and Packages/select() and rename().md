@@ -7,17 +7,17 @@ tags:
 aliases:
   - "select"
   - "rename"
-description: "Keep, order or rename columns."
+description: "Choose, reorder or rename columns."
 ---
 
-**In one line:** select picks columns; rename relabels them.
+**In plain words:** `select()` picks columns; `rename()` gives a column a new name.
 
 ## In this project
-`rename(SpCov3 = `30m_PFG_TRE_3W_22`)`: names starting with a number need backticks, so they get short names.
+`rename(SpCov3 = `30m_PFG_TRE_3W_22`)` gives the long satellite column a short name. Names starting with a number need backticks, so short names are easier.
 
-## Connections
-- **Builds on:** [[Data Frame and Tibble]]
-- **Leads to:** [[Spatial Covariance]], [[mutate()]]
+## Related
+- **Read first:** [[Data Frame and Tibble]]
+- **Read next:** [[Spatial Covariance]], [[mutate()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

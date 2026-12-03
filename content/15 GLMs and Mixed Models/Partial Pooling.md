@@ -7,17 +7,20 @@ tags:
 description: "Each group's estimate is a compromise between its own data and the overall average."
 ---
 
-**In one line:** Partial pooling: listen to each group, but not too much.
+**In plain words:** Partial pooling means each property's estimate uses its own data but is pulled a little toward the overall average.
 
-## From first principles
-Three choices. [[Complete Pooling]]: ignore groups. [[No Pooling]]: each group on its own. Partial pooling: in between, with groups that have less data pulled more to the average. That pull is [[Shrinkage]].
+## What it means
+Three options:
+- [[Complete Pooling]]: ignore the groups completely.
+- [[No Pooling]]: estimate each group on its own.
+- Partial pooling: in between. Groups with less data are pulled more toward the average. That pull is called [[Shrinkage]].
 
 ## In this project
-Camp Robinson, with only 35 points, is pulled toward average more than Bald Knob with 94.
+Camp Robinson, with only 35 points, is pulled toward the average more than Bald Knob with 94 points.
 
-## Connections
-- **Builds on:** [[Random Effect]]
-- **Leads to:** [[Shrinkage]], [[Complete Pooling]], [[No Pooling]]
+## Related
+- **Read first:** [[Random Effect]]
+- **Read next:** [[Shrinkage]], [[Complete Pooling]], [[No Pooling]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

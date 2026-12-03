@@ -10,10 +10,12 @@ aliases:
 description: "Predicted richness with 95% bands across each habitat covariate in the best models (paper Figure 3)."
 ---
 
+**In plain words:** What the best models predict as each habitat variable goes from its lowest to its highest value.
+
 ![[TopModel_PredictedRichness.png]]
 
 ## How to read it
-Lines are predictions for an average property with other covariates at their means; ribbons are 95% bands from fixed-effect uncertainty; grey dots are observed points, jittered vertically.
+The line is the predicted species count for an average property, with everything else held at its average. The shaded band is the 95% range of that prediction. The grey dots are the real survey points.
 
 ## Endpoints
 | Response | Covariate | From → To | Predicted |
@@ -24,9 +26,9 @@ Lines are predictions for an average property with other covariates at their mea
 | Focal | Tree cover | 0% → 100% | 1.21 → 0.35 |
 | Focal | Spatial covariance 0.81 ha | −934 → +185 | 0.30 → 1.00 |
 
-The focal spatial covariance band is wide at the negative end, where few points lie.
+The focal spatial covariance band is wide at the negative end because few points have values there, so the model is unsure.
 
-## Connections
+## Related
 [[Prediction Curve and Confidence Band]] · [[Model Matrix]] · [[Q27 Why do the two responses react oppositely to trees]]
 
 ---

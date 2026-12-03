@@ -4,33 +4,23 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Counts have rules a straight line breaks; a Poisson GLM obeys them."
+description: "Species counts are whole numbers that can't go below zero; a Poisson model respects that and a straight line doesn't."
 ---
 
-## The question
-Why model richness with a Poisson GLM rather than ordinary regression?
+**Short answer:** A species count is a whole number that can never be negative. An ordinary straight-line regression doesn't know that. A Poisson model does.
 
-## Built from
-- [[Count Data]]: the rules counts obey.
-- [[Linear Model]]: the tool that breaks them.
-- [[Poisson Distribution]]: a distribution born for counts.
-- [[Log Link]]: keeps predictions positive and effects multiplicative.
+## Step by step
+1. A species count is 0, 1, 2, 3 and so on. It can't be 2.5 or −1. See [[Count Data]].
+2. An ordinary straight-line regression ([[Linear Model]]) can predict negative numbers, and it assumes the scatter is the same size everywhere.
+3. The [[Poisson Distribution]] was made for counts: it only gives whole numbers of zero or more, and it expects more scatter when the average is bigger.
+4. The model works on the log scale ([[Log Link]]), so its predictions are always positive.
+5. A side effect: effects come out as "times" (multipliers), like "0.65 times as many species", which is easy to say as a percentage. These are [[Rate Ratio|rate ratios]].
 
-## The reasoning
-1. Richness is whole, non-negative, and spreads more as it grows.
-2. A straight line can go negative, assumes equal spread everywhere, and assumes symmetric scatter.
-3. The Poisson describes counts of independent events; its variance grows with its mean.
-4. Link it to a line on the log scale: predictions are exp(line), always positive.
-5. Adding on the log scale is multiplying on the count scale, so effects read as percentages.
+## In this project
+Every model is a Poisson model with a log link, and every effect is reported as a rate ratio.
 
-## So in this project
-Poisson GLMMs with a log link; effects reported as [[Rate Ratio|rate ratios]].
-
-## What would go wrong otherwise
-Negative predicted richness at strong edges, wrong standard errors, and effects in "species" that pretend a 2-species change means the same at 3 species as at 20.
-
-> [!tip] The insight
-> Choose the distribution that respects how your data are born. The rest is bookkeeping.
+## If someone asks
+"Species counts are whole numbers that can't go below zero, so I used a Poisson model, which is built for counts. A straight line could predict negative species."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,20 +6,20 @@ tags:
   - habitat-measurement
 aliases:
   - "Scale"
-description: "The size of the area over which a pattern or process is measured."
+description: "The size of the area you look at when you measure something."
 ---
 
-**In one line:** Scale is how big a piece of the world you look at.
+**In plain words:** Scale is how big a piece of land you look at.
 
-## From first principles
-Patterns change with scale. A field looks uniform from a plane and patchy on foot. Each species perceives its world at a characteristic scale: a beetle in meters, a hawk in kilometers. Measuring habitat at the wrong scale can hide a real effect.
+## What it means
+Patterns change with scale. A field looks even from an airplane and patchy when you walk through it. Different animals notice their surroundings at different scales: a beetle over meters, a hawk over kilometers. Measuring habitat at the wrong scale can hide a real effect.
 
 ## In this project
-Three scales of [[Spatial Covariance]]. All species: support rose with scale, 65.61 ha best. Focal: smallest best, weakly. See [[Why the best scale differs between the two bird groups]].
+You measured spatial covariance at three scales (90, 270 and 810 m squares). All species: the bigger the square, the better the model; 810 m was best. Focal species: the smallest was best, but only weakly. See [[Why the best scale differs between the two bird groups]].
 
-## Connections
-- **Builds on:** [[Window Size]]
-- **Leads to:** [[Models M2a to M2c]], [[Models M3a to M3c]]
+## Related
+- **Read first:** [[Window Size]]
+- **Read next:** [[Models M2a to M2c]], [[Models M3a to M3c]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

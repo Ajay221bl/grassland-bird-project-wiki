@@ -6,23 +6,25 @@ tags:
   - model-checking
 aliases:
   - "Moran's I"
-description: "A measure of spatial autocorrelation; near 0 means none."
+description: "A measure of how similar nearby values are; 0 means no similarity."
 ---
 
-**In one line:** Moran's I asks whether neighbors' residuals agree.
+**In plain words:** Moran's I measures whether nearby points have similar leftovers. 0 = no pattern; positive = neighbors are alike.
 
-## From first principles
-I = (n/W) × ΣΣ wᵢⱼ(rᵢ − r̄)(rⱼ − r̄) / Σ(rᵢ − r̄)². Large and positive when nearby points (big wᵢⱼ) are on the same side of the mean. Expected with none: −1/(n − 1) = −0.0027.
+## What it means
+It compares each point's leftover with its neighbors' leftovers, giving closer neighbors more weight. If there were no spatial pattern at all, the expected value would be about −0.003.
 
 ## In this project
 | | All species | Focal |
 |:--|:--:|:--:|
-| Observed I | 0.050 | 0.042 |
-| p | 1.2 × 10⁻⁸ | 1.3 × 10⁻⁶ |
+| Moran's I | 0.050 | 0.042 |
+| p | 0.00000001 | 0.000001 |
 
-## Connections
-- **Builds on:** [[Spatial Autocorrelation]], [[Covariance]]
-- **Leads to:** [[Inverse-Distance Weights]], [[Map Projection]], [[Q31 Is there spatial autocorrelation]]
+Clear but small. With 376 points even a small effect gets a tiny p-value.
+
+## Related
+- **Read first:** [[Spatial Autocorrelation]], [[Covariance]]
+- **Read next:** [[Inverse-Distance Weights]], [[Map Projection]], [[Q31 Is there spatial autocorrelation]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,21 +7,21 @@ tags:
 aliases:
   - "BK"
   - "Bald Knob"
-description: "Bald Knob National Wildlife Refuge, property code BK, surveyed 2022."
+description: "Bald Knob National Wildlife Refuge, code BK, surveyed in 2022."
 ---
 
-**In one line:** BK: the open, least-wooded property, with the most grassland specialists.
+**In plain words:** Bald Knob (BK) is the most open property, with the fewest trees and the most grassland specialists.
 
-- Year and dates: 2022, June 24 to July 12.
+- Surveyed: 2022, June 24 to July 12.
 - Points used: 94 of 96.
-- Mean tree cover within 50 m: 15%, the lowest. Much of it is open land, including cropland.
-- All-species richness: 9.0, the lowest. Focal richness: 1.64, the highest.
-- Random intercept, focal: ×1.94 in the null model, ×1.44 after habitat. Tree cover explains part, not all, of its advantage.
-- All-species variance/mean ratio 1.59: its points differ more among themselves than at other properties.
+- Average tree cover within 50 m: 15%, the lowest. Much of it is open land, including cropland.
+- All species: 9.0 per point, the lowest. Focal species: 1.64, the highest.
+- Its focal baseline was 1.94 times the average in the property-only model and 1.44 times after adding habitat. So tree cover explains part, but not all, of its advantage.
+- Its points varied more among themselves than at other properties (spread-to-average ratio 1.59).
 
-## Connections
-- **Builds on:** [[The Five Properties]], [[National Wildlife Refuge]]
-- **Leads to:** [[Holla Bend NWR]], [[Property Variance]], [[Q46 Which property is best for grassland birds]]
+## Related
+- **Read first:** [[The Five Properties]], [[National Wildlife Refuge]]
+- **Read next:** [[Holla Bend NWR]], [[Property Variance]], [[Q46 Which property is best for grassland birds]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

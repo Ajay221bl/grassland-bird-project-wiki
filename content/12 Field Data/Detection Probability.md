@@ -7,20 +7,20 @@ tags:
 aliases:
   - "p"
   - "Detection rate"
-description: "The probability of detecting a species on one visit, if it is present."
+description: "The chance of detecting a species on one visit, if it is there."
 ---
 
-**In one line:** p is the chance of noticing a bird that is there.
+**In plain words:** Detection probability (written p) is the chance that an observer notices a species that really is there.
 
-## From first principles
-If p = 0.5, one visit catches a present species half the time; three visits catch it 1 − 0.5³ = 87.5% of the time. Low p means many visits are needed. In an [[Occupancy Model]], p is estimated directly.
+## What it means
+If p = 0.5, one visit finds a species that is present half the time. Three visits find it 1 − 0.5 × 0.5 × 0.5 = 87.5% of the time. The lower p is, the more visits you need. An [[Occupancy Model]] estimates p directly.
 
 ## In this project
-Not estimated, but the [[Figure - Detections per Visit|detections-per-visit figure]] shows p is often low.
+You did not estimate p, but the [[Figure - Detections per Visit|detections-per-visit figure]] shows that it is often low.
 
-## Connections
-- **Builds on:** [[Imperfect Detection]], [[Probability Distribution]]
-- **Leads to:** [[Occupancy Model]], [[Detection History]]
+## Related
+- **Read first:** [[Imperfect Detection]], [[Probability Distribution]]
+- **Read next:** [[Occupancy Model]], [[Detection History]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

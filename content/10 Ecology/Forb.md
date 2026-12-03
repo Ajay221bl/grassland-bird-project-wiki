@@ -6,20 +6,20 @@ tags:
   - ecology
 aliases:
   - "Forbs"
-description: "A non-woody flowering plant that is not a grass, such as a wildflower."
+description: "A soft-stemmed flowering plant that is not a grass, such as a wildflower."
 ---
 
-**In one line:** A forb is a soft-stemmed flowering plant that is not a grass.
+**In plain words:** A forb is a wildflower-type plant: green, soft-stemmed, flowering, and not a grass.
 
-## From first principles
-Plants in a grassland come in a few shapes. Grasses have narrow leaves and hollow stems. Forbs are everything else that is green and non-woody: clovers, sunflowers, milkweeds. Shrubs and trees are woody. Remote-sensing maps lump grasses and forbs together because, from a satellite, they play the same role: low, open, non-woody cover.
+## What it means
+Grassland plants come in a few types. Grasses have long narrow leaves. Forbs are the other soft green plants, like clover, sunflowers and milkweed. Shrubs and trees are woody (they have wood). Satellite maps lump grasses and forbs together, because from above they look the same: low, open, non-woody cover.
 
 ## In this project
-The grass side of [[Spatial Covariance]] is "perennial forb and grass cover" from the [[Rangeland Analysis Platform]]. When the notes say "grass" for short, they mean grasses plus forbs.
+The "grass" side of [[Spatial Covariance]] is really "perennial forb and grass cover" from the [[Rangeland Analysis Platform]]. When this wiki says "grass" for short, it means grasses plus forbs.
 
-## Connections
-- **Builds on:** [[Grassland]]
-- **Leads to:** [[Percent Cover]], [[Rangeland Analysis Platform]]
+## Related
+- **Read first:** [[Grassland]]
+- **Read next:** [[Percent Cover]], [[Rangeland Analysis Platform]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

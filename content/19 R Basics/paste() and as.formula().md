@@ -7,18 +7,18 @@ tags:
 aliases:
   - "paste"
   - "as.formula"
-description: "paste() joins text; as.formula() turns text into a model formula."
+description: "paste() joins pieces of text; as.formula() turns text into a model formula."
 ---
 
-**In one line:** Build eight formulas as text, then make them real.
+**In plain words:** The script writes each model formula as text with `paste()`, then turns it into a real formula with `as.formula()`.
 
 ```r
 as.formula(paste(response, "~", habTerms, "WindMean + SkyMean + (1|Site)"))
 ```
 
-## Connections
-- **Builds on:** [[Model Formula]]
-- **Leads to:** [[Writing Functions]], [[Candidate Model Set]]
+## Related
+- **Read first:** [[Model Formula]]
+- **Read next:** [[Writing Functions]], [[Candidate Model Set]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

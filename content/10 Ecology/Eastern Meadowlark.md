@@ -7,20 +7,20 @@ tags:
 aliases:
   - "EAME"
   - "Meadowlark"
-description: "A grassland songbird with a yellow breast and black V, nesting on the ground in grass."
+description: "A grassland songbird with a yellow chest and a black V, nesting on the ground."
 ---
 
-**In one line:** The meadowlark is the classic voice of open grassland.
+**In plain words:** The Eastern Meadowlark is a classic open-grassland songbird.
 
-## From first principles
-A meadowlark builds a domed nest on the ground and sings from fence posts. It needs large open grass and avoids woody edges. It is one of the clearest grassland specialists.
+## What it means
+A meadowlark builds a covered nest on the ground and sings from fence posts. It needs large open grass and avoids wooded edges. It is one of the clearest grassland specialists.
 
 ## In this project
-Detected at 55 points, third among [[Focal Species]]. With Dickcissel and Bobwhite, 92% of focal detections.
+Found at 55 points, third among the [[Focal Species]]. With Dickcissel and Bobwhite it makes up 92% of focal detections. Its photo is on your closing slide.
 
-## Connections
-- **Builds on:** [[Focal Species]], [[Tree Avoidance]]
-- **Leads to:** [[Scissor-tailed Flycatcher]]
+## Related
+- **Read first:** [[Focal Species]], [[Tree Avoidance]]
+- **Read next:** [[Scissor-tailed Flycatcher]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -4,29 +4,23 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Turning H1 and H2 into a fair contest."
+description: "How the two ideas (property versus habitat) were turned into a fair contest between models."
 ---
 
-## The question
-How do you test "property identity" against "local habitat"?
+**Short answer:** Each idea was turned into models, and the models competed using AICc. A second check looked at how much the property differences shrank.
 
-## Built from
-- [[Hypothesis]], [[H1 Property Identity]], [[H2 Local Habitat]].
-- [[Candidate Model Set]], [[Null Model (M0)]].
-- [[AICc]], [[Property Variance]].
+## Step by step
+1. **[[H1 Property Identity]]:** richness differs mainly because of which property a point is on (the year, dates and management that come with it).
+2. **[[H2 Local Habitat]]:** richness differs mainly because of the trees and grass around each point.
+3. If H1 is right, adding habitat barely improves on the model with no habitat ([[Null Model (M0)]]), and the property differences stay the same size.
+4. If H2 is right, habitat models win clearly, and the property differences shrink.
+5. Every model keeps the property baseline, so habitat has to explain something **beyond** property. See [[Candidate Model Set]] and [[AICc]].
 
-## The reasoning
-1. Each hypothesis predicts something different about models.
-2. H1: habitat adds little over M0, and property variance stays.
-3. H2: habitat models win clearly, and property variance shrinks.
-4. Every model keeps `(1|Site)`, so habitat must earn its place *beyond* property.
-5. Two pieces of evidence: the AICc gap and the variance drop.
+## In this project
+The best habitat model beat M0 by 29.5 AICc (all species) and 42.7 AICc (focal species). The property differences shrank by 52% and 58%. Both point to H2, habitat. See [[Property Variance]].
 
-## So in this project
-Gap: 29.5 and 42.7 AICc. Drop: 52% and 58%. H2 wins.
-
-> [!tip] The insight
-> Don't ask "is there an effect?". Ask "which explanation does the work, and how much?".
+## If someone asks
+"Every model kept the property baseline, so habitat had to add something beyond property. It did: it won by about 30 and 43 AICc and cut the property differences roughly in half."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

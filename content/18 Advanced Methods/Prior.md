@@ -6,14 +6,14 @@ tags:
   - advanced-methods
 aliases:
   - "Prior distribution"
-description: "What is plausible about a parameter before seeing the data."
+description: "What seems plausible about a number before seeing the data."
 ---
 
-**In one line:** The prior is what you believed before.
+**In plain words:** The prior is what you believed before looking at the data.
 
-## Connections
-- **Builds on:** [[Bayes' Theorem]]
-- **Leads to:** [[Posterior]], [[Bayesian Statistics]]
+## Related
+- **Read first:** [[Bayes' Theorem]]
+- **Read next:** [[Posterior]], [[Bayesian Statistics]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

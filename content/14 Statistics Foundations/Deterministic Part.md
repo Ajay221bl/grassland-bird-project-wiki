@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Deterministic model"
   - "Expected value"
-description: "The part of a model that says what you expect to see given the conditions."
+description: "The part of a model that says what you expect to see under given conditions."
 ---
 
-**In one line:** The deterministic part is the trend.
+**In plain words:** The deterministic part is the trend: the expected value with no randomness.
 
-## From first principles
-If tree-grass boundaries add species, expected richness should rise with boundary strength. That rule, with no randomness, is the deterministic part. In a GLM it is the [[Linear Predictor]] passed through the link.
+## What it means
+If tree-grass edges add species, then the expected number of species should rise with edge strength. That rule, without any randomness, is the deterministic part. In your model it is the sum of the effects on the log scale ([[Linear Predictor]]).
 
 ## In this project
-log(λ) = β0 + β1·SpCov27_z + ... + u_property.
+log(expected species) = starting value + effect of spatial covariance + effect of tree cover + ... + property baseline.
 
-## Connections
-- **Builds on:** [[Statistical Model]]
-- **Leads to:** [[Stochastic Part]], [[Linear Predictor]]
+## Related
+- **Read first:** [[Statistical Model]]
+- **Read next:** [[Stochastic Part]], [[Linear Predictor]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,17 +7,17 @@ tags:
 aliases:
   - "GAM"
   - "GAMs"
-description: "A GLM whose effects can be smooth curves, f(x), with penalized wiggliness."
+description: "A GLM whose effects can be smooth curves instead of straight lines."
 ---
 
-**In one line:** Let the data bend the line, but charge for every bend.
+**In plain words:** A GAM is a regression where effects can bend into smooth curves, with a built-in penalty against too much wiggling.
 
 ## In this project
-Would address the hump (smooth habitat effects) and the spatial autocorrelation (a smooth of longitude and latitude). Fit with mgcv (Wood 2017).
+It would fix the hump (by letting habitat effects curve) and the nearby-point similarity (by adding a smooth map surface of longitude and latitude). It can be fitted with the R package mgcv (Wood 2017).
 
-## Connections
-- **Builds on:** [[Generalized Linear Model]], [[Nonlinearity]]
-- **Leads to:** [[Smooth Term]], [[Hierarchical GAM]]
+## Related
+- **Read first:** [[Generalized Linear Model]], [[Nonlinearity]]
+- **Read next:** [[Smooth Term]], [[Hierarchical GAM]]
 
 ---
 *Map:* [[MOC - Advanced Methods]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

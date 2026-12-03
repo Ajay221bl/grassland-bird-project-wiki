@@ -6,22 +6,19 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Confounded"
-description: "Two variables change together, so their effects cannot be separated."
+description: "Two things always change together, so their effects can't be told apart."
 ---
 
-**In one line:** If two things always move together, you can't tell which one did it.
+**In plain words:** Confounding means two things always change together, so you can't tell which one caused the result.
 
-## From first principles
-Every property was surveyed in one year and its own dates. Any property difference is also a year difference and a date difference. No math can split them, because the data contain no case where they differ.
+## What it means
+Every property was surveyed in one year and on its own dates. So any difference between properties is also a difference between years and dates. No statistics can separate them, because the data never show a case where they differ.
 
 ## In this project
-Property is fully confounded with year and dates, partly with observers. The random intercept absorbs all of it without naming the cause. Habitat effects are better protected because habitat varies within properties.
+Property is fully tangled with year and survey dates, and partly with observers. The property baseline absorbs all of these together without saying which is the cause. Habitat effects are safer, because habitat varies within each property, so most of that evidence compares points surveyed in the same year and season.
 
-## The insight
-> Design decides what you can know. Analysis only decides how well you know it.
-
-## Connections
-- **Leads to:** [[Why no statistics can separate property from year]], [[Q34 Can you say anything about properties]], [[Observer]]
+## Related
+- **Read next:** [[Why no statistics can separate property from year]], [[Q34 Can you say anything about properties]], [[Observer]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

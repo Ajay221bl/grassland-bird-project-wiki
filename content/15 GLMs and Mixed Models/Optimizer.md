@@ -6,17 +6,17 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Optimization"
-description: "The algorithm that searches for the parameter values maximizing the likelihood."
+description: "The search method the computer uses to find the best-fitting model numbers."
 ---
 
-**In one line:** The optimizer climbs the likelihood hill.
+**In plain words:** The optimizer is the part of the software that searches for the model numbers that fit the data best.
 
-## From first principles
-With seven parameters there are infinitely many combinations. The optimizer starts somewhere, takes steps uphill, and stops when it can't climb further. Problems: it may stop short ([[Convergence]] warning) or hit a wall ([[Singular Fit]]).
+## What it means
+Think of climbing a hill in fog: start somewhere, keep stepping uphill, stop when you can't go higher. With seven numbers to find, there are endless combinations, so this search is needed. Problems: it may stop too early (a [[Convergence]] warning) or end up at an edge (a [[Singular Fit]]).
 
-## Connections
-- **Builds on:** [[Maximum Likelihood]]
-- **Leads to:** [[bobyqa]], [[Convergence]], [[Hessian]]
+## Related
+- **Read first:** [[Maximum Likelihood]]
+- **Read next:** [[bobyqa]], [[Convergence]], [[Hessian]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,17 +7,17 @@ tags:
 aliases:
   - "Packages"
   - "Library"
-description: "A bundle of R functions written by others, installed once and loaded each session."
+description: "A bundle of extra R functions written by others."
 ---
 
-**In one line:** Packages are borrowed tools.
+**In plain words:** A package is an add-on that gives R new functions. Install it once, load it each session.
 
 ## In this project
-tidyverse, here, lme4, MuMIn, performance, DHARMa, glmmTMB, librarian.
+tidyverse (data handling and plots), here (file paths), lme4 (the models), MuMIn (AICc tables), performance (dispersion test), DHARMa (model checks), glmmTMB (generalized Poisson), librarian (loading packages).
 
-## Connections
-- **Builds on:** [[Function]]
-- **Leads to:** [[librarian and shelf()]], [[tidyverse]], [[Session Info]]
+## Related
+- **Read first:** [[Function]]
+- **Read next:** [[librarian and shelf()]], [[tidyverse]], [[Session Info]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

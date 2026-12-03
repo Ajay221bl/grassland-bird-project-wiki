@@ -6,18 +6,18 @@ tags:
   - r-basics
 aliases:
   - "Assignment"
-description: "`<-` stores a value under a name."
+description: "The arrow <- stores a value under a name."
 ---
 
-**In one line:** `name <- value` means "call this value name".
+**In plain words:** `<-` means "save this under that name". `x <- 5` stores 5 as `x`.
 
 ```r
-DataPath <- "GrasslandBirdRichness_Data"
+DataPath <- "GrasslandBirdRichness_Data"   # remember the data folder's name as DataPath
 ```
 
-## Connections
-- **Builds on:** [[Object]]
-- **Leads to:** [[Function]], [[Comparison Operators]]
+## Related
+- **Read first:** [[Object]]
+- **Read next:** [[Function]], [[Comparison Operators]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

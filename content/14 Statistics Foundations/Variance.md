@@ -7,24 +7,26 @@ tags:
 aliases:
   - "s\u00b2"
   - "Var"
-description: "The average squared distance from the mean, a measure of spread."
+description: "A measure of how spread out values are: the average squared distance from the mean."
 ---
 
-**In one line:** Variance measures how spread out the values are.
+**In plain words:** Variance measures how spread out the values are. Bigger variance = more spread.
 
-## From first principles
-For each value, find its distance from the mean, square it so negatives don't cancel positives, and average: s² = Σ(xᵢ − x̄)² / (n − 1). Dividing by n − 1 corrects for the mean itself being estimated from the same data.
+## What it means
+For each value, find how far it is from the mean, square that distance (so negatives don't cancel positives), and average. (Technically you divide by n − 1 instead of n, a small correction.)
+
+Example: 9, 12, 13 have mean 11.33 and variance 4.33.
 
 ## In this project
-All-species richness variance 12.39 across points; 8.01 at Dark Corner. The ratio to the mean is the [[Dispersion Ratio]].
+All-species richness had a variance of 12.39 across points; 8.01 at Dark Corner. Comparing variance with the mean gives the [[Dispersion Ratio]], an important model check.
 
 ```r
 var(c(9, 12, 13))   # 4.33
 ```
 
-## Connections
-- **Builds on:** [[Mean]]
-- **Leads to:** [[Standard Deviation]], [[Dispersion Ratio]], [[Property Variance]]
+## Related
+- **Read first:** [[Mean]]
+- **Read next:** [[Standard Deviation]], [[Dispersion Ratio]], [[Property Variance]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

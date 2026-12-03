@@ -7,20 +7,20 @@ tags:
 aliases:
   - "Singular"
   - "isSingular"
-description: "A fit in which a variance is estimated at a boundary such as zero."
+description: "A fit where a variance comes out as exactly zero (or another edge value)."
 ---
 
-**In one line:** The model asked for structure the data can't support.
+**In plain words:** A singular fit means the model asked for something the data couldn't support, such as a group variance that came out as exactly zero.
 
-## From first principles
-A variance can't be negative. If the best estimate is zero, the random effect adds nothing and the fit sits on the boundary. It signals an overly complex model.
+## What it means
+A variance cannot be negative. If the best estimate is zero, that random effect adds nothing and the fit sits right at the edge. It usually means the model is more complicated than the data can handle.
 
 ## In this project
-In the Project Report the point random intercept had zero variance for all species (−0.5 points). In the Final Draft: no singular fits.
+In the Project Report, the point-level baseline had a variance of zero for all species, and it cost half a point. In the Final Draft there were no singular fits.
 
-## Connections
-- **Builds on:** [[Convergence]], [[Random Effect]]
-- **Leads to:** [[isSingular()]], [[Why the random intercept moved from point to property]]
+## Related
+- **Read first:** [[Convergence]], [[Random Effect]]
+- **Read next:** [[isSingular()]], [[Why the random intercept moved from point to property]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

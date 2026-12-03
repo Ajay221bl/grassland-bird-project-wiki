@@ -4,36 +4,29 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Visits within points, points within properties: two problems, two tools."
+description: "Visits repeat within points, and points cluster within properties; each repetition needs its own fix."
 ---
 
-## The question
-Why combine visits *and* add a property random intercept?
+**Short answer:** The data repeat themselves in two ways. Each needs its own fix, or the results look more certain than they really are.
 
-## Built from
-- [[Independence]] and [[Pseudoreplication]]: the problem.
-- [[Sampling Unit]]: the point.
-- [[Cumulative Richness]]: the fix for layer one.
-- [[Random Intercept]]: the fix for layer two.
-
-## The reasoning
-1. Three visits to one point share habitat and territorial birds. Not independent.
-2. Points on one property share management, year, dates and observers. Not independent either.
-3. Combining visits deletes layer one: one row per point.
-4. The random intercept models layer two: points on the same property share a deviation.
-5. A third, weaker layer, nearby points, shows up as [[Spatial Autocorrelation]] and is checked, not fixed.
+## Step by step
+1. **Layer 1:** each point was visited three times. The three visits to one point share the same habitat and the same birds, so they are not separate pieces of evidence. See [[Independence]] and [[Pseudoreplication]].
+2. **Fix 1:** combine the three visits into one number per point: the total number of different species ([[Cumulative Richness]]). Now each point is one row. The point is the [[Sampling Unit]].
+3. **Layer 2:** points on the same property share the same year, survey dates, management and observers. They are also not fully separate.
+4. **Fix 2:** give each property its own baseline ([[Random Intercept]]).
+5. **A weaker third layer:** points close together may be alike ([[Spatial Autocorrelation]]). This was tested, found to be weak, and not fixed.
 
 ```mermaid
 flowchart TB
-  P[Property: shared year, dates, management] --> S1[Point] & S2[Point] & S3[Point]
+  P[Property: same year, dates, management] --> S1[Point] & S2[Point] & S3[Point]
   S1 --> V1[Visit 1] & V2[Visit 2] & V3[Visit 3]
 ```
 
-## What would go wrong otherwise
-Standard errors too small, effects that look certain but aren't. Dr. Roberts deducted for exactly this in the Report.
+## What goes wrong if you skip this
+The model thinks it has more independent evidence than it does, so the error bars come out too narrow. Dr. Roberts took points off the Report for this.
 
-> [!tip] The insight
-> Find every way your data repeat themselves. Each repetition needs a name in the model, or it will lie to you.
+## If someone asks
+"Visits were combined into one total per point, and each property got its own baseline, because points on the same property are more alike."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

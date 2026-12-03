@@ -6,20 +6,20 @@ tags:
   - ecology
 aliases:
   - "Area-sensitive species"
-description: "Lower occurrence or density of a species in small habitat patches than in large ones."
+description: "Some species are found less often in small habitat patches than in large ones."
 ---
 
-**In one line:** Some species need big patches, not just enough patches.
+**In plain words:** Some birds need big patches of habitat, not just a lot of small ones.
 
-## From first principles
-Ten small fields do not equal one big field. A small patch is "all edge", with predators and trees close on every side. Many grassland birds occur less often, or at lower density, in small patches (Ribic et al. 2009). Edge effects are one reason.
+## What it means
+Ten small fields are not the same as one big field. A small field has trees and predators close on every side. Many grassland birds are found less often, or in smaller numbers, in small patches (Ribic et al. 2009). Edges are one reason.
 
 ## In this project
-The Introduction uses area sensitivity to explain why fragmented grasslands may lose grassland birds even when grass remains. [[Spatial Covariance]] near zero can mark the small cores that remain.
+Your Introduction uses this idea to explain why fragmented grasslands can lose grassland birds even when there is still some grass. A [[Spatial Covariance]] value near zero can mark the small open cores that remain.
 
-## Connections
-- **Builds on:** [[Habitat Fragmentation]], [[Edge]]
-- **Leads to:** [[Grassland Core]], [[Tree Avoidance]]
+## Related
+- **Read first:** [[Habitat Fragmentation]], [[Edge]]
+- **Read next:** [[Grassland Core]], [[Tree Avoidance]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

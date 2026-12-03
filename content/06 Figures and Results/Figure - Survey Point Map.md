@@ -11,9 +11,9 @@ description: "Where the 376 survey points lie within each property."
 
 ![[fig_points_map.png]]
 
-Orange triangles: roadside (212). Blue circles: off-road (164). Each panel has its own km scale. Median nearest-neighbor distance about 0.4 km; properties 18 to 164 km apart.
+**In plain words:** Where the 376 points are. Orange triangles are roadside points (212), blue circles are off-road points (164). Each panel has its own km scale. A typical point is about 0.4 km from its nearest neighbor, and the properties are 18 to 164 km apart.
 
-## Connections
+## Related
 [[Survey Point]] · [[Roadside Point]] · [[Latitude and Longitude]] · [[Spatial Autocorrelation]]
 
 ---

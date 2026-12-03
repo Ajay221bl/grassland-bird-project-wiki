@@ -10,25 +10,25 @@ aliases:
   - "0.81 ha"
   - "7.29 ha"
   - "65.61 ha"
-description: "The square block of pixels around a point over which spatial covariance is computed."
+description: "The square of pixels around a point used to calculate spatial covariance."
 ---
 
-**In one line:** The window is how far around the point you look.
+**In plain words:** The window is how big a square around the point you look at.
 
-## From first principles
-To describe a point's surroundings you must choose a neighborhood. Small windows see only what is next to the point. Large windows see the landscape. Neither is correct in general. The right window is the one that matches how the bird uses space.
+## What it means
+To describe the surroundings of a point, you have to decide how far around it to look. A small window sees only what is right next to the point. A large window sees the wider landscape. Neither is "right" in general; the best one matches how far the birds respond to habitat.
 
 | Window | Side | Area | Column |
 |:--:|:--:|:--:|:--|
-| 3 × 3 | 90 m | 0.81 ha | `SpCov3` |
-| 9 × 9 | 270 m | 7.29 ha | `SpCov9` |
-| 27 × 27 | 810 m | 65.61 ha | `SpCov27` |
+| 3 × 3 pixels | 90 m | 0.81 ha | `SpCov3` |
+| 9 × 9 pixels | 270 m | 7.29 ha | `SpCov9` |
+| 27 × 27 pixels | 810 m | 65.61 ha | `SpCov27` |
 
-The largest window reaches about 405 m from the point, close to the 400 m outer [[Distance Band]].
+The largest window reaches about 405 m from the point, close to the 400 m outer limit of bird counting ([[Distance Band]]).
 
-## Connections
-- **Builds on:** [[Pixel]], [[Hectare]]
-- **Leads to:** [[Spatial Scale]], [[Spatial Covariance]], [[Models M2a to M2c]]
+## Related
+- **Read first:** [[Pixel]], [[Hectare]]
+- **Read next:** [[Spatial Scale]], [[Spatial Covariance]], [[Models M2a to M2c]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -4,16 +4,16 @@ type: atomic
 tags:
   - atomic
   - r-basics
-description: "Text after # is ignored by R; notes for humans."
+description: "Text after # is ignored by R; it is a note for people."
 ---
 
-**In one line:** Comments explain why.
+**In plain words:** Anything after `#` on a line is a comment: a note for humans that R skips.
 
 ## In this project
-Banner headers and `#===` dividers follow Dr. Roberts' style.
+Your scripts use banner headers and `#===` dividers, following Dr. Roberts' style.
 
-## Connections
-- **Leads to:** [[Reproducibility]], [[Wrangling Script Walkthrough]], [[R and RStudio]]
+## Related
+- **Read next:** [[Reproducibility]], [[Wrangling Script Walkthrough]], [[R and RStudio]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

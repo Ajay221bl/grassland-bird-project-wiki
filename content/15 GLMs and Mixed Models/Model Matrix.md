@@ -7,17 +7,17 @@ tags:
 aliases:
   - "X"
   - "model.matrix"
-description: "The table of predictor values, with a column of 1s for the intercept, that multiplies the coefficients."
+description: "The table of predictor values (plus a column of 1s) used to calculate predictions."
 ---
 
-**In one line:** X β is the linear predictor for every row at once.
+**In plain words:** The model matrix is a table of predictor values that the computer multiplies by the effects to get predictions for many rows at once.
 
 ## In this project
-The prediction code builds X for 100 values of each covariate, then η = X β.
+The prediction code builds one for 100 values of each habitat measure, then calculates the predictions from it.
 
-## Connections
-- **Builds on:** [[Linear Predictor]]
-- **Leads to:** [[Variance-Covariance Matrix]], [[Prediction Curve and Confidence Band]]
+## Related
+- **Read first:** [[Linear Predictor]]
+- **Read next:** [[Variance-Covariance Matrix]], [[Prediction Curve and Confidence Band]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

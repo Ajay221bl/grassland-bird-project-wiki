@@ -11,9 +11,9 @@ description: "The best all-species model on the log scale (a line) and the count
 
 ![[fig_loglink.png]]
 
-Left: log(λ) is a straight line in spatial covariance. Right: the same model on the count scale is a curve that never goes below zero. One SD moves log(λ) by −0.061, multiplying λ by 0.94 (11.29 → 10.62).
+**In plain words:** The model is a straight line on the log scale (left), which becomes a curve that never drops below zero on the normal count scale (right). One SD more spatial covariance multiplies the predicted count by 0.94, for example from 11.29 to 10.62 species.
 
-## Connections
+## Related
 [[Log Link]] · [[Linear Predictor]] · [[Rate Ratio]]
 
 ---

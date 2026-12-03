@@ -6,13 +6,16 @@ tags:
   - r-functions-and-packages
 aliases:
   - "table"
-description: "Count how often each value occurs."
+description: "Count how often each value appears."
 ---
 
-**In one line:** table(table(PtNum)) counts points by number of visits: "3: 376".
+**In plain words:** `table()` counts how many times each value appears.
 
-## Connections
-- **Leads to:** [[Sanity Check]], [[First-Visit Rule]], [[Point-Visit]]
+## In this project
+`table(table(PtNum))` counts points by their number of visits. The answer "3: 376" means all 376 points have exactly three visits.
+
+## Related
+- **Read next:** [[Sanity Check]], [[First-Visit Rule]], [[Point-Visit]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

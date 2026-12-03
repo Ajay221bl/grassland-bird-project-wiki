@@ -6,19 +6,21 @@ tags:
   - habitat-measurement
 aliases:
   - "Cover"
-description: "The share of the ground covered by a plant group when seen from above."
+description: "How much of the ground a plant type covers, seen from above."
 ---
 
-**In one line:** Percent cover is how much of the ground a plant type covers, from above.
+**In plain words:** Percent cover is the share of the ground covered by a plant type when you look straight down.
 
-## From first principles
-Look straight down at a square of land. What fraction is under tree crowns? That fraction is tree cover. Cover is a simple, comparable way to describe vegetation without counting plants.
+## What it means
+Look down at a square of land from above. If a third of it is under tree branches, tree cover is 33%. Cover is a quick way to describe vegetation without counting individual plants.
 
 ## In this project
-Two kinds: satellite cover inside windows (for [[Spatial Covariance]]) and land-cover percentages within 50 m ([[Tree Cover]], [[Scrub Cover]]), recorded in steps of 10 percentage points.
+Two kinds:
+- satellite cover in each pixel, used to calculate [[Spatial Covariance]];
+- land-cover percentages within 50 m of the point: [[Tree Cover]] and [[Scrub Cover]]. These were recorded in steps of 10 percentage points.
 
-## Connections
-- **Leads to:** [[Tree Cover]], [[Scrub Cover]], [[Perennial Forb and Grass Cover]]
+## Related
+- **Read next:** [[Tree Cover]], [[Scrub Cover]], [[Perennial Forb and Grass Cover]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

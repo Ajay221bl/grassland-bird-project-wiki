@@ -9,50 +9,50 @@ description: "The Poisson GLMM: link functions, rate ratios, random intercepts a
 The model at the heart of the project, assembled one piece at a time: a line, a count distribution, a link, then a random intercept for property.
 
 ## From line to GLM
-- [[Generalized Linear Model]]: A model with a distribution for the response, a linear predictor and a link function.
-- [[Linear Predictor]]: η = β0 + β1x1 + β2x2 + ...; the straight-line part of a GLM.
-- [[Link Function]]: The function connecting the expected response to the linear predictor.
-- [[Log Link]]: log(λ) = η, so λ = exp(η): positive predictions and multiplicative effects.
-- [[Rate Ratio]]: exp(β): the factor by which the expected count changes per unit of a predictor.
-- [[Per-SD Effect]]: An effect expressed per standard deviation of a standardized predictor.
+- [[Generalized Linear Model]]: A model that keeps the "add up the effects" idea of a straight line but uses a distribution that fits the data, like Poisson for counts.
+- [[Linear Predictor]]: The sum of the starting value and all the effects, on the log scale.
+- [[Link Function]]: The function that connects the expected count to the sum of effects.
+- [[Log Link]]: The model works on log(expected count), so predictions stay positive and effects multiply.
+- [[Rate Ratio]]: exp(effect): the number the expected count is multiplied by for each step of a predictor.
+- [[Per-SD Effect]]: An effect given per one standard deviation of a predictor.
 
 ## Groups and random effects
-- [[Fixed Effect]]: A parameter estimated freely, such as the slope for tree cover.
-- [[Random Effect]]: Group-level deviations treated as draws from a distribution with an estimated variance.
+- [[Fixed Effect]]: An effect the model estimates directly, such as the effect of tree cover.
+- [[Random Effect]]: Group differences treated as a sample from a bell curve, with one number for how much groups differ.
 - [[Random Intercept]]: Site); Random intercept for property
-- [[Grouping Variable]]: The variable that defines groups for a random effect.
-- [[Property Variance]]: The variance of the property random intercepts: how much properties differ.
+- [[Grouping Variable]]: The variable that says which observations belong together, for a random effect.
+- [[Property Variance]]: The variance of the property baselines: one number for how much properties differ.
 - [[Partial Pooling]]: Each group's estimate is a compromise between its own data and the overall average.
-- [[Complete Pooling]]: Ignoring groups: one intercept for everything.
-- [[No Pooling]]: Estimating each group separately, using only its own data.
-- [[Shrinkage]]: The pulling of group estimates toward the overall average in partial pooling.
-- [[GLMM]]: A GLM with random effects.
+- [[Complete Pooling]]: Ignoring the groups: one baseline for everything.
+- [[No Pooling]]: Estimating each group completely separately.
+- [[Shrinkage]]: Pulling group estimates toward the overall average, more so for groups with little data.
+- [[GLMM]]: A GLM with random effects: the right distribution for the data plus a baseline for each group.
 
 ## Fitting
-- [[Laplace Approximation]]: The method glmer() uses to approximate the likelihood of a GLMM.
-- [[Optimizer]]: The algorithm that searches for the parameter values maximizing the likelihood.
-- [[bobyqa]]: A derivative-free optimizer used by the project's glmer fits.
-- [[Convergence]]: The optimizer reaching a stable best set of parameter values.
-- [[Singular Fit]]: A fit in which a variance is estimated at a boundary such as zero.
-- [[Hessian]]: The curvature of the log-likelihood at its peak.
+- [[Laplace Approximation]]: The shortcut glmer() uses to calculate the fit of a GLMM.
+- [[Optimizer]]: The search method the computer uses to find the best-fitting model numbers.
+- [[bobyqa]]: A reliable search method (optimizer) used for the project's models.
+- [[Convergence]]: The search finished properly and found a stable best answer.
+- [[Singular Fit]]: A fit where a variance comes out as exactly zero (or another edge value).
+- [[Hessian]]: A check that the search really ended at a peak.
 
 ## Detection and confounding
-- [[Detection Covariate]]: A variable that affects whether birds are detected rather than whether they are present.
-- [[Confounding]]: Two variables change together, so their effects cannot be separated.
-- [[Categorical Variable (Factor)]]: A variable with a fixed set of categories rather than amounts.
+- [[Detection Covariate]]: Something that affects whether birds are detected, not whether they are there.
+- [[Confounding]]: Two things always change together, so their effects can't be told apart.
+- [[Categorical Variable (Factor)]]: A variable whose values are categories (labels), not amounts.
 
 ## Predictions
-- [[Model Matrix]]: The table of predictor values, with a column of 1s for the intercept, that multiplies the coefficients.
-- [[Variance-Covariance Matrix]]: The matrix of variances and covariances of the estimated coefficients.
-- [[Prediction Curve and Confidence Band]]: Model predictions across a covariate's range with a 95% band, other covariates held at their means.
+- [[Model Matrix]]: The table of predictor values (plus a column of 1s) used to calculate predictions.
+- [[Variance-Covariance Matrix]]: A table of how uncertain each estimated effect is and how their uncertainties are related.
+- [[Prediction Curve and Confidence Band]]: The model's predictions across the range of one habitat measure, with a 95% band.
 
 ## Insights
-- [[Why Poisson instead of a straight line]]: Counts have rules a straight line breaks; a Poisson GLM obeys them.
-- [[How LM, GLM and GLMM are one family]]: Three models, one idea, each adding one fix.
-- [[Why the random intercept moved from point to property]]: The design change from the Project Report to the Final Draft.
-- [[How the shrinking property variance answers the property question]]: Reading habitat's contribution from σ².
-- [[Why five properties make the variance rough]]: The limit of estimating a variance from five groups.
-- [[Why no statistics can separate property from year]]: Confounding is a design problem.
+- [[Why Poisson instead of a straight line]]: Species counts are whole numbers that can't go below zero; a Poisson model respects that and a straight line doesn't.
+- [[How LM, GLM and GLMM are one family]]: A straight line, a straight line for counts, and a straight line for counts with group baselines: one idea built up in steps.
+- [[Why the random intercept moved from point to property]]: The design change between the Project Report and the Final Draft.
+- [[How the shrinking property variance answers the property question]]: If adding habitat shrinks the differences between properties, those differences were partly habitat.
+- [[Why five properties make the variance rough]]: With only five properties, the "52%" is a rough estimate.
+- [[Why no statistics can separate property from year]]: Each property was surveyed in only one year and one date window, so their effects are tangled together.
 
 ## Related maps
 [[MOC - Statistics Foundations]] · [[MOC - Model Selection]] · [[MOC - Model Checking]] · [[Start Here]] · [[Learning Path]]

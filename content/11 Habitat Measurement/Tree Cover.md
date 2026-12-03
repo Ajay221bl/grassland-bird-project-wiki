@@ -9,20 +9,22 @@ aliases:
   - "Tree cover within 50 m"
   - "WD50"
   - "FO50"
-description: "Percent woodland plus forest within 50 m of a point."
+description: "Percent of the area within 50 m of a point covered by woodland or forest."
 ---
 
-**In one line:** How much tree is right next to the point.
+**In plain words:** Tree cover is how much of the circle around the point (50 m radius) is covered by trees.
 
-## From first principles
-Tree cover is the simplest measure of encroachment: what fraction of the nearby ground is under trees. The 50 m radius is the innermost [[Distance Band]], where an observer detects birds most reliably.
+## What it means
+It is the simplest measure of trees moving in: what share of the nearby ground is under trees. The 50 m circle matches the closest distance band, where observers detect birds most reliably.
 
 ## In this project
-`Tree50 = WD50 + FO50`. Mean 36% (SD 35). 135 points had none; 41 were completely surrounded. Values come in steps of 10. The strongest effect in the project: focal richness rate ratio 0.65 per SD (CI 0.56 to 0.75). For all species, 1.05 (CI 1.01 to 1.08).
+`Tree50 = WD50 + FO50` (woodland plus forest). The average was 36%, with a standard deviation of 35 percentage points. 135 points had no trees within 50 m; 41 were completely surrounded by trees.
 
-## Connections
-- **Builds on:** [[Percent Cover]], [[Woody Encroachment]]
-- **Leads to:** [[Tree Avoidance]], [[Amount versus arrangement of trees]], [[Model M1 Cover]]
+This gives the strongest result in the project: **35% fewer focal species per 35 percentage points of tree cover** (rate ratio 0.65, range 0.56 to 0.75). For all species it was slightly positive: 5% more (1.05, range 1.01 to 1.08).
+
+## Related
+- **Read first:** [[Percent Cover]], [[Woody Encroachment]]
+- **Read next:** [[Tree Avoidance]], [[Amount versus arrangement of trees]], [[Model M1 Cover]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

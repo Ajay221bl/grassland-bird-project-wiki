@@ -9,10 +9,10 @@ aliases:
 description: "Sort rows."
 ---
 
-**In one line:** Put rows in order.
+**In plain words:** `arrange()` sorts the rows, for example by point and then by date.
 
-## Connections
-- **Leads to:** [[distinct()]], [[First-Visit Rule]], [[filter()]]
+## Related
+- **Read next:** [[distinct()]], [[First-Visit Rule]], [[filter()]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

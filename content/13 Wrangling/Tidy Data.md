@@ -4,22 +4,19 @@ type: atomic
 tags:
   - atomic
   - wrangling
-description: "Each column one variable, each row one observation, each table one kind of observation."
+description: "A table where each column is one variable and each row is one observation."
 ---
 
-**In one line:** Tidy data: one variable per column, one observation per row.
+**In plain words:** Tidy data means a neat table: each column holds one kind of information and each row is one thing.
 
-## From first principles
-Software is fast at doing the same thing to every row. That only works if every row is the same kind of thing. Tidy data makes that true. The first question to ask of any table: what is one row?
+## What it means
+Computers are fast at doing the same thing to every row, but only if every row is the same kind of thing. So the first question to ask about any table is: **what does one row stand for?**
 
 ## In this project
-Four units in sequence: [[Detection Record]], [[Point-Visit]], [[Survey Point]], [[Property]]. The last never becomes a table; it enters the model as a grouping.
+Your data go through four kinds of row, from small to big: one bird record ([[Detection Record]]), one visit ([[Point-Visit]]), one point ([[Survey Point]]), and finally one property ([[Property]]). The property level never becomes its own table; it goes into the model as the property baseline.
 
-## The insight
-> Before any statistics, decide what a row is. Most analysis errors start there.
-
-## Connections
-- **Leads to:** [[Unit of Analysis]], [[Data Pipeline]], [[group_by() and summarize()]]
+## Related
+- **Read next:** [[Unit of Analysis]], [[Data Pipeline]], [[group_by() and summarize()]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

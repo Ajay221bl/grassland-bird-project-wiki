@@ -8,19 +8,23 @@ aliases:
   - "Inference"
   - "Exploration"
   - "Prediction"
-description: "Three goals of modeling, each with its own best practice (Tredennick et al. 2021)."
+description: "Three reasons to build a model, each with its own best methods (Tredennick et al. 2021)."
 ---
 
-**In one line:** Know why you model: to explore, to explain, or to forecast.
+**In plain words:** You model data for one of three reasons: to explore, to explain (inference), or to predict. Each needs a different approach.
 
-## From first principles
-Exploration looks for patterns to study later. Inference asks which explanation the data support. Prediction forecasts new data. Mixing goals leads to mixed-up methods.
+## What it means
+- **Exploration** looks for interesting patterns to study later.
+- **Inference** asks which explanation the data support.
+- **Prediction** forecasts new data.
+
+Mixing up the goals leads to mixed-up methods.
 
 ## In this project
-Inference: which explanation of richness is supported. The recommended approach is a small [[Candidate Model Set]] written in advance.
+Your goal is inference: which explanation of species numbers is supported. The recommended approach is a small set of models written down in advance ([[Candidate Model Set]]).
 
-## Connections
-- **Leads to:** [[Candidate Model Set]], [[Hypothesis]], [[Information-Theoretic Approach]]
+## Related
+- **Read next:** [[Candidate Model Set]], [[Hypothesis]], [[Information-Theoretic Approach]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

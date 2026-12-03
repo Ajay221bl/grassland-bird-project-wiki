@@ -7,19 +7,19 @@ tags:
 aliases:
   - "Group"
   - "Groups"
-description: "The variable that defines groups for a random effect."
+description: "The variable that says which observations belong together, for a random effect."
 ---
 
-**In one line:** The grouping variable says who belongs together.
+**In plain words:** The grouping variable says which rows belong together.
+
+## What it means
+Group by whatever makes observations alike: a shared place, time or observer.
 
 ## In this project
-`Site` (property), five levels. In the Project Report it was `PtNum` (point).
+`Site` (property), with five groups. In the Project Report it was `PtNum` (point).
 
-## From first principles
-Group by whatever makes observations alike: shared place, time or observer.
-
-## Connections
-- **Leads to:** [[Random Intercept]], [[Property]], [[Categorical Variable (Factor)]]
+## Related
+- **Read next:** [[Random Intercept]], [[Property]], [[Categorical Variable (Factor)]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

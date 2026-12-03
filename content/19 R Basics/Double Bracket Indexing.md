@@ -6,17 +6,17 @@ tags:
   - r-basics
 aliases:
   - "Double brackets"
-description: "Takes one element by name, including a name stored in another object."
+description: "Picks one item by name, even when the name is stored in another object."
 ---
 
-**In one line:** `fitsRich[["M0_Null"]]` pulls one model from a list.
+**In plain words:** `[[ ]]` picks one item out of a list by its name. `fitsRich[["M0_Null"]]` takes the M0 model.
 
 ## In this project
-`fitsRich[[rownames(selRich)[1]]]` takes the best model by name. `ptClean[[v]]` takes the column whose name is stored in `v`.
+`fitsRich[[rownames(selRich)[1]]]` means "take the model whose name is first in the ranking", which is the best model.
 
-## Connections
-- **Builds on:** [[Dollar Operator]]
-- **Leads to:** [[lapply() and sapply()]]
+## Related
+- **Read first:** [[Dollar Operator]]
+- **Read next:** [[lapply() and sapply()]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

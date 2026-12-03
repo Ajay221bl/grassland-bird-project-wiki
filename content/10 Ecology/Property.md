@@ -8,22 +8,19 @@ aliases:
   - "Properties"
   - "Site"
   - "Study area"
-description: "One of the five conservation areas where points were surveyed; called Site in the code."
+description: "One of the five wildlife areas where points were surveyed; called Site in the R code."
 ---
 
-**In one line:** A property is one of the five study areas, a bundle of many things at once.
+**In plain words:** A property is one of the five wildlife areas in the study. In the R code it is called `Site`.
 
-## From first principles
-A named place carries everything about that place: its habitat, its management history, the year it was surveyed, the dates, the people who surveyed it. Saying "Camp Robinson has more species" names the bundle without saying which part matters.
+## What it means
+A property name stands for many things at once: its habitat, how it is managed, the year it was surveyed, the survey dates, and who did the counting. Saying "Camp Robinson has more species" does not tell you which of these is the reason.
 
 ## In this project
-Codes BK, CR, DC, HB and HO, in the `Site` column. Property enters every model as a [[Random Intercept]], `(1|Site)`. The project asks how much of the property bundle can be replaced by measured [[Habitat]]. See [[The Five Properties]].
+The codes are BK, CR, DC, HB and HO, in the `Site` column. Every model gives each property its own baseline, a [[Random Intercept]], written `(1|Site)`. Your project asks how much of the "property" difference is really measured habitat. See [[The Five Properties]].
 
-## The insight
-> A name is a bundle. Science is the work of unbundling it.
-
-## Connections
-- **Leads to:** [[The Five Properties]], [[Random Intercept]], [[Confounding]], [[H1 Property Identity]]
+## Related
+- **Read next:** [[The Five Properties]], [[Random Intercept]], [[Confounding]], [[H1 Property Identity]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

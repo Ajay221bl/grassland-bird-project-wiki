@@ -9,16 +9,16 @@ aliases:
 description: "Checks of whether the best model's assumptions hold."
 ---
 
-**In one line:** Winning the contest doesn't mean you're good. Diagnostics check.
+**In plain words:** Model diagnostics are checks that the winning model is actually a reasonable fit, not just better than the others.
 
-## From first principles
-AICc ranks models relative to each other. A poor model can still win a weak field. Diagnostics test the winner against its own assumptions.
+## What it means
+AICc only ranks models against each other. A poor model can still win if all the others are worse. Diagnostics test the winner against its own assumptions.
 
 ## In this project
-For each best model: convergence, dispersion, DHARMa residuals, spatial autocorrelation, and a generalized Poisson refit. Summary in [[Figure - DHARMa Residuals]] and [[Results Tables]].
+For each best model you checked: did it fit cleanly (convergence), is the spread right (dispersion), do the leftovers look random (DHARMa), are nearby points too similar (spatial autocorrelation), and does a different count model give the same answer (generalized Poisson). See [[Figure - DHARMa Residuals]] and [[Results Tables]].
 
-## Connections
-- **Leads to:** [[Model Assumptions]], [[Dispersion Ratio]], [[DHARMa]], [[Moran's I]]
+## Related
+- **Read next:** [[Model Assumptions]], [[Dispersion Ratio]], [[DHARMa]], [[Moran's I]]
 
 ---
 *Map:* [[MOC - Model Checking]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

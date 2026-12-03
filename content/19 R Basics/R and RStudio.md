@@ -7,16 +7,16 @@ tags:
 aliases:
   - "R"
   - "RStudio"
-description: "R is a programming language for statistics; RStudio is the program you write and run it in."
+description: "R is a programming language for statistics; RStudio is the program you write and run R code in."
 ---
 
-**In one line:** R does the math; RStudio is the workbench.
+**In plain words:** R is the language that does the statistics. RStudio is the app where you write and run R code.
 
-## From first principles
-Clicking through menus can't be repeated exactly. Code can. R turns every step of an analysis into text that anyone can rerun. RStudio adds an editor, a console, a plot pane and a file pane.
+## What it means
+Clicking through menus can't be repeated exactly. Written code can: anyone can run the same script and get the same result. RStudio gives you a place to write code, a console that shows results, a pane for plots and a pane for files.
 
-## Connections
-- **Leads to:** [[Object]], [[Function]], [[RProject]], [[Reproducibility]]
+## Related
+- **Read next:** [[Object]], [[Function]], [[RProject]], [[Reproducibility]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

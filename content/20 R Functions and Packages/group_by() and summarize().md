@@ -8,22 +8,23 @@ aliases:
   - "group_by"
   - "summarize"
   - "summarise"
-description: "Collapse each group of rows into one summary row."
+description: "Split rows into groups and make one summary row per group."
 ---
 
-**In one line:** Split by group, summarize each, stack the results.
+**In plain words:** `group_by()` sorts rows into groups; `summarize()` then makes one summary row for each group.
 
 ```r
 groundDat %>% group_by(PtNum, Date, Survey) %>%
   summarize(Richness = n_distinct(SpeciesCode), .groups = "drop")
 ```
+Read: for each visit (point + date + round), count the different species.
 
 ## In this project
-Visits, richness per visit, richness per point, and one row per point all come from this pattern. Grouping by columns constant within a point keeps them in the output.
+This pattern makes the visit table, species per visit, species per point, and the final one-row-per-point table.
 
-## Connections
-- **Builds on:** [[Pipe Operator]], [[Tidy Data]]
-- **Leads to:** [[n(), n_distinct() and first()]], [[Cumulative Richness]]
+## Related
+- **Read first:** [[Pipe Operator]], [[Tidy Data]]
+- **Read next:** [[n(), n_distinct() and first()]], [[Cumulative Richness]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

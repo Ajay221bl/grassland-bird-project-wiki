@@ -4,27 +4,20 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Underdispersion widens intervals; autocorrelation narrows them."
+description: "One problem makes the error bars too wide, the other makes them slightly too narrow."
 ---
 
-## The question
-Are the intervals right, given two known problems?
+**Short answer:** Two small problems push the error bars in opposite directions, so they partly cancel. The main conclusions hold either way.
 
-## Built from
-- [[Underdispersion]], [[Conservative Inference]], [[Spatial Autocorrelation]], [[Moran's I]], [[Generalized Poisson Distribution]].
+## Step by step
+1. [[Underdispersion]]: the counts vary less than Poisson expects, so the error bars are too **wide** (cautious). See [[Conservative Inference]].
+2. [[Spatial Autocorrelation]]: nearby points are slightly alike, so there's a bit less independent evidence than the model assumes, and the error bars are slightly too **narrow**. Measured with [[Moran's I]].
+3. The two effects push in opposite directions, so they partly cancel.
+4. A [[Generalized Poisson Distribution|generalized Poisson]] model, which fixes the first problem, gave the same rankings.
+5. The main effects are well away from 1 (no effect): 0.91 to 0.97 for spatial covariance (all species) and 0.56 to 0.75 for tree cover (focal).
 
-## The reasoning
-1. Underdispersion: Poisson SEs too large → intervals too wide.
-2. Spatial autocorrelation: points less independent than assumed → intervals too narrow.
-3. They push in opposite directions, so they partly offset.
-4. The generalized Poisson, which fixes the first, gives the same rankings.
-5. The main effects sit well away from 1 (0.91 to 0.97; 0.56 to 0.75).
-
-## Say it in two sentences
-"The counts are underdispersed, which makes our intervals conservative, and the residuals are weakly autocorrelated, which makes them slightly narrow, so the two partly cancel. A generalized Poisson refit gave the same rankings and the main effects are well away from 1, so the conclusions hold, though a spatial model is the next improvement."
-
-> [!tip] The insight
-> Know which way each error pushes. Then you can say how wrong you might be, and in which direction.
+## If someone asks
+"The counts are underdispersed, which makes my intervals cautious, and nearby points are weakly alike, which makes them slightly narrow, so the two partly cancel. A generalized Poisson refit gave the same rankings, so the conclusions hold, though a spatial model would be the next step."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

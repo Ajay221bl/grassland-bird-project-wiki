@@ -9,11 +9,11 @@ aliases:
 description: "Make a new table."
 ---
 
-**In one line:** Build a table from columns.
+**In plain words:** `tibble()` builds a new table from columns you give it.
 
-## Connections
-- **Builds on:** [[Data Frame and Tibble]]
-- **Leads to:** [[bind_rows()]], [[Writing Functions]]
+## Related
+- **Read first:** [[Data Frame and Tibble]]
+- **Read next:** [[bind_rows()]], [[Writing Functions]]
 
 ---
 *Map:* [[MOC - R Functions and Packages]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,17 +7,17 @@ tags:
 aliases:
   - "function()"
   - "Custom function"
-description: "Packaging steps into your own function so they can be reused."
+description: "Making your own function so a set of steps can be reused."
 ---
 
-**In one line:** Write it once, use it many times.
+**In plain words:** You can write your own functions to package steps you use more than once.
 
 ## In this project
-`fitCandidates()`, `convCheck()`, `coefTable()`, `siteVar()`, `propEffects()`, `getNum()`, `closeModels()`. One function fits all eight models for each response, so every model is built the same way.
+Your analysis script defines `fitCandidates()` (fits all eight models), `convCheck()` (checks fitting), `coefTable()` (makes the effects table), `siteVar()` (gets the property variance), `propEffects()`, `getNum()` and `closeModels()`. One function fits all eight models for each response, so every model is built exactly the same way.
 
-## Connections
-- **Builds on:** [[Function]]
-- **Leads to:** [[lapply() and sapply()]], [[paste() and as.formula()]]
+## Related
+- **Read first:** [[Function]]
+- **Read next:** [[lapply() and sapply()]], [[paste() and as.formula()]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

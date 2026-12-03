@@ -10,17 +10,17 @@ aliases:
 description: "A bird seen only flying over the point, not using the habitat there."
 ---
 
-**In one line:** A fly-over is a bird passing through, not living here.
+**In plain words:** A fly-over is a bird just passing overhead, not living at the spot.
 
-## From first principles
-A swift high overhead tells you about the sky, not the grass under you. Counting it would add species unrelated to the habitat you are measuring.
+## What it means
+A swift flying high overhead tells you nothing about the grass under your feet. Counting it would add species that have nothing to do with the habitat you measured.
 
 ## In this project
-119 fly-over-only records were excluded, mostly Chimney Swift (51), Turkey Vulture (19), American Crow (12), Barn Swallow (12) and Mississippi Kite (5). Records with birds both on the ground and overhead were kept (90 of them). `FlyOver` was missing 5 times.
+119 fly-over-only records were removed: mostly Chimney Swift (51), Turkey Vulture (19), American Crow (12), Barn Swallow (12) and Mississippi Kite (5). Records with the species both on the ground and overhead (90 of them) were kept. `FlyOver` was missing 5 times.
 
-## Connections
-- **Builds on:** [[Distance Band]]
-- **Leads to:** [[Ground Count]], [[Q07 Why exclude fly-overs]]
+## Related
+- **Read first:** [[Distance Band]]
+- **Read next:** [[Ground Count]], [[Q07 Why exclude fly-overs]]
 
 ---
 *Map:* [[MOC - Field Data and Survey Design]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

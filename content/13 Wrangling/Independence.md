@@ -10,16 +10,19 @@ aliases:
 description: "Two observations are independent if knowing one tells you nothing extra about the other."
 ---
 
-**In one line:** Independent data points each bring new information.
+**In plain words:** Independent data points each bring brand-new information.
 
-## From first principles
-Standard errors assume each observation is fresh evidence. If two observations share a cause, the second one partly repeats the first. Treating them as independent overstates how much you know, and intervals come out too narrow.
+## What it means
+Statistics assumes each data point is fresh evidence. If two data points share a cause, the second one partly repeats the first. Treating them as independent makes you think you know more than you do, and your uncertainty ranges come out too narrow.
 
 ## In this project
-Visits to a point share habitat and territorial birds. Points on a property share management, year, dates and observers. Nearby points share landscape. Three sources of dependence; three responses: combine visits, [[Random Intercept]] for property, check [[Spatial Autocorrelation]].
+Three sources of non-independence, and three responses:
+- Visits to a point share habitat and birds → combine the visits into one row.
+- Points on a property share management, year, dates and observers → give each property its own baseline ([[Random Intercept]]).
+- Nearby points share landscape → check with [[Spatial Autocorrelation]].
 
-## Connections
-- **Leads to:** [[Pseudoreplication]], [[Sampling Unit]], [[Spatial Autocorrelation]]
+## Related
+- **Read next:** [[Pseudoreplication]], [[Sampling Unit]], [[Spatial Autocorrelation]]
 
 ---
 *Map:* [[MOC - Data Wrangling]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

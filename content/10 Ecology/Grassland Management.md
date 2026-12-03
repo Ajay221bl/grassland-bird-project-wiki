@@ -7,23 +7,20 @@ tags:
 aliases:
   - "Management"
   - "Prescribed fire"
-description: "The actions managers take to keep grassland open and suitable for grassland birds."
+description: "What land managers do to keep grassland open and good for grassland birds."
 ---
 
-**In one line:** Management is applied disturbance with a goal.
+**In plain words:** Grassland management means people doing the job that fire and grazing used to do: keeping trees out.
 
-## From first principles
-If grasslands need [[Disturbance]], and natural disturbance is gone, people must supply it: prescribed fire, grazing, mowing, cutting trees. The question is where to spend limited effort and what to measure success by.
+## What it means
+Grasslands need [[Disturbance]]. Where natural fires and grazing herds are gone, managers supply it with planned burns, grazing, mowing and cutting trees. The big questions are where to spend limited effort and how to judge success.
 
 ## In this project
-The management message: don't target total richness. Removing trees can lower total richness while helping the focal species. Protect the open cores that remain. Management history is also one of the unmeasured things inside "property".
+Your management message: don't aim for the highest total number of species. Removing trees can lower the total while helping the focal species. Protect the open grassland cores that remain. Each property's management history was not measured, so it is hidden inside "property" in your models.
 
-## The insight
-> Measure success by the species that need you, not by the species that are fine anyway.
-
-## Connections
-- **Builds on:** [[Disturbance]], [[Woody Encroachment]]
-- **Leads to:** [[Grassland Core]], [[Q41 What should managers do]]
+## Related
+- **Read first:** [[Disturbance]], [[Woody Encroachment]]
+- **Read next:** [[Grassland Core]], [[Q41 What should managers do]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

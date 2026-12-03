@@ -4,22 +4,19 @@ type: atomic
 tags:
   - atomic
   - ecology
-description: "A community of living things plus the physical place they live in, working as one system."
+description: "A community of living things plus the place they live in, working together as one system."
 ---
 
-**In one line:** An ecosystem is life plus place, interacting.
+**In plain words:** An ecosystem is all the living things in a place plus the place itself (soil, water, weather), and how they affect each other.
 
-## From first principles
-Nothing lives alone. Plants need soil, light and water. Insects eat plants. Birds eat insects. Fire, rain and grazing reset the board. Draw a boundary around all of that and you have an ecosystem. The boundary is a choice. The interactions are real.
+## What it means
+Nothing lives on its own. Plants need soil, light and water. Insects eat plants. Birds eat insects. Fire, rain and grazing animals change the plants. When you draw a line around all of that and study it together, you are studying an ecosystem.
 
 ## In this project
-Each of the five properties is a patch of grassland ecosystem surrounded by woodland, farmland and water. The birds are the part we count. The trees and grass are the part we measure from space.
+Each of the five properties holds patches of grassland ecosystem, surrounded by woodland, farmland and water. You counted the birds and measured the trees and grass.
 
-## The insight
-> You can't understand a bird by studying only the bird. Study the place, and the bird starts to make sense.
-
-## Connections
-- **Leads to:** [[Grassland]], [[Habitat]], [[Disturbance]]
+## Related
+- **Read next:** [[Grassland]], [[Habitat]], [[Disturbance]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

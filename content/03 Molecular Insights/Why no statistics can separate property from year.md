@@ -4,27 +4,23 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "Confounding is a design problem."
+description: "Each property was surveyed in only one year and one date window, so their effects are tangled together."
 ---
 
-## The question
-Why can't the model tell whether a property is different or its survey year was?
+**Short answer:** Each property was surveyed in only one year, during one stretch of dates. So any difference between properties could be the property, the year or the dates. No statistical method can untangle that.
 
-## Built from
-- [[Confounding]], [[Breeding Season]], [[Observer]], [[Random Intercept]].
+## Step by step
+1. To tell two causes apart, you need cases where they differ: the same property in two years, for example.
+2. Here, BK, DC and HO were surveyed only in 2022 (June 6 to July 12). CR and HB were surveyed only in 2023 (CR May 16 to 22, HB June 1 to 9).
+3. So "this property is different" and "this year or these dates were different" are the same thing in the data. This is [[Confounding]].
+4. The property baseline ([[Random Intercept]]) absorbs this whole bundle without saying which part is which.
+5. Habitat is safer: it varies **within** each property, so much of the habitat evidence compares points surveyed in the same year and the same weeks.
 
-## The reasoning
-1. To separate two causes, you need cases where they differ.
-2. Every property appears in one year and one date window. No property is seen in two years.
-3. So "property effect" and "year effect" are the same column of numbers. No model can split one column into two.
-4. The random intercept absorbs the bundle without naming its parts.
-5. Habitat is safer: it varies *within* properties, so most habitat evidence compares points surveyed the same year.
+## In this project
+The leftover property differences are reported but not interpreted. Survey dates also matter because the [[Breeding Season]] changes over the summer, and [[Observer|observers]] may differ. The fix would be in the study design: survey each property in more than one year, in the same date window, with observers rotating.
 
-## So in this project
-Leftover property differences are reported but not interpreted. The fix is design: survey each property in several years, same date window, rotating observers.
-
-> [!tip] The insight
-> You can't analyze your way out of a design. You can only design your way out.
+## If someone asks
+"Property, year and survey dates are completely tangled, so I don't interpret the property differences themselves. The habitat result is safer because habitat varies within each property."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

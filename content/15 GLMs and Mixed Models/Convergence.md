@@ -7,17 +7,17 @@ tags:
 aliases:
   - "Converged"
   - "Convergence warning"
-description: "The optimizer reaching a stable best set of parameter values."
+description: "The search finished properly and found a stable best answer."
 ---
 
-**In one line:** Converged means the optimizer is confident it reached the top.
+**In plain words:** A model "converged" when the computer's search finished cleanly and found a stable best fit.
 
 ## In this project
-All 16 Poisson models converged with empty messages (ModelConvergence.csv).
+All 16 Poisson models converged with no warnings (recorded in ModelConvergence.csv).
 
-## Connections
-- **Builds on:** [[Optimizer]]
-- **Leads to:** [[Singular Fit]], [[Hessian]], [[Q38 Did all models converge]]
+## Related
+- **Read first:** [[Optimizer]]
+- **Read next:** [[Singular Fit]], [[Hessian]], [[Q38 Did all models converge]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

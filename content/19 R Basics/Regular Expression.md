@@ -6,16 +6,16 @@ tags:
   - r-basics
 aliases:
   - "Regex"
-description: "A pattern language for matching text."
+description: "A pattern language for finding text."
 ---
 
-**In one line:** Describe the shape of text, then find it.
+**In plain words:** A regular expression is a pattern that describes text you want to find.
 
 ## In this project
-`^[A-Za-z]+`: `^` start of text, `[A-Za-z]` any letter, `+` one or more. "BK1001" → "BK".
+`^[A-Za-z]+` means "the letters at the start". `^` = start of the text, `[A-Za-z]` = any letter, `+` = one or more. So from "BK1001" it pulls out "BK", the property code.
 
-## Connections
-- **Leads to:** [[str_trim() and str_extract()]], [[Property]], [[Survey Point]]
+## Related
+- **Read next:** [[str_trim() and str_extract()]], [[Property]], [[Survey Point]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -6,20 +6,20 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Random effects"
-description: "Group-level deviations treated as draws from a distribution with an estimated variance."
+description: "Group differences treated as a sample from a bell curve, with one number for how much groups differ."
 ---
 
-**In one line:** A random effect says groups differ, and estimates how much.
+**In plain words:** A random effect says "the groups differ" and estimates **how much** they differ, with one number.
 
-## From first principles
-Instead of five free numbers, assume the property deviations come from Normal(0, σ²) and estimate σ². You learn about properties in general, and each property's estimate borrows strength from the others.
+## What it means
+Instead of five separate property numbers, the model assumes the property differences come from a bell curve centered on zero and estimates how wide that bell curve is (the variance). You learn about properties in general, and each property's estimate borrows strength from the others.
 
 ## In this project
-Property: `(1|Site)`. σ² = 0.0169 in M0 (all species).
+Property, written `(1|Site)`. In the property-only model for all species, the variance is 0.0169.
 
-## Connections
-- **Builds on:** [[Fixed Effect]], [[Normal Distribution]]
-- **Leads to:** [[Random Intercept]], [[Partial Pooling]], [[Property Variance]]
+## Related
+- **Read first:** [[Fixed Effect]], [[Normal Distribution]]
+- **Read next:** [[Random Intercept]], [[Partial Pooling]], [[Property Variance]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

@@ -7,16 +7,16 @@ tags:
 aliases:
   - "Factor"
   - "Categorical"
-description: "A variable with a fixed set of categories rather than amounts."
+description: "A variable whose values are categories (labels), not amounts."
 ---
 
-**In one line:** A factor is a label, not a number.
+**In plain words:** A categorical variable (in R, a "factor") is a label, like a property name, not a number you can do math with.
 
 ## In this project
-`Site` and `Survey` are made factors with `factor()`. Sky codes are categories too, though averaged as an index.
+`Site` and `Survey` are turned into factors with `factor()`. Sky codes are also categories, though you averaged them as a rough index.
 
-## Connections
-- **Leads to:** [[Grouping Variable]], [[Sky Code]], [[mutate()]]
+## Related
+- **Read next:** [[Grouping Variable]], [[Sky Code]], [[mutate()]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

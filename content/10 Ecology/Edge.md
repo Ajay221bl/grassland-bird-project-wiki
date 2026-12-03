@@ -8,23 +8,23 @@ aliases:
   - "Edges"
   - "Edge effect"
   - "Habitat edge"
-description: "A boundary between two habitat types, such as woodland meeting grassland."
+description: "The boundary where two habitats meet, such as woodland meeting grassland."
 ---
 
-**In one line:** An edge is where one habitat meets another.
+**In plain words:** An edge is where one habitat meets another, like where a woods meets a field.
 
-## From first principles
-Where woods meet grass, you get species from both sides plus a few that love the boundary itself. So edges often hold more species. But edges also bring predators and nest parasites into the grass, and grassland specialists avoid them. Edges are rich in species and poor for specialists at the same time.
+## What it means
+At an edge you find birds from both sides, plus some that like edges themselves. So edges often have **more species in total**. But edges also bring predators (hawks, crows) and nest parasites (cowbirds) close to the grass, so grassland specialists avoid them. An edge can be good for the total count and bad for the specialists at the same time.
 
 ## In this project
-The all-species result: richness was highest where [[Spatial Covariance]] was most negative, a strong [[Tree-Grass Boundary]]. The focal result: grassland species declined with trees. Same edge, two stories.
+- All species: more species where [[Spatial Covariance]] was most negative, which means a strong [[Tree-Grass Boundary]] (a clear edge).
+- Focal species: fewer with more trees nearby.
 
-## The insight
-> Edges add species and subtract specialists. Count only species and you will love the edge for the wrong reason.
+Same edges, two opposite results. See [[Why total richness misleads conservation]].
 
-## Connections
-- **Builds on:** [[Habitat Fragmentation]]
-- **Leads to:** [[Tree-Grass Boundary]], [[Generalist Species]], [[Why total richness misleads conservation]]
+## Related
+- **Read first:** [[Habitat Fragmentation]]
+- **Read next:** [[Tree-Grass Boundary]], [[Generalist Species]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

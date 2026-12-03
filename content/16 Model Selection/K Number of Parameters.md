@@ -7,17 +7,17 @@ tags:
 aliases:
   - "K"
   - "df"
-description: "The count of estimated parameters, including the intercept and the random-effect variance."
+description: "The number of numbers a model estimates, including the starting value and the property variance."
 ---
 
-**In one line:** K counts everything the model estimates.
+**In plain words:** K is the number of ingredients (parameters) a model estimates.
 
 ## In this project
-M0 4, M1 6, M2 5, M3 7. Generalized Poisson versions each have one more (a dispersion parameter). `df` in the MuMIn table.
+M0 has 4, M1 has 6, the M2 models 5, the M3 models 7. The generalized Poisson versions each have one more (a spread parameter). In the R output it appears as `df`.
 
-## Connections
-- **Builds on:** [[Parameter]]
-- **Leads to:** [[AIC]], [[AICc]]
+## Related
+- **Read first:** [[Parameter]]
+- **Read next:** [[AIC]], [[AICc]]
 
 ---
 *Map:* [[MOC - Model Selection]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

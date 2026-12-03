@@ -10,31 +10,35 @@ aliases:
   - "SpCov9"
   - "SpCov27"
   - "Tree-grass covariance"
-description: "Covariance between tree cover and grass cover among the pixels in a window around a point."
+description: "Covariance between tree cover and grass cover across the pixels in a window around a point."
 ---
 
-**In one line:** Spatial covariance says whether trees and grass are separated, unrelated, or mixed in the window.
+**In plain words:** Spatial covariance tells you whether trees and grass around a point are **separated** (an edge), **unrelated** (often an open grassland), or **mixed together**.
 
-## From first principles
-Build it in three steps. Cover maps give tree and grass cover per 30 m [[Pixel]]. A [[Window Size|window]] gathers the pixels around a point. [[Covariance]] across those pixels tells you how the two are arranged.
+## What it means
+Three steps:
+1. Satellite maps give tree cover and grass cover for every 30 m [[Pixel]].
+2. A square [[Window Size|window]] collects the pixels around a point.
+3. [[Covariance]] across those pixels shows how trees and grass are arranged.
 
-| Value | Meaning (data release) |
+| Value | Meaning |
 |:--|:--|
-| Negative | Trees and grass spatially separated: a [[Tree-Grass Boundary]] |
-| Near zero | No relationship; can indicate a [[Grassland Core]] |
-| Positive | Trees and grass co-occur |
+| Strongly negative | Trees and grass separated, like woods next to a field: a [[Tree-Grass Boundary]] (edge) |
+| Near zero | No pattern; can mean an open [[Grassland Core]] with almost no trees |
+| Positive | Trees and grass mixed together, like a savanna |
 
 ![[fig_spcov_toy.png]]
 
+**Rule to remember:** more negative = sharper woods-grass edge.
+
 ## In this project
-Across 376 points: SpCov3 mean −56 (SD 132), SpCov9 −149 (218), SpCov27 −220 (243). Most points are negative, more so in larger windows. SpCov3 is strongly [[Skewness|skewed]], down to −934. All-species richness fell 6% per SD of SpCov27 (rate ratio 0.94): more species where boundaries were stronger.
+Across your 376 points, the averages were −56 (small window), −149 (medium) and −220 (large). Most points are negative, especially in the larger windows. The small-window values are lopsided, with a few very negative points (down to −934).
 
-## The insight
-> Amount tells you how many trees. Arrangement tells you where the edge is. Birds care about both.
+Result: all-species richness was 6% lower for each step (243 units) toward zero at the large window (rate ratio 0.94). In other words, **more species where edges were sharper**.
 
-## Connections
-- **Builds on:** [[Covariance]], [[Pixel]], [[Window Size]], [[Perennial Forb and Grass Cover]]
-- **Leads to:** [[How spatial covariance reads a landscape]], [[Amount versus arrangement of trees]]
+## Related
+- **Read first:** [[Covariance]], [[Pixel]], [[Window Size]], [[Perennial Forb and Grass Cover]]
+- **Read next:** [[How spatial covariance reads a landscape]], [[Amount versus arrangement of trees]]
 
 ---
 *Map:* [[MOC - Measuring Habitat]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

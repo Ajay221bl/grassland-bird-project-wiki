@@ -7,17 +7,17 @@ tags:
 aliases:
   - "MLE"
   - "Maximum likelihood estimate"
-description: "Choosing parameter values that make the observed data most probable."
+description: "Choosing the parameter values that make the observed data most likely."
 ---
 
-**In one line:** Pick the values under which your data were least surprising.
+**In plain words:** Maximum likelihood means picking the model numbers under which your data are most likely.
 
-## From first principles
-For one Poisson mean, the maximum likelihood estimate is the sample mean: 11.33 for 9, 12, 13. With many parameters, a computer searches with an [[Optimizer]].
+## What it means
+For one Poisson average, the answer is simply the sample average: 11.33 for counts 9, 12 and 13. With many parameters, the computer searches for the best values using an [[Optimizer]].
 
-## Connections
-- **Builds on:** [[Likelihood]], [[Log-Likelihood]]
-- **Leads to:** [[Optimizer]], [[Laplace Approximation]], [[Standard Error]]
+## Related
+- **Read first:** [[Likelihood]], [[Log-Likelihood]]
+- **Read next:** [[Optimizer]], [[Laplace Approximation]], [[Standard Error]]
 
 ---
 *Map:* [[MOC - Statistics Foundations]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

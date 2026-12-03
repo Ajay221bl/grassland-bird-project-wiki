@@ -7,19 +7,19 @@ tags:
 aliases:
   - "NOT"
   - "AND"
-description: "`!` means NOT, `&` means AND."
+description: "! means NOT and & means AND."
 ---
 
-**In one line:** Combine TRUE/FALSE conditions.
+**In plain words:** `!` means "not" and `&` means "and". They combine TRUE/FALSE conditions.
 
 ```r
 filter(!(PtNum == "HO55" & Survey == "3" & Date == "6/20/2022"))
 ```
-removes exactly the one row matching all three.
+This keeps every row **except** the one that is HO55 **and** round 3 **and** June 20, 2022: the bad record.
 
-## Connections
-- **Builds on:** [[Comparison Operators]]
-- **Leads to:** [[filter()]], [[HO55 Data-Entry Fix]]
+## Related
+- **Read first:** [[Comparison Operators]]
+- **Read next:** [[filter()]], [[HO55 Data-Entry Fix]]
 
 ---
 *Map:* [[MOC - R Language Basics]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

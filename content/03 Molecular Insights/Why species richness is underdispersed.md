@@ -4,31 +4,27 @@ type: molecular
 tags:
   - molecular
   - molecular-insights
-description: "A sum of yes/no outcomes has a ceiling."
+description: "A species can only be counted once, so the count can't spread out as much as Poisson expects."
 ---
 
-## The question
-Why is richness less variable than a Poisson count?
+**Short answer:** Each species is counted at most once, and there is a limited list of species that could show up. That caps how much the count can vary, so it varies less than a Poisson model expects. This is called [[Underdispersion]].
 
-## Built from
-- [[Species Richness]], [[Probability]], [[Variance]], [[Underdispersion]], [[Poisson Distribution]].
-
-## The reasoning
-1. Each species at a point is found (1) or not (0). Each counts at most once.
-2. If species i is found with probability pᵢ, mean = Σpᵢ and variance = Σpᵢ(1 − pᵢ).
-3. Since (1 − pᵢ) < 1, variance < mean, always.
-4. Example: 20 species at p = 0.5: mean 10, variance 5, ratio 0.5.
-5. A Poisson assumes ratio 1, so it overstates spread: intervals too wide, results conservative.
+## Step by step
+1. At a point, each species is either found (counted as 1) or not (0). See [[Species Richness]].
+2. Poisson expects the spread ([[Variance]]) to equal the average. See [[Poisson Distribution]].
+3. With yes/no outcomes, the spread is always smaller than the average.
+4. Example: 20 possible species, each found half the time ([[Probability]] 0.5). Average 10 species, spread 5. Ratio 0.5, well below Poisson's 1.
+5. So Poisson overstates the spread. The error bars come out wider than they need to be, which makes the results **cautious**, not overconfident.
 
 ```r
-p <- rep(0.5, 20); c(mean = sum(p), var = sum(p * (1 - p)))
+p <- rep(0.5, 20); c(mean = sum(p), var = sum(p * (1 - p)))   # mean 10, variance 5
 ```
 
-## So in this project
-Dispersion 0.73 and 0.61; generalized Poisson confirms about 0.75.
+## In this project
+Dispersion ratios were 0.73 (all species) and 0.61 (focal species). A generalized Poisson model, which allows less spread, gave about 0.75 and the same rankings.
 
-> [!tip] The insight
-> When the pool is finite, the count can't run wild. Ceilings squeeze variance.
+## If someone asks
+"The counts vary less than Poisson expects, because each species can only count once. That makes my error bars a bit too wide, so the results are on the cautious side."
 
 ---
 *Map:* [[MOC - Molecular Insights]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

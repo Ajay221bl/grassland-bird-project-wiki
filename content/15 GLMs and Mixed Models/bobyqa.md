@@ -6,17 +6,17 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "BOBYQA"
-description: "A derivative-free optimizer used by the project's glmer fits."
+description: "A reliable search method (optimizer) used for the project's models."
 ---
 
-**In one line:** A robust hill-climber that doesn't need slopes.
+**In plain words:** bobyqa is the name of the search method your models use. It tends to be more reliable for these models than the default.
 
 ## In this project
-`control = glmerControl(optimizer = "bobyqa")`. Tends to be more reliable for these models than the default.
+Set with `control = glmerControl(optimizer = "bobyqa")`.
 
-## Connections
-- **Builds on:** [[Optimizer]]
-- **Leads to:** [[glmerControl()]], [[Convergence]]
+## Related
+- **Read first:** [[Optimizer]]
+- **Read next:** [[glmerControl()]], [[Convergence]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

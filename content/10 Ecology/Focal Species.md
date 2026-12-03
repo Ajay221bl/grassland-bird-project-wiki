@@ -7,16 +7,16 @@ tags:
 aliases:
   - "Focal richness"
   - "The six focal species"
-description: "The six declining grassland species studied by Berry et al. (2026)."
+description: "The six declining grassland bird species studied by Berry et al. (2026)."
 ---
 
-**In one line:** The focal species are the six grassland birds the project cares most about.
+**In plain words:** The focal species are the six declining grassland birds this project cares most about.
 
-## From first principles
-If total richness mixes winners and losers, separate the losers. Berry et al. (2026) chose six declining grassland species. Counting only them gives a response that tracks grassland quality instead of edge richness.
+## What it means
+The total species count mixes birds that like trees with birds that hate them. To see what happens to the birds in trouble, you count them separately. Berry et al. (2026) chose six declining grassland species, and you used the same six.
 
 ## The six
-| Code | Species | Points detected (of 376) |
+| Code | Species | Points where found (of 376) |
 |:--:|:--|:--:|
 | DICK | [[Dickcissel]] | 149 |
 | NOBO | [[Northern Bobwhite]] | 130 |
@@ -25,11 +25,11 @@ If total richness mixes winners and losers, separate the losers. Berry et al. (2
 | LOSH | [[Loggerhead Shrike]] | 8 |
 | EAKI | [[Eastern Kingbird]] | 7 |
 
-Dickcissel and Bobwhite make up 76% of focal detections; with Meadowlark, 92%. At 147 points none was found.
+Dickcissel and Bobwhite make up 76% of all focal detections; add the Meadowlark and it is 92%. At 147 points, none of the six was found.
 
-## Connections
-- **Builds on:** [[Specialist Species]], [[Grassland Bird Decline]]
-- **Leads to:** [[Cumulative Richness]], [[Why total richness misleads conservation]]
+## Related
+- **Read first:** [[Specialist Species]], [[Grassland Bird Decline]]
+- **Read next:** [[Cumulative Richness]], [[Why total richness misleads conservation]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

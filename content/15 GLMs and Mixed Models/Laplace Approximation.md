@@ -6,17 +6,17 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "Laplace"
-description: "The method glmer() uses to approximate the likelihood of a GLMM."
+description: "The shortcut glmer() uses to calculate the fit of a GLMM."
 ---
 
-**In one line:** A shortcut for an integral with no exact answer.
+**In plain words:** The Laplace approximation is a math shortcut that `glmer()` uses because the exact calculation is impossible.
 
-## From first principles
-The likelihood of a GLMM must average over every value each property effect could take: an integral with no closed form. Laplace approximates it with a bell shape at its peak. It is glmer's default.
+## What it means
+To score a GLMM, the computer would have to average over every possible value of each property's baseline, which has no exact formula. The Laplace method approximates it well. It is the default in `glmer()`, and you do not need to explain it in your talk.
 
-## Connections
-- **Builds on:** [[GLMM]], [[Likelihood]]
-- **Leads to:** [[Optimizer]], [[lme4 and glmer()]]
+## Related
+- **Read first:** [[GLMM]], [[Likelihood]]
+- **Read next:** [[Optimizer]], [[lme4 and glmer()]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

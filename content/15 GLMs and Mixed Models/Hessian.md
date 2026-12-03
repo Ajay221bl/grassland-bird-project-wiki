@@ -6,20 +6,20 @@ tags:
   - glms-and-mixed-models
 aliases:
   - "pdHess"
-description: "The curvature of the log-likelihood at its peak."
+description: "A check that the search really ended at a peak."
 ---
 
-**In one line:** A proper peak curves downward in every direction.
+**In plain words:** The Hessian check confirms the model fit ended at a true best point, not a flat spot.
 
-## From first principles
-At a true maximum the surface bends down every way. "Positive definite Hessian" (glmmTMB's `pdHess = TRUE`) confirms that. Its inverse also gives the standard errors.
+## What it means
+At a real peak, the fit gets worse in every direction you move. The check "pdHess = TRUE" confirms that. The same calculation also gives the standard errors.
 
 ## In this project
-Checked for the generalized Poisson fits (printed in the console).
+Checked for the generalized Poisson models (printed in the R console).
 
-## Connections
-- **Builds on:** [[Optimizer]]
-- **Leads to:** [[glmmTMB]], [[Variance-Covariance Matrix]]
+## Related
+- **Read first:** [[Optimizer]]
+- **Read next:** [[glmmTMB]], [[Variance-Covariance Matrix]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

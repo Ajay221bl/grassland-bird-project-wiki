@@ -6,19 +6,19 @@ tags:
   - ecology
 aliases:
   - "Species"
-description: "A species is a group of organisms that can interbreed; each has a two-part scientific name."
+description: "A species is a kind of organism whose members can breed with each other; each has a two-part scientific name."
 ---
 
-**In one line:** A species is a kind of organism that breeds with its own kind.
+**In plain words:** A species is one kind of living thing, like "Dickcissel". Members of a species can breed with each other.
 
-## From first principles
-To count variety you first need units. The species is the basic unit: individuals that can produce fertile offspring together. Common names vary by place; scientific names (genus plus species, like *Spiza americana* for the Dickcissel) are universal. Bird surveys use short codes for speed.
+## What it means
+To count variety you need a unit, and the species is that unit. Common names can change from place to place, so each species also has a two-part scientific name that is the same everywhere (the Dickcissel is *Spiza americana*). Bird surveyors use short codes to write faster.
 
 ## In this project
-The data hold 89 species. Each appears as a [[Four-Letter Alpha Code]]. [[Species Richness]] counts how many different species appear.
+The data hold 89 species. Each is written as a [[Four-Letter Alpha Code]]. [[Species Richness]] counts how many different species were found.
 
-## Connections
-- **Leads to:** [[Four-Letter Alpha Code]], [[Species Richness]], [[Biodiversity]]
+## Related
+- **Read next:** [[Four-Letter Alpha Code]], [[Species Richness]], [[Biodiversity]]
 
 ---
 *Map:* [[MOC - Ecology and Birds]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]

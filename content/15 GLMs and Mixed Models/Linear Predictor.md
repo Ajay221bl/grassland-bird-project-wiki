@@ -7,20 +7,22 @@ tags:
 aliases:
   - "\u03b7"
   - "eta"
-description: "\u03b7 = \u03b20 + \u03b21x1 + \u03b22x2 + ...; the straight-line part of a GLM."
+description: "The sum of the starting value and all the effects, on the log scale."
 ---
 
-**In one line:** The linear predictor is where the predictors add up.
+**In plain words:** The linear predictor is where the model adds up the starting value and all the effects.
 
-## From first principles
-Every effect adds on this scale. Nothing here needs to be a count or positive; the link function handles that.
+## What it means
+On this scale, every effect simply adds. Nothing here needs to be positive or a whole number; the link function takes care of that afterwards.
 
 ## In this project
-η = 2.470 − 0.0611·SpCov27_z + 0.0445·Tree50_z + 0.0520·Scrub50_z − 0.182·WindMean + 0.047·SkyMean + u (M3c). The prediction code computes it as X β.
+For the best all-species model (M3c):
+η = 2.470 − 0.0611 × spatial covariance + 0.0445 × tree cover + 0.0520 × scrub cover − 0.182 × wind + 0.047 × sky + property baseline.
+Then expected species = exp(η).
 
-## Connections
-- **Builds on:** [[Generalized Linear Model]], [[Slope]], [[Intercept]]
-- **Leads to:** [[Link Function]], [[Model Matrix]]
+## Related
+- **Read first:** [[Generalized Linear Model]], [[Slope]], [[Intercept]]
+- **Read next:** [[Link Function]], [[Model Matrix]]
 
 ---
 *Map:* [[MOC - GLMs and Mixed Models]] · [[Start Here]] · [[Presentation Q&A Cheat Sheet]]
