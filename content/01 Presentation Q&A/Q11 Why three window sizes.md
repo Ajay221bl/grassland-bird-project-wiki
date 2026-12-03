@@ -4,18 +4,18 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "The scale question: 0.81, 7.29 and 65.61 ha."
+description: "The distance question: 90 m, 270 m and 810 m squares."
 ---
 
 ## Say this
-> Because birds perceive habitat at different scales, and I did not know which one matters. The windows are 3, 9 and 27 pixels wide: 90, 270 and 810 meters on a side, or 0.81, 7.29 and 65.61 hectares. I gave each scale its own model and let AICc say which fits best, rather than guessing.
+> Because birds may respond to habitat at different distances, and I did not know which distance matters. The squares are 90, 270 and 810 meters on a side, which is 0.81, 7.29 and 65.61 hectares. I gave each size its own model and let AICc say which fits best, instead of guessing.
 
 ## What happened
-- All species: support rose with scale. The largest window won. It reaches about 405 m from the point, roughly the 400 m distance to which birds were counted.
-- Focal species: the order reversed, the smallest window was best, but only weakly. Tree cover was the real story.
+- All species: the bigger the square, the better the fit. The largest square won. It reaches about 400 m from the point, about the same distance to which birds were counted.
+- Focal species: the order flipped and the smallest square was best, but only weakly. Tree cover was the real story.
 
-## The chain underneath
-[[Spatial Scale]] · [[Window Size]] · [[Hectare]] · [[Models M2a to M2c]] · [[Models M3a to M3c]]. See [[Why the best scale differs between the two bird groups]].
+## Words to know
+[[Spatial Scale]] · [[Window Size]] · [[Hectare]] · [[Models M2a to M2c]] · [[Models M3a to M3c]] · [[Why the best scale differs between the two bird groups]]
 
 Related: [[Q28 Why does the best scale differ]]
 

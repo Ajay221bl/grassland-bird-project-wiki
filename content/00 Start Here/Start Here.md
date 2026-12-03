@@ -9,41 +9,40 @@ aliases:
 description: "The front door: what this wiki is and where to go first."
 ---
 
-> Understand the basics so well that the advanced stuff becomes obvious.
+This wiki explains one class project in plain English: **Bird Species Richness in Fragmented Arkansas Grasslands** (BIOL 580V Ecological Modeling, Fall 2026). It assumes you know almost nothing about ecology, statistics or R.
 
-This wiki teaches one project from the ground up: **Bird Species Richness in Fragmented Arkansas Grasslands** (BIOL580V Ecological Modeling, Fall 2026). Every word, phrase and R function used in the project guide has its own short note. Notes link to each other, so you can start anywhere and walk down to first principles or up to the big picture.
+> [!tip] Presenting soon? Do these three things
+> 1. Read the [[Crash Course]]: ten short lessons, about 2 to 3 hours in total.
+> 2. Read the [[Presentation Q&A Cheat Sheet]] out loud once.
+> 3. Skim [[Q48 What would Dr Roberts ask]]: the questions his written feedback points to.
 
-## Presenting tomorrow? Go here
-1. [[Presentation Q&A Cheat Sheet]]: every spoken answer on one page.
-2. [[Q48 What would Dr Roberts ask]]: the questions his feedback points to.
-3. [[Q01 Project in one minute]]: the story in sixty seconds.
-4. [[MOC - Presentation Q&A]]: all 48 questions, grouped.
+## The project in three sentences
+Grassland birds are declining, partly because trees are spreading into grasslands. Using bird counts at 376 points on five Arkansas wildlife areas, I asked whether the number of bird species at a point depends more on the property it is on or on the habitat around it. Habitat won clearly: all species together were slightly higher near trees and edges, but the six declining grassland specialists dropped by about 35% for each step of tree cover.
 
-## The project on one screen
-[[Project Overview]] · [[Results Tables]] · [[Limitations]] · [[Project History]] · [[Dr. Roberts' Feedback]]
-
-## Learn it from scratch
-[[Learning Path]]: eight stages, from "what is a grassland" to "why the residuals have a hump".
-
-## The maps
-| Map | What it covers |
+## Where to go
+| If you want to... | Go to |
 |:--|:--|
-| [[MOC - Ecology and Birds]] | Grasslands, trees, the birds, the properties |
-| [[MOC - Measuring Habitat]] | Satellites, pixels, spatial covariance, tree cover |
-| [[MOC - Field Data and Survey Design]] | Point counts, visits, detection |
-| [[MOC - Data Wrangling]] | 7,742 records to 376 rows |
-| [[MOC - Statistics Foundations]] | Mean, variance, Poisson, likelihood |
-| [[MOC - GLMs and Mixed Models]] | Log link, rate ratios, random intercepts |
-| [[MOC - Model Selection]] | Hypotheses, AICc, weights |
-| [[MOC - Model Checking]] | Dispersion, DHARMa, Moran's I |
-| [[MOC - Advanced Methods]] | Occupancy, Bayesian, GAMs |
-| [[MOC - Molecular Insights]] | The "why" notes that connect everything |
-| [[MOC - R Code]] | Both scripts, line by line and in full |
-| [[MOC - R Language Basics]] · [[MOC - R Functions and Packages]] | Every R symbol and function |
-| [[MOC - Figures and Results]] | R figures, teaching diagrams, every number |
+| Learn the whole project from zero | [[Crash Course]] |
+| Practice answering questions | [[MOC - Presentation Q&A]] (48 questions) |
+| See all the numbers in one place | [[Results Tables]] |
+| Look up a word | [[Glossary A to Z]] |
+| Understand a "why" question in depth | [[MOC - Molecular Insights]] |
+| Read the R code with explanations | [[MOC - R Code]] |
+| See the graphs | [[MOC - Figures and Results]] |
+| Know the weak spots | [[Limitations]] |
+| See what changed after feedback | [[Project History]] · [[Dr. Roberts' Feedback]] |
 
-## Look up any term
-[[Glossary A to Z]]
+## All topic maps
+Each map lists the notes on one topic in a sensible reading order.
+- Ecology: [[MOC - Ecology and Birds]]
+- Habitat: [[MOC - Measuring Habitat]]
+- Field data: [[MOC - Field Data and Survey Design]]
+- Cleaning the data: [[MOC - Data Wrangling]]
+- Basic statistics: [[MOC - Statistics Foundations]]
+- The model: [[MOC - GLMs and Mixed Models]]
+- Comparing models: [[MOC - Model Selection]]
+- Checking the model: [[MOC - Model Checking]]
+- Next-step methods: [[MOC - Advanced Methods]]
+- R: [[MOC - R Language Basics]] · [[MOC - R Functions and Packages]]
 
-## How the notes work
-[[How This Wiki Works]]
+How the notes are organized: [[How This Wiki Works]] · A slower reading plan: [[Learning Path]]

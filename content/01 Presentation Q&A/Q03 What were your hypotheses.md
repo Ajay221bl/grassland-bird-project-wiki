@@ -4,21 +4,21 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "H1 property identity versus H2 local habitat, plus the scale question."
+description: "H1 property versus H2 habitat, plus the window-size question."
 ---
 
 ## Say this
-> Two competing ideas. H1, property identity: richness differs among properties for reasons beyond the habitat I measured, such as management history. H2, local habitat: richness depends on the habitat around each point, and property differences mostly reflect that habitat. I also asked, without a prediction, which spatial scale matters most.
+> I had two competing ideas. H1, property: the number of species differs between properties for reasons beyond the habitat I measured, like management history. H2, habitat: the number of species depends on the habitat around each point, and properties only look different because their habitat differs. I also asked, without a prediction, at which distance around the point habitat matters most.
 
-## If they push
-- Under H2 I predicted opposite directions: all species higher near tree-grass edges and with more tree cover, because edges add woodland birds; focal grassland species lower with tree cover and higher in grassland cores.
-- I did not test them with one p-value. I tested them by comparing models: does adding habitat beat the property-only model, and does it shrink the leftover property differences?
+## If they ask more
+- Under H2 I expected the two bird groups to go opposite ways: all species higher near woods-grass edges and with more trees, because edges add woodland birds; the grassland specialists lower with more trees and higher in open grassland.
+- I did not test the hypotheses with a single p-value. I turned each into a model and compared the models: does adding habitat beat the property-only model, and does it shrink the leftover differences between properties?
 
-## The chain underneath
-A [[Hypothesis]] becomes a model. [[H1 Property Identity]] is the [[Null Model (M0)]]. [[H2 Local Habitat]] is every model with habitat terms. The [[Candidate Model Set]] puts them side by side, and [[AICc]] scores them.
+## Words to know
+[[Hypothesis]] · [[H1 Property Identity]] · [[H2 Local Habitat]] · [[Null Model (M0)]] · [[Candidate Model Set]] · [[AICc]]
 
 ## Verdict
-H2 strongly supported: the best habitat models beat M0 by 29.5 (all species) and 42.7 (focal) AICc units and removed 52% and 58% of the property variance.
+H2 is strongly supported: the best habitat models beat the property-only model by 29.5 (all species) and 42.7 (focal species) AICc points and explained 52% and 58% of the differences between properties.
 
 Related: [[Q04 What is the main finding]] · [[Why competing hypotheses become competing models]]
 

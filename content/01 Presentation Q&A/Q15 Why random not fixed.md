@@ -4,18 +4,18 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "What a random intercept buys you."
+description: "What a random intercept gives you."
 ---
 
 ## Say this
-> I am not asking which of these five properties is best. I am asking how much properties differ in general, and how much of that difference habitat explains. A random intercept estimates exactly that: one variance for how much properties differ. When habitat is added, that variance shrinks, and the shrinkage is my answer, 52% for all species and 58% for focal species.
+> I am not asking which of these five properties is best. I am asking how much properties differ in general, and how much of that difference habitat explains. A random intercept gives exactly that: one number for how much properties differ. When I add habitat, that number shrinks, and the shrinkage is my answer: 52% for all species and 58% for focal species.
 
-## If they push
-- A fixed effect would give five separate intercepts and no variance to shrink, so the "how much did habitat explain" question would have no clean answer.
-- Random intercepts also use partial pooling: properties with fewer points are pulled toward the average, which stabilizes estimates.
+## If they ask more
+- A fixed effect would give five separate numbers and nothing to shrink, so "how much did habitat explain" would have no clean answer.
+- Random intercepts also borrow strength: properties with fewer points get pulled toward the average, which makes their estimates more stable.
 
-## The chain underneath
-[[Fixed Effect]] vs [[Random Effect]] → [[Random Intercept]] → [[Property Variance]] → [[Partial Pooling]] and [[Shrinkage]]. See [[How the shrinking property variance answers the property question]].
+## Words to know
+[[Fixed Effect]] · [[Random Effect]] · [[Random Intercept]] · [[Property Variance]] · [[Partial Pooling]] · [[Shrinkage]] · [[How the shrinking property variance answers the property question]]
 
 Related: [[Q16 Are five levels enough]] · [[Q26 What does 52 percent mean]]
 

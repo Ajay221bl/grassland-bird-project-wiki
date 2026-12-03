@@ -1,17 +1,17 @@
 ---
-title: "Why is the best scale 65.61 ha for all species but 0.81 ha for focal species?"
+title: "Why is the best window 810 m for all species but 90 m for focal species?"
 type: question
 tags:
   - question
   - presentation-q-a
-description: "Landscape versus small cores."
+description: "Wide landscape versus small open patches."
 ---
 
 ## Say this
-> For all species, the wider landscape matters: woodland several hundred meters away adds woodland birds to the count, and the 65.61 ha window reaches about the 400 m distance to which birds were counted. For focal species the smallest window ranked best, which fits the idea that grassland specialists use small cores. But that result is weak: the cover-only model was within 2 units and the spatial covariance interval overlapped one. Tree cover is the clear focal result.
+> For all species, the wider landscape matters: woodland several hundred meters away adds woodland birds to the count, and the largest square reaches about the 400 m distance to which birds were counted. For the grassland specialists the smallest square ranked best, which fits the idea that they use small open patches. But that result is weak: the cover-only model was within 2 points and the spatial covariance range touched one. Tree cover is the clear focal result.
 
-## The chain underneath
-[[Spatial Scale]] · [[Distance Band]] · [[Grassland Core]] · [[Uninformative Parameter]]. See [[Why the best scale differs between the two bird groups]].
+## Words to know
+[[Spatial Scale]] · [[Distance Band]] · [[Grassland Core]] · [[Uninformative Parameter]] · [[Why the best scale differs between the two bird groups]]
 
 Dr. Roberts' comment on this result in the Final Draft: "This is very interesting!"
 

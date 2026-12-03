@@ -4,18 +4,18 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Counts need a count distribution."
+description: "Counts need a count model."
 ---
 
 ## Say this
-> Richness is a count. Counts are whole numbers, never negative, and their spread grows with their mean. A straight-line regression can predict negative counts and assumes constant spread. A Poisson GLM uses a count distribution and a log link, so predictions stay positive and effects act as percentages.
+> The number of species is a count. Counts are whole numbers, never negative, and they spread out more as the average gets bigger. An ordinary straight-line regression can predict negative counts and assumes the spread is always the same. A Poisson model is built for counts: its predictions stay positive and its effects come out as percentages.
 
-## If they push
-- The log link turns effects into multipliers, which is how counts naturally change: "6% fewer species", not "0.7 fewer species" at every starting point.
-- Poisson assumes variance equals mean. My data were less variable than that. See [[Q29 Your data are underdispersed]].
+## If they ask more
+- Percentages are how counts naturally change: "6% fewer species", not "0.7 fewer species" no matter where you start.
+- A Poisson model assumes the spread equals the average. My data were a bit tighter than that. See [[Q29 Your data are underdispersed]].
 
-## The chain underneath
-[[Count Data]] → [[Linear Model]] fails → [[Generalized Linear Model]] = [[Poisson Distribution]] + [[Linear Predictor]] + [[Log Link]] → [[Rate Ratio]]. See [[How LM, GLM and GLMM are one family]].
+## Words to know
+[[Count Data]] · [[Linear Model]] · [[Generalized Linear Model]] · [[Poisson Distribution]] · [[Log Link]] · [[Rate Ratio]] · [[How LM, GLM and GLMM are one family]]
 
 Related: [[Q17 How do you read a rate ratio]]
 

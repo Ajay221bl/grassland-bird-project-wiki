@@ -1,20 +1,20 @@
 ---
-title: "Why not put all three spatial scales in one model?"
+title: "Why not put all three window sizes in one model?"
 type: question
 tags:
   - question
   - presentation-q-a
-description: "Collinearity."
+description: "Overlapping measures compete for the same information."
 ---
 
 ## Say this
-> The three windows are nested: the larger ones contain the smaller ones, so the measures are correlated, up to 0.76. Correlated predictors in one model fight over the same variation, their estimates become unstable and their standard errors balloon. So each model has one scale, and the comparison among models tells me which scale fits best.
+> The three squares overlap: the big ones contain the small ones, so their values are correlated, up to 0.76. Correlated measures in one model fight over the same information, their estimates become unstable and their uncertainty balloons. So each model has one window size, and comparing the models tells me which size fits best.
 
 ## Numbers
-Spearman's rho: SpCov3–SpCov9 0.62, SpCov9–SpCov27 0.76, SpCov3–SpCov27 0.47. Cover versus spatial covariance at most |0.39|. Tree versus scrub −0.02.
+Correlations: small–medium 0.62, medium–large 0.76, small–large 0.47. Cover versus spatial covariance at most 0.39. Tree versus scrub −0.02.
 
-## The chain underneath
-[[Correlation]] · [[Spearman's Rank Correlation]] · [[Collinearity]] · [[Window Size]].
+## Words to know
+[[Correlation]] · [[Spearman's Rank Correlation]] · [[Collinearity]] · [[Window Size]]
 
 Related: [[Q10 Why both spatial covariance and tree cover]] · [[Q11 Why three window sizes]]
 

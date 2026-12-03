@@ -4,19 +4,18 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Moran's I on the residuals."
+description: "Are nearby points more alike than the model expects?"
 ---
 
 ## Say this
-> Yes, weak but statistically clear. Moran's I of the residuals was 0.050 for all species and 0.042 for focal species, against an expectation of about −0.003, with p below 0.001. Nearby points within a property share a little more than my predictors capture. That makes my intervals slightly too narrow, the opposite direction from underdispersion, so the two partly offset each other. The fix would be a spatial smooth in a GAM.
+> Yes, a little. Moran's I, a measure of how similar nearby points are, was 0.050 for all species and 0.042 for focal species, where 0 means none. That is small, though statistically clear. Nearby points on the same property share a bit more than my habitat measures capture. It makes my uncertainty ranges slightly too narrow, which is the opposite of the underdispersion effect, so the two partly cancel. The fix would be a model with a smooth map term, a GAM.
 
-## If they push
-- Properties are 18 to 164 km apart and the median nearest-neighbor distance is about 400 m, so the autocorrelation is mostly among nearby points within a property.
-- Small p-values are easy with 376 points. The size, I = 0.05, is small.
-- Distances were computed on longitude and latitude as flat coordinates; a check in kilometers gave the same I to two decimals.
+## If they ask more
+- Properties are 18 to 164 km apart, and the typical distance between neighboring points is about 400 m, so the similarity is mostly among nearby points on the same property.
+- With 376 points, even a small effect gets a tiny p-value. The size, 0.05, is what matters, and it is small.
 
-## The chain underneath
-[[Tobler's First Law]] → [[Spatial Autocorrelation]] → [[Moran's I]] → [[Inverse-Distance Weights]]. See [[Why two diagnostic problems partly cancel]].
+## Words to know
+[[Tobler's First Law]] · [[Spatial Autocorrelation]] · [[Moran's I]] · [[Inverse-Distance Weights]] · [[Why two diagnostic problems partly cancel]]
 
 Related: [[Q29 Your data are underdispersed]] · [[Q33 What does the DHARMa hump mean]]
 

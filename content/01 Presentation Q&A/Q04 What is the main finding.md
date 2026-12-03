@@ -4,23 +4,24 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Habitat beats property identity, and trees push the two bird groups in opposite directions."
+description: "Habitat beats property, and trees push the two bird groups in opposite directions."
 ---
 
 ## Say this
-> Local habitat explained richness far better than property identity alone. All-species richness was highest near large-scale tree-grass boundaries and rose slightly with tree and scrub cover. The six focal grassland species did the opposite: about 35% fewer per standard deviation of tree cover within 50 m. Adding habitat removed roughly half of the variation among properties.
+> Local habitat explained the number of species far better than property alone. All species together were highest where trees and grass met in a clear edge at the largest scale, and rose slightly with tree and scrub cover. The six grassland specialists did the opposite: about 35% fewer for each step of tree cover within 50 meters. Adding habitat explained roughly half of the differences between properties.
 
 ## Numbers to have ready
-| | All species | Focal species |
+| | All species | Focal (grassland) species |
 |:--|:--:|:--:|
-| Best model (weight) | M3c (0.97) | M3a (0.58), M1 close (0.24) |
-| Lead over M0 | 29.5 AICc | 42.7 AICc |
-| Key effect (rate ratio per SD) | spatial covariance 65.61 ha: 0.94 | tree cover: 0.65 |
-| Property variance removed | 52% | 58% |
+| Best model (weight) | M3c (0.97) | M3a (0.58), cover-only M1 close behind (0.24) |
+| Property-only model, how far behind | 29.5 AICc | 42.7 AICc |
+| Key effect | 6% more species per step toward a sharper edge (rate ratio 0.94) | 35% fewer per step of tree cover (rate ratio 0.65) |
+| Property differences explained | 52% | 58% |
 
-## If they push
-- "35% fewer per SD" means per 35 percentage points of tree cover. Per 10 points, about 12% fewer. See [[Per-SD Effect]].
-- The focal *model* is unclear but the focal *tree effect* is not. See [[Q22 Why is the focal best model unclear]].
+## If they ask more
+- "One step" of tree cover is one standard deviation, which is 35 percentage points. Per 10 percentage points it is about 12% fewer. See [[Per-SD Effect]].
+- For focal species two models share the support, but the tree effect is the same in both. See [[Q22 Why is the focal best model unclear]].
+- Dr. Roberts' own summary of the all-species result: "Tree-grass boundary strength at 65.61 ha, percent tree cover, and percent shrub cover best explained patterns in all-species richness."
 
 Related: [[Q27 Why do the two responses react oppositely to trees]] · [[Figure - Rate Ratio Dot Plot]] · [[Figure - Predicted Richness Curves]]
 

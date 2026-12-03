@@ -4,17 +4,17 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Why underdispersion makes the results conservative."
+description: "Why tighter-than-expected data make the results cautious, not wrong."
 ---
 
 ## Say this
-> Yes, with a caveat I checked. Richness is naturally underdispersed: it is a sum of yes-or-no outcomes, each species found or not, so its variance is smaller than its mean. My dispersion ratios were 0.73 and 0.61. A Poisson model then overstates uncertainty, so its intervals are too wide and my results are conservative. To be sure, I refit all models with a generalized Poisson that models the underdispersion, and the rankings were identical.
+> Yes, and I checked. The number of species is naturally less spread out than a Poisson model expects, because it is a sum of yes-or-no outcomes: each species is either found or not. My spread-to-average ratios were 0.73 and 0.61, below the expected 1. That makes the Poisson model too cautious: its uncertainty ranges are wider than they need to be, so my clear results are if anything even clearer. To be sure, I refit all models with a generalized Poisson, which allows tighter spread, and the rankings were the same.
 
-## Why richness is underdispersed, in one line
-Mean = Σp, variance = Σp(1 − p), which is always smaller. Twenty species each found half the time: mean 10, variance 5.
+## Why richness is tight, in one example
+Twenty species, each found half the time: on average 10 species, but a variance of only 5. A Poisson model would expect a variance of 10.
 
-## The chain underneath
-[[Dispersion Ratio]] → [[Underdispersion]] → [[Conservative Inference]] → [[Generalized Poisson Distribution]] → [[Sensitivity Analysis]]. See [[Why species richness is underdispersed]].
+## Words to know
+[[Dispersion Ratio]] · [[Underdispersion]] · [[Conservative Inference]] · [[Generalized Poisson Distribution]] · [[Sensitivity Analysis]] · [[Why species richness is underdispersed]]
 
 Related: [[Q30 Why not negative binomial]] · [[Q31 Is there spatial autocorrelation]]
 

@@ -7,7 +7,7 @@ tags:
 description: "All 285 atomic notes, alphabetically, each with its one-line definition."
 ---
 
-Every term, phrase and R function used in the project guide has its own atomic note. All 285 are listed here with their one-line definition. Click any term for the first-principles explanation.
+Every term, phrase and R function used in the project has its own short note. All 285 are listed here with a one-line definition. Click any term for a plain-English explanation.
 
 
 ## A

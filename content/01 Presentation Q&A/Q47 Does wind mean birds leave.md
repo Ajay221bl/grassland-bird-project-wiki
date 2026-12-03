@@ -4,14 +4,14 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Detection, not habitat."
+description: "Fewer birds detected, not fewer birds there."
 ---
 
 ## Say this
-> Almost certainly not. Wind cannot change which birds hold territories at a point from one morning to the next. It adds noise and moves vegetation, so observers hear and see fewer birds. A 17% drop per step of mean wind is birds being missed, which is direct evidence that richness counts detections, not presence.
+> Almost certainly not. Wind cannot change which birds live at a point from one morning to the next. It adds noise and moves the vegetation, so observers hear and see fewer birds. A 17% drop per step of average wind is birds being missed, which is direct evidence that I count detections, not true presence.
 
-## The chain underneath
-[[Wind (Beaufort Scale)]] · [[Detection Covariate]] · [[Imperfect Detection]]. See [[Why wind is a detection effect not a habitat effect]].
+## Words to know
+[[Wind (Beaufort Scale)]] · [[Detection Covariate]] · [[Imperfect Detection]] · [[Why wind is a detection effect not a habitat effect]]
 
 Related: [[Q19 Why wind and sky]] · [[Q32 Why not occupancy models]]
 

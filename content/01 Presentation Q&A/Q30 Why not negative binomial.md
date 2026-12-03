@@ -8,10 +8,10 @@ description: "It fixes the opposite problem."
 ---
 
 ## Say this
-> A negative binomial adds extra spread. It is the fix for overdispersion, counts more variable than Poisson. My counts were less variable than Poisson, so a negative binomial could only make things worse; it would collapse back toward Poisson. The right tool for underdispersion is a distribution whose variance can shrink below the mean, such as the generalized Poisson I used as a check, or Conway-Maxwell-Poisson.
+> A negative binomial model adds extra spread. It is the fix for data that are more spread out than Poisson. My data were less spread out than Poisson, so a negative binomial would not help; it would just fall back to Poisson. The right tool for tight data is one whose spread can be smaller than the average, like the generalized Poisson I used as a check.
 
-## The chain underneath
-[[Overdispersion]] · [[Negative Binomial Distribution]] · [[Underdispersion]] · [[Generalized Poisson Distribution]] · [[Conway-Maxwell-Poisson Distribution]].
+## Words to know
+[[Overdispersion]] · [[Negative Binomial Distribution]] · [[Underdispersion]] · [[Generalized Poisson Distribution]] · [[Conway-Maxwell-Poisson Distribution]]
 
 Related: [[Q29 Your data are underdispersed]]
 

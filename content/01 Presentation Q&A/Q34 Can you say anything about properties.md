@@ -1,5 +1,5 @@
 ---
-title: "Property is confounded with year and dates. What can you say about properties?"
+title: "Property is tangled with year and dates. What can you say about properties?"
 type: question
 tags:
   - question
@@ -8,7 +8,7 @@ description: "The limit no statistics can fix."
 ---
 
 ## Say this
-> About the leftover differences among properties, nothing causal, and I say so. Each property was surveyed in only one year and its own date window, and partly by its own observers. Camp Robinson was counted in mid-May, when migrants may still pass through and birds sing more. So whatever differs after habitat could be management, year, date or observer. The habitat effects are better protected, because habitat varies within every property, so most of that evidence comes from comparing points surveyed in the same year and season.
+> About the leftover differences between properties, nothing about cause, and I say so. Each property was surveyed in only one year, on its own dates, and partly by its own observers. Camp Robinson was counted in mid-May, when some migrating birds may still pass through and birds sing more. So whatever is left after habitat could be management, year, date or observer. The habitat effects are better protected, because habitat varies inside every property, so most of that evidence comes from comparing points surveyed in the same year and season.
 
 ## The design table
 | Property | Year | Dates |
@@ -17,8 +17,8 @@ description: "The limit no statistics can fix."
 | CR | 2023 | May 16 to 22 |
 | HB | 2023 | June 1 to 9 |
 
-## The chain underneath
-[[Confounding]] · [[Random Intercept]] · [[Observer]] · [[Breeding Season]]. See [[Why no statistics can separate property from year]].
+## Words to know
+[[Confounding]] · [[Random Intercept]] · [[Observer]] · [[Breeding Season]] · [[Why no statistics can separate property from year]]
 
 Related: [[Q43 How would you redesign the study]] · [[Q35 What about observers]]
 

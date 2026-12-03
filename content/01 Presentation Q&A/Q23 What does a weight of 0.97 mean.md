@@ -4,18 +4,18 @@ type: question
 tags:
   - question
   - presentation-q-a
-description: "Relative support within the candidate set."
+description: "A model's share of the support among the eight."
 ---
 
 ## Say this
-> Read it as the probability that M3c is the best model in my set for these data. It is computed from the AICc differences: each model gets e to the minus delta over two, and the weights are scaled to add to one. M3c is 66 times better supported than the runner-up, M3b. The weight is always relative to the set: a model I did not include gets no weight.
+> Read it as the chance that M3c is the best of my eight models for these data. The weights come from the AICc gaps and add up to one across the eight models. M3c has 97% of the support; it is about 66 times better supported than the runner-up. The weight is always relative to the models I compared: a model I did not include gets no weight.
 
-## If they push
-- Lead over M0 of 29.5 AICc gives an evidence ratio of e^(29.5/2), in the millions.
-- A high weight says nothing about whether the model fits well. That is the job of diagnostics.
+## If they ask more
+- A 29.5-point lead over the property-only model means the habitat model is millions of times better supported.
+- A high weight does not mean the model fits perfectly. That is what the model checks are for.
 
-## The chain underneath
-[[Delta AICc]] → [[Akaike Weight]] → [[Evidence Ratio]]. Visual: [[Figure - AICc Weights]].
+## Words to know
+[[Delta AICc]] · [[Akaike Weight]] · [[Evidence Ratio]] · [[Figure - AICc Weights]]
 
 Related: [[Q22 Why is the focal best model unclear]] · [[Q29 Your data are underdispersed]]
 
